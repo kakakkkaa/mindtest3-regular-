@@ -1,5 +1,5 @@
 import { motion, useReducedMotion } from "framer-motion";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Confetti from "./Confetti";
 
 interface Props {
@@ -24,10 +24,15 @@ export default function CapsuleReveal({ color, spicy = false, onReveal, emoji }:
   const [phase, setPhase] = useState<Phase>("drop");
   const [burst, setBurst] = useState(false);
 
+  // onReveal을 ref로 고정 → 매 렌더마다 콜백이 새로 생겨도 타이머가 끊기지 않음
+  const onRevealRef = useRef(onReveal);
+  onRevealRef.current = onReveal;
+
   useEffect(() => {
+    const fire = () => onRevealRef.current();
     if (reduce) {
       // 모션 끄기: 캡슐 애니 생략, 결과 카드 페이드인만
-      const t = setTimeout(onReveal, 120);
+      const t = setTimeout(fire, 120);
       return () => clearTimeout(t);
     }
     const timers: ReturnType<typeof setTimeout>[] = [];
@@ -39,9 +44,9 @@ export default function CapsuleReveal({ color, spicy = false, onReveal, emoji }:
         setPhase("done");
       }, 1450),
     );
-    timers.push(setTimeout(onReveal, 1750));
+    timers.push(setTimeout(fire, 1750));
     return () => timers.forEach(clearTimeout);
-  }, [reduce, onReveal]);
+  }, [reduce]);
 
   if (reduce) {
     return (

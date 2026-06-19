@@ -29,7 +29,7 @@ export default function CategoryChips({ categories, active, onChange }: Props) {
   };
 
   return (
-    <div className="flex gap-2 overflow-x-auto pb-2" style={{ scrollbarWidth: "none" }}>
+    <div className="flex flex-wrap gap-2 pb-2">
       {chip("all", "전체")}
       {categories.map((c) => chip(c, CATEGORY_META[c].label, MOOD_VAR[CATEGORY_META[c].mood]))}
     </div>
