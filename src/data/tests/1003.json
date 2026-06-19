@@ -1,0 +1,10 @@
+{
+  "id": "1003", "category": "love", "isAdult": false, "format": "this_or_that", "emoji": "✈️",
+  "teaser": "둘 중 하나만", "title": "연애 가치관: 거리 vs 빈도",
+  "question": "둘 중 더 견디기 힘든 연애는?",
+  "options": [
+    {"key":"a","label":"매일 보지만 자주 다투는 사이 🌪️","result":{"title":"평화 우선러","body":"부딪힘보다 안정이 중요한 사람. 자주 봐도 갈등이 잦으면 지치는 타입이야. 너에겐 '편안함'이 사랑의 다른 이름이지."}},
+    {"key":"b","label":"잘 맞지만 한 달에 한 번 보는 사이 📅","result":{"title":"밀도 우선러","body":"양보다 질, 가끔 봐도 통하면 된다는 사람. 그리움도 사랑의 연료라 믿는 타입이야. 대신 표현은 자주 해줘야 오해가 안 생겨."}}
+  ],
+  "resultMode": "per_option", "shareText": "넌 매일 티격태격 vs 가끔 꿀? ✈️", "estSec": 4
+}

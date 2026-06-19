@@ -1,0 +1,10 @@
+{
+  "id": "4446", "category": "adult", "isAdult": true, "format": "this_or_that", "emoji": "👁️",
+  "teaser": "19금 밸런스, 하나만", "title": "설렘 표현 밸런스",
+  "question": "더 짜릿하게 느껴지는 건?",
+  "options": [
+    {"key":"a","label":"대놓고 달콤하게 표현받기 🍯","result":{"title":"직접 표현 선호러","body":"분명한 애정 표현에 설레는 타입. 돌리지 않는 달콤함이 좋지. 그 솔직한 사랑이 너를 안심시켜."}},
+    {"key":"b","label":"말없는 눈빛의 은근한 긴장 👀","result":{"title":"긴장 선호러","body":"말보다 무드의 긴장을 즐기는 타입. 침묵 속 눈빛이 더 짜릿하지. 그 은근함이 너를 설레게 해."}}
+  ],
+  "resultMode": "per_option", "shareText": "설렘 표현, 넌 직접파? 긴장파? 👁️", "estSec": 4
+}

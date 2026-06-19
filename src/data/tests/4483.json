@@ -1,0 +1,12 @@
+{
+  "id": "4483", "category": "adult", "isAdult": true, "format": "image_choice", "emoji": "🍷",
+  "teaser": "끌리는 한 잔 하나", "title": "둘만의 밤을 위한 한 잔",
+  "question": "연인과의 분위기 있는 밤, 함께하고 싶은 한 잔은?",
+  "options": [
+    {"key":"a","image":"🍷","label":"붉은 와인","result":{"title":"농밀 무드러","body":"깊고 진한 분위기를 즐기는 타입. 와인 한 잔의 여유를 사랑하지. 그 무드가 밤을 농밀하게 해."}},
+    {"key":"b","image":"🥃","label":"위스키 온더록","result":{"title":"시크 무드러","body":"묵직하고 어른스러운 분위기에 끌리는 타입. 절제된 멋을 알지. 그 감각이 깊은 끌림을 만들어."}},
+    {"key":"c","image":"🍸","label":"달콤한 칵테일","result":{"title":"달콤 무드러","body":"산뜻하고 달콤한 분위기를 좋아하는 타입. 가볍게 즐기는 무드지. 그 발랄함이 밤을 즐겁게 해."}},
+    {"key":"d","image":"🍾","label":"샴페인","result":{"title":"특별 무드러","body":"특별한 순간을 만드는 타입. 거품 터지는 설렘을 사랑하지. 그 정성이 밤을 이벤트로 만들어."}}
+  ],
+  "resultMode": "per_option", "shareText": "둘만의 밤 한 잔은 '와인'이래 🍷", "estSec": 5
+}

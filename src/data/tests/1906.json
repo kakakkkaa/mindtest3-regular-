@@ -1,0 +1,12 @@
+{
+  "id": "1906", "category": "relationship", "isAdult": false, "format": "multi_choice", "emoji": "🗯️",
+  "teaser": "솔직하게 하나", "title": "의견 충돌 시 대처 스타일",
+  "question": "누군가와 의견이 부딪혔어. 너는?",
+  "options": [
+    {"key":"a","label":"내 주장 논리적으로 끝까지 💪","result":{"title":"소신 관철러","body":"자기 생각이 분명한 사람. 근거로 설득하지. 그 단단함이 신념을 지켜, 가끔 한 발 양보도 멋져."}},
+    {"key":"b","label":"상대 입장도 들으며 절충 🤝","result":{"title":"균형 조율러","body":"양쪽을 다 보는 사람. 합의점을 찾지. 그 유연함이 관계를 부드럽게 해."}},
+    {"key":"c","label":"굳이 싸우기 싫어 양보 🕊️","result":{"title":"평화 양보러","body":"갈등보다 화목을 택하는 사람. 관계를 우선하지. 단, 가끔은 네 의견도 당당히 말해."}},
+    {"key":"d","label":"분위기 봐서 화제 전환 🔀","result":{"title":"센스 회피러","body":"충돌을 부드럽게 피하는 사람. 분위기를 살피지. 그 눈치가 평화를 지키지만, 중요한 건 짚고 가."}}
+  ],
+  "resultMode": "per_option", "shareText": "의견 충돌 시 난 '균형 조율러' 🗯️", "estSec": 5
+}

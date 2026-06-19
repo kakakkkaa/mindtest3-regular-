@@ -1,0 +1,17 @@
+{
+  "id": "4102",
+  "category": "adult",
+  "isAdult": true,
+  "format": "this_or_that",
+  "emoji": "😈",
+  "teaser": "위험한 밸런스, 하나만",
+  "title": "연애 스릴 밸런스",
+  "question": "더 짜릿한 쪽은?",
+  "options": [
+    { "key": "a", "label": "오래 좋아한 사람과 첫 고백 순간 💗", "result": { "title": "감정 빌드업러", "body": "넌 쌓이고 쌓인 감정이 터지는 그 순간에 짜릿함을 느끼는 사람. 서사 있는 연애를 사랑하는 로맨티스트야." } },
+    { "key": "b", "label": "눈 맞은 사람과의 묘한 긴장감 ⚡", "result": { "title": "순간 스파크러", "body": "넌 '지금 이 순간'의 전기에 약한 사람. 예측불가한 끌림과 즉흥적 케미를 즐기는 타입. 설렘 수집가야." } }
+  ],
+  "resultMode": "per_option",
+  "shareText": "넌 빌드업파? 스파크파? 😈",
+  "estSec": 4
+}

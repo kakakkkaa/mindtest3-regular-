@@ -1,0 +1,12 @@
+{
+  "id": "1834", "category": "weird", "isAdult": false, "format": "multi_choice", "emoji": "🌈",
+  "teaser": "하나만", "title": "나의 엉뚱함·직관 성향 종합",
+  "question": "한마디로, 너의 머릿속은 어떤 편이야?",
+  "options": [
+    {"key":"a","label":"늘 상상과 공상이 둥둥 💭","result":{"title":"공상 유영러","body":"머릿속이 상상으로 가득한 사람. 현실 너머를 자주 떠올리지. 그 풍부함이 창의력의 샘이야."}},
+    {"key":"b","label":"직감이 빠르고 정확한 편 ⚡","result":{"title":"촉 발달러","body":"느낌으로 답을 아는 사람. 설명 못 해도 맞히지. 그 직관이 너의 숨은 무기야."}},
+    {"key":"c","label":"논리적이고 현실적인 편 🧱","result":{"title":"현실 논리러","body":"발이 땅에 붙은 사람. 엉뚱함보다 합리지. 그 단단함이 흔들림 없는 중심을 잡아."}},
+    {"key":"d","label":"엉뚱한 발상이 자주 튀어나옴 🎨","result":{"title":"기발 발상러","body":"남다른 생각이 솟는 사람. 예상 밖 아이디어가 특기지. 그 독창성이 세상을 새롭게 봐."}}
+  ],
+  "resultMode": "per_option", "shareText": "내 머릿속 성향은 '공상 유영러' 🌈", "estSec": 5
+}

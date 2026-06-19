@@ -1,0 +1,12 @@
+{
+  "id": "1511", "category": "friends", "isAdult": false, "format": "multi_choice", "emoji": "🫂",
+  "teaser": "하나만", "title": "친구 위로하는 방식",
+  "question": "친구가 힘들어해. 너의 위로 방식은?",
+  "options": [
+    {"key":"a","label":"가만히 들어주고 공감 👂","result":{"title":"공감 경청러","body":"해결보다 마음을 보는 사람. 들어주는 것만으로 위로가 되지. 그 다정함이 친구를 안심시켜."}},
+    {"key":"b","label":"현실적인 해결책 제시 🛠️","result":{"title":"솔루션 제공러","body":"친구의 문제를 같이 푸는 사람. 실질적 도움을 주지. 든든하지만, 가끔은 공감이 먼저야."}},
+    {"key":"c","label":"맛있는 거 사주고 기분 전환 🍰","result":{"title":"기분 전환러","body":"무거운 분위기를 바꾸는 사람. 작은 즐거움으로 위로하지. 그 따뜻한 배려가 친구를 웃게 해."}},
+    {"key":"d","label":"같이 욕해주고 편들어줌 🔥","result":{"title":"내 편 동조러","body":"무조건 친구 편인 사람. 옳고 그름보다 친구가 먼저지. 그 의리가 큰 힘이 돼."}}
+  ],
+  "resultMode": "per_option", "shareText": "친구 위로할 때 난 '공감 경청러' 🫂", "estSec": 5
+}

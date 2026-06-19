@@ -1,0 +1,12 @@
+{
+  "id": "1525", "category": "friends", "isAdult": false, "format": "multi_choice", "emoji": "💌",
+  "teaser": "하나만", "title": "친구 연애 상담 들을 때 너는",
+  "question": "친구가 연애 고민을 털어놔. 너의 반응은?",
+  "options": [
+    {"key":"a","label":"객관적으로 냉정하게 분석 🧠","result":{"title":"팩트 분석러","body":"감정보다 상황을 보는 사람. 현실적인 조언을 주지. 그 명료함이 친구의 판단을 도와."}},
+    {"key":"b","label":"무조건 친구 편, 감정 공감 🫂","result":{"title":"내 편 공감러","body":"친구 마음부터 챙기는 사람. 옳고 그름보다 위로가 먼저지. 그 따뜻함이 큰 힘이 돼."}},
+    {"key":"c","label":"경험담 들려주며 조언 📖","result":{"title":"경험 공유러","body":"내 이야기로 도움 주는 사람. 공감과 조언을 함께 주지. 그 진심이 친구에게 와닿아."}},
+    {"key":"d","label":"듣기만, 결정은 네 몫 👂","result":{"title":"존중 경청러","body":"답을 강요하지 않는 사람. 친구의 선택을 믿지. 그 존중이 친구를 편하게 해."}}
+  ],
+  "resultMode": "per_option", "shareText": "친구 연애 상담, 난 '팩트 분석러' 💌", "estSec": 5
+}

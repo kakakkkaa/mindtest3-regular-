@@ -1,0 +1,10 @@
+{
+  "id": "2010", "category": "balance", "isAdult": false, "format": "this_or_that", "emoji": "⏰",
+  "teaser": "둘 중 하나", "title": "하루 25시간 vs 일주일 8일",
+  "question": "시간을 늘린다면 어느 쪽?",
+  "options": [
+    {"key":"a","label":"하루가 25시간 🌙","result":{"title":"하루 알뜰러","body":"매일의 여유를 택하는 사람. 하루를 더 알차게 쓰고 싶지. 그 부지런함이 일상을 풍성하게 해."}},
+    {"key":"b","label":"일주일이 8일(주말 +1) 🎉","result":{"title":"주말 사수러","body":"쉬는 날을 택하는 사람. 통째로 쉬는 게 낫지. 그 휴식 우선이 삶의 균형을 지켜."}}
+  ],
+  "resultMode": "per_option", "shareText": "하루 25시간? 일주일 8일? ⏰", "estSec": 4
+}

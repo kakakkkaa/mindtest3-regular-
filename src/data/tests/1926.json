@@ -1,0 +1,12 @@
+{
+  "id": "1926", "category": "relationship", "isAdult": false, "format": "image_choice", "emoji": "🪑",
+  "teaser": "끌리는 자리 하나", "title": "모임 자리 선택으로 보는 성향",
+  "question": "여러 사람 모인 자리, 너는 어디에 앉아?",
+  "options": [
+    {"key":"a","image":"🎯","label":"한가운데, 대화 중심","result":{"title":"중심 주도러","body":"대화의 한가운데가 편한 사람. 분위기를 이끌지. 그 존재감이 자리를 살려."}},
+    {"key":"b","image":"🚪","label":"끝자리, 빠지기 좋은 곳","result":{"title":"여유 관망러","body":"부담 없는 자리를 택하는 사람. 적당한 거리가 편하지. 그 신중함이 너를 편안하게 해."}},
+    {"key":"c","image":"👥","label":"친한 사람 옆","result":{"title":"안정 의지러","body":"아는 사람 곁이 든든한 사람. 편한 관계에 기대지. 그 안정 추구가 자리를 즐겁게 해."}},
+    {"key":"d","image":"🔭","label":"전체가 잘 보이는 구석","result":{"title":"관찰 분석러","body":"한발 떨어져 보는 사람. 분위기를 읽지. 그 통찰력이 사람을 잘 파악하게 해."}}
+  ],
+  "resultMode": "per_option", "shareText": "모임 자리에서 난 '관찰 분석러' 🪑", "estSec": 5
+}

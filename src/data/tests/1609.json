@@ -1,0 +1,12 @@
+{
+  "id": "1609", "category": "money_work", "isAdult": false, "format": "multi_choice", "emoji": "📈",
+  "teaser": "하나만", "title": "투자 성향으로 보는 성격",
+  "question": "목돈이 생겼을 때 너의 투자 스타일은?",
+  "options": [
+    {"key":"a","label":"안전하게 예금·적금 🏦","result":{"title":"안정 보수러","body":"원금을 지키는 게 우선인 사람. 손실을 극도로 싫어하지. 그 신중함이 마음의 평화를 줘."}},
+    {"key":"b","label":"공부해서 분산 투자 📊","result":{"title":"전략 투자러","body":"리스크를 관리하며 굴리는 사람. 공부하고 움직이지. 그 합리성이 자산을 키워."}},
+    {"key":"c","label":"고위험 고수익에 도전 🎰","result":{"title":"하이리스크러","body":"큰 수익을 노리는 사람. 모험을 두려워 않지. 그 배짱이 멋지지만, 잃어도 될 만큼만이 현명해."}},
+    {"key":"d","label":"투자는 어렵다, 그냥 모음 💼","result":{"title":"현금 보유러","body":"복잡한 건 피하는 사람. 손에 쥔 돈이 편하지. 작게라도 공부 시작하면 새 길이 열릴 거야."}}
+  ],
+  "resultMode": "per_option", "shareText": "내 투자 성향은 '전략 투자러' 📈", "estSec": 5
+}

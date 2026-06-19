@@ -1,0 +1,12 @@
+{
+  "id": "1316", "category": "daily", "isAdult": false, "format": "image_choice", "emoji": "🥤",
+  "teaser": "끌리는 음료 하나", "title": "음료로 보는 나의 일상 텐션",
+  "question": "지금 딱 마시고 싶은 음료는?",
+  "options": [
+    {"key":"a","image":"🧋","label":"버블티","result":{"title":"소소 즐김러","body":"작은 재미로 일상을 채우는 사람. 쫀득한 한 모금이 곧 행복이지. 그 귀여운 취향이 너를 기분 좋게 해."}},
+    {"key":"b","image":"🥤","label":"탄산음료","result":{"title":"청량 발산러","body":"톡 쏘는 자극을 좋아하는 사람. 시원하게 스트레스를 날리지. 그 활기가 하루에 생기를 더해."}},
+    {"key":"c","image":"🧃","label":"과일 주스","result":{"title":"건강 챙김러","body":"몸에 좋은 걸 찾는 사람. 상큼한 비타민 충전을 즐기지. 그 자기 관리가 컨디션을 지켜."}},
+    {"key":"d","image":"💧","label":"그냥 물","result":{"title":"담백 본질러","body":"군더더기 없는 걸 좋아하는 사람. 기본이 최고라 여기지. 그 담백함이 너의 깔끔한 매력이야."}}
+  ],
+  "resultMode": "per_option", "shareText": "내 일상 텐션 음료는 '버블티' 🥤", "estSec": 4
+}

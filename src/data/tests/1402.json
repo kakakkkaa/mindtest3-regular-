@@ -1,0 +1,10 @@
+{
+  "id": "1402", "category": "food", "isAdult": false, "format": "this_or_that", "emoji": "🍖",
+  "teaser": "둘 중 하나, 국룰 논쟁", "title": "탕수육 부먹 vs 찍먹",
+  "question": "탕수육 나왔다! 너의 선택은?",
+  "options": [
+    {"key":"a","label":"소스 부어 먹는 부먹 🌊","result":{"title":"몰입 부먹러","body":"전체에 푹 적셔 즐기는 사람. 어중간한 건 못 견디지. 그 화끈한 몰입력이 너의 스타일이야."}},
+    {"key":"b","label":"찍어 먹는 찍먹 🥢","result":{"title":"바삭 찍먹러","body":"본연의 식감을 지키는 사람. 디테일을 챙기는 신중파지. 그 섬세함이 만족도를 높여."}}
+  ],
+  "resultMode": "per_option", "shareText": "탕수육은 부먹? 찍먹? 🍖", "estSec": 4
+}

@@ -1,0 +1,10 @@
+{
+  "id": "2014", "category": "balance", "isAdult": false, "format": "this_or_that", "emoji": "👗",
+  "teaser": "둘 중 하나", "title": "평생 같은 옷 vs 평생 같은 머리",
+  "question": "평생 안 바뀐다면 어느 쪽?",
+  "options": [
+    {"key":"a","label":"평생 똑같은 옷차림 👕","result":{"title":"헤어 사수러","body":"머리 스타일의 자유를 택한 사람. 옷은 포기해도 헤어는 못 놓지. 그 우선순위가 너의 포인트야."}},
+    {"key":"b","label":"평생 똑같은 헤어스타일 💇","result":{"title":"패션 사수러","body":"옷의 다양함을 택한 사람. 머리는 고정해도 옷은 못 놓지. 그 선택이 너의 스타일 감각을 보여줘."}}
+  ],
+  "resultMode": "per_option", "shareText": "평생 같은 옷? 같은 머리? 👗", "estSec": 4
+}

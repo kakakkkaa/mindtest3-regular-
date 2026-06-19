@@ -1,0 +1,10 @@
+{
+  "id": "1203", "category": "personality", "isAdult": false, "format": "this_or_that", "emoji": "📅",
+  "teaser": "둘 중 하나", "title": "계획형 vs 즉흥형",
+  "question": "여행 갈 때 너는 어느 쪽이야?",
+  "options": [
+    {"key":"a","label":"분 단위로 일정·맛집 다 짜둠 📋","result":{"title":"계획 마스터","body":"준비된 만큼 안심하는 사람. 빈틈없는 계획에서 편안함을 느끼지. 그 철저함이 모두를 든든하게 해."}},
+    {"key":"b","label":"비행기표만 끊고 나머진 즉흥 🎲","result":{"title":"자유 즉흥러","body":"예측불가를 즐기는 사람. 그때그때 끌리는 대로가 진짜 여행이지. 그 유연함이 인생을 다채롭게 만들어."}}
+  ],
+  "resultMode": "per_option", "shareText": "넌 계획파? 즉흥파? 📅", "estSec": 4
+}

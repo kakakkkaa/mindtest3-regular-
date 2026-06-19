@@ -1,0 +1,10 @@
+{
+  "id": "1928", "category": "relationship", "isAdult": false, "format": "this_or_that", "emoji": "🤝",
+  "teaser": "둘 중 하나", "title": "관계 거리 밸런스",
+  "question": "사람들과 지낼 때 너는 어느 쪽이 편해?",
+  "options": [
+    {"key":"a","label":"가깝고 끈끈하게 붙어 지내기 🫂","result":{"title":"밀착 친밀러","body":"가까운 거리가 편안한 사람. 자주 닿아야 안심하지. 그 따뜻함이 끈끈한 관계를 만들어."}},
+    {"key":"b","label":"적당히 거리 두며 지내기 🌿","result":{"title":"독립 거리러","body":"각자의 공간을 지키는 사람. 너무 붙으면 답답하지. 그 균형감이 오래가는 관계를 만들어."}}
+  ],
+  "resultMode": "per_option", "shareText": "관계 거리, 넌 밀착파? 독립파? 🤝", "estSec": 4
+}

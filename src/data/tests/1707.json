@@ -1,0 +1,12 @@
+{
+  "id": "1707", "category": "dream", "isAdult": false, "format": "image_choice", "emoji": "✨",
+  "teaser": "끌리는 능력 하나", "title": "마법 능력으로 보는 욕구",
+  "question": "딱 하나의 마법을 쓸 수 있다면?",
+  "options": [
+    {"key":"a","image":"🔥","label":"불을 다루는 힘","result":{"title":"열정 발산러","body":"강렬한 에너지를 품은 사람. 뜨겁게 살고 싶지. 그 열정이 무엇이든 해내는 추진력이야."}},
+    {"key":"b","image":"❄️","label":"시간·움직임을 멈추는 힘","result":{"title":"여유 갈망러","body":"숨 돌릴 틈을 원하는 사람. 바쁜 일상을 멈추고 싶지. 그 바람은 쉼이 필요하다는 신호야."}},
+    {"key":"c","image":"💫","label":"순간이동하는 힘","result":{"title":"자유 이동러","body":"어디든 가고 싶은 사람. 제약을 싫어하지. 그 자유로움이 너의 가장 큰 갈망이야."}},
+    {"key":"d","image":"🧠","label":"마음을 읽는 힘","result":{"title":"관계 통찰러","body":"사람 마음을 알고 싶은 사람. 오해 없는 소통을 바라지. 그 욕구는 깊은 관계를 향한 마음이야."}}
+  ],
+  "resultMode": "per_option", "shareText": "내가 원하는 마법은 '시간 멈춤'이래 ✨", "estSec": 5
+}

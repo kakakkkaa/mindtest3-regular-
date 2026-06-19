@@ -1,0 +1,10 @@
+{
+  "id": "4482", "category": "adult", "isAdult": true, "format": "this_or_that", "emoji": "🌸",
+  "teaser": "19금 밸런스, 하나만", "title": "이성의 향 밸런스",
+  "question": "이성에게 더 끌리는 쪽은?",
+  "options": [
+    {"key":"a","label":"매혹적인 향수 향 💐","result":{"title":"향수 선호러","body":"세팅된 매력에 끌리는 타입. 잘 고른 향이 곧 분위기지. 그 감각적 취향이 너의 포인트야."}},
+    {"key":"b","label":"은은한 자연 체취 🤍","result":{"title":"체취 선호러","body":"꾸미지 않은 향에 끌리는 타입. 그 사람만의 냄새가 더 친밀하지. 그 본능적 끌림이 깊은 거야."}}
+  ],
+  "resultMode": "per_option", "shareText": "이성의 향, 넌 향수파? 체취파? 🌸", "estSec": 4
+}

@@ -1,0 +1,10 @@
+{
+  "id": "1612", "category": "money_work", "isAdult": false, "format": "this_or_that", "emoji": "⚖️",
+  "teaser": "둘 중 하나", "title": "워라밸 밸런스",
+  "question": "돈은 더 주는데 야근 많은 회사 vs 돈 적어도 칼퇴 회사?",
+  "options": [
+    {"key":"a","label":"돈 더 주면 야근 OK 💰","result":{"title":"커리어 우선러","body":"성취와 보상을 위해 달리는 사람. 일에 시간을 투자하지. 그 추진력이 빠른 성장을 만들어, 번아웃만 조심."}},
+    {"key":"b","label":"칼퇴하고 내 삶 챙기기 🏡","result":{"title":"워라밸 우선러","body":"삶의 균형을 중시하는 사람. 시간이 곧 행복이지. 그 가치관이 지속 가능한 행복을 만들어."}}
+  ],
+  "resultMode": "per_option", "shareText": "넌 커리어파? 워라밸파? ⚖️", "estSec": 4
+}

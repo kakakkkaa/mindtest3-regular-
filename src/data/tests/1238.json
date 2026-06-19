@@ -1,0 +1,12 @@
+{
+  "id": "1238", "category": "personality", "isAdult": false, "format": "multi_choice", "emoji": "📱",
+  "teaser": "솔직하게 하나", "title": "SNS 속 나의 모습",
+  "question": "SNS에서 너는 주로 어떤 사람이야?",
+  "options": [
+    {"key":"a","label":"열심히 올리는 기록러 📸","result":{"title":"공유 기록러","body":"순간을 남기고 나누는 걸 즐기는 사람. 표현 욕구가 건강하지. 그 기록들이 너만의 역사가 돼."}},
+    {"key":"b","label":"눈팅만, 거의 안 올림 👀","result":{"title":"조용한 관찰러","body":"보는 건 좋지만 드러내긴 싫은 사람. 사생활을 지키는 신중파지. 그 거리감이 너를 편안하게 해."}},
+    {"key":"c","label":"DM·댓글로 소통 활발 💬","result":{"title":"소통 중심러","body":"공개보단 사람과의 대화가 좋은 사람. 연결 자체를 즐기지. 그 다정함이 온라인에서도 따뜻하게 닿아."}},
+    {"key":"d","label":"아예 잘 안 함, 현실파 🌳","result":{"title":"오프라인 진성러","body":"화면보다 현실이 중요한 사람. 직접 경험에 가치를 두지. 그 묵직함이 진짜 삶을 살게 해."}}
+  ],
+  "resultMode": "per_option", "shareText": "SNS 속 난 '조용한 관찰러' 📱", "estSec": 5
+}

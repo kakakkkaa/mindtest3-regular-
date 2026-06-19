@@ -1,0 +1,10 @@
+{
+  "id": "1718", "category": "dream", "isAdult": false, "format": "this_or_that", "emoji": "🌟",
+  "teaser": "둘 중 하나", "title": "삶의 모습 밸런스",
+  "question": "둘 중 하나의 삶을 산다면?",
+  "options": [
+    {"key":"a","label":"온 세상이 아는 유명인 🌟","result":{"title":"명성 추구러","body":"빛나는 무대를 꿈꾸는 사람. 영향력과 인정을 원하지. 그 포부가 너를 무대 위로 이끌어."}},
+    {"key":"b","label":"조용하지만 풍족한 일반인 💰","result":{"title":"평온 풍요러","body":"눈에 띄지 않는 여유를 택하는 사람. 사생활과 안정을 중시하지. 그 현명함이 진짜 행복을 알아봐."}}
+  ],
+  "resultMode": "per_option", "shareText": "넌 유명인파? 조용한 부자파? 🌟", "estSec": 4
+}

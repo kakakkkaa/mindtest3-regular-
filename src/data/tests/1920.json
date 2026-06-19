@@ -1,0 +1,12 @@
+{
+  "id": "1920", "category": "relationship", "isAdult": false, "format": "multi_choice", "emoji": "🚪",
+  "teaser": "솔직하게 하나", "title": "새 무리에 들어갈 때 너는",
+  "question": "이미 친한 사람들 무리에 새로 들어가게 됐어. 너는?",
+  "options": [
+    {"key":"a","label":"먼저 적극적으로 인사·어울림 🙋","result":{"title":"적극 합류러","body":"빠르게 녹아드는 사람. 망설임이 없지. 그 적극성이 어디서든 자리를 잡게 해."}},
+    {"key":"b","label":"천천히 분위기 파악하며 적응 🔭","result":{"title":"신중 적응러","body":"관찰 후 움직이는 사람. 서두르지 않지. 시간이 걸려도 단단하게 자리 잡아."}},
+    {"key":"c","label":"한두 명이랑 먼저 친해짐 👥","result":{"title":"교두보 형성러","body":"한 명부터 시작하는 사람. 작은 연결을 넓혀가지. 그 전략이 자연스러운 합류를 만들어."}},
+    {"key":"d","label":"어색해서 한동안 겉돎 😶","result":{"title":"적응 노력러","body":"새 무리가 부담스러운 사람. 끼어들기 어렵지. 누구나 그러니 조급해 말고 천천히 스며들어."}}
+  ],
+  "resultMode": "per_option", "shareText": "새 무리에서 난 '교두보 형성러' 🚪", "estSec": 5
+}

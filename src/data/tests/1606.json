@@ -1,0 +1,12 @@
+{
+  "id": "1606", "category": "money_work", "isAdult": false, "format": "multi_choice", "emoji": "🛍️",
+  "teaser": "찔리는 거 하나", "title": "충동구매 후 너의 모습",
+  "question": "안 사도 될 걸 질러버렸어. 그 후의 너는?",
+  "options": [
+    {"key":"a","label":"'잘 샀어!' 후회 없이 만족 😎","result":{"title":"소비 긍정러","body":"자기 선택을 믿는 사람. 후회로 에너지 낭비 안 하지. 그 긍정이 소비도 즐겁게 해, 빈도만 조절하면 완벽."}},
+    {"key":"b","label":"며칠은 죄책감에 시달림 😩","result":{"title":"죄책 반성러","body":"소비를 신중히 보는 사람. 충동 뒤 자책하지. 그 자각이 다음엔 절제로 이어져."}},
+    {"key":"c","label":"바로 환불·취소 검토 🔄","result":{"title":"신속 복구러","body":"실수를 빨리 바로잡는 사람. 미련 없이 되돌리지. 그 결단력이 손해를 막아."}},
+    {"key":"d","label":"이미 그럴 줄 알았음, 무덤덤 🤷","result":{"title":"예상 수용러","body":"자기 패턴을 아는 사람. 충동을 받아들이지. 한도를 미리 정해두면 마음이 더 편해져."}}
+  ],
+  "resultMode": "per_option", "shareText": "충동구매 후 난 '소비 긍정러' 🛍️", "estSec": 5
+}

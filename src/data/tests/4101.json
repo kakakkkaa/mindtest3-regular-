@@ -1,0 +1,17 @@
+{
+  "id": "4101",
+  "category": "adult",
+  "isAdult": true,
+  "format": "this_or_that",
+  "emoji": "💋",
+  "teaser": "19금 밸런스, 하나만",
+  "title": "연애 온도 밸런스",
+  "question": "불금 밤, 연인과 보내고 싶은 쪽은?",
+  "options": [
+    { "key": "a", "label": "불 끄고 진한 분위기 🍷", "result": { "title": "무드 메이커", "body": "넌 분위기로 승부 보는 사람. 조명, 음악, 단둘의 공기까지 세팅하는 타입이라 연인 입장에선 설렘 폭격. 가끔은 계획 없는 즉흥도 별미야." } },
+    { "key": "b", "label": "이불 속에서 시시콜콜 수다 🛏️", "result": { "title": "이불 속 친밀러", "body": "몸보다 마음의 거리 좁히는 게 먼저인 사람. 시답잖은 얘기로 깔깔대는 그 시간이 진짜 친밀함이라 믿는 타입. 이런 사람이 의외로 오래가." } }
+  ],
+  "resultMode": "per_option",
+  "shareText": "불금 밤, 넌 어느 쪽? 💋",
+  "estSec": 4
+}

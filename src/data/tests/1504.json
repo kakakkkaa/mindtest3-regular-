@@ -1,0 +1,12 @@
+{
+  "id": "1504", "category": "friends", "isAdult": false, "format": "image_choice", "emoji": "🎈",
+  "teaser": "끌리는 모임 하나", "title": "선호하는 모임으로 보는 친구 스타일",
+  "question": "친구들과 가장 즐거운 모임은?",
+  "options": [
+    {"key":"a","image":"🍻","label":"왁자지껄 술자리·파티","result":{"title":"흥 폭발 모임러","body":"신나게 노는 게 최고인 사람. 시끌벅적한 자리에서 충전되지. 그 에너지가 모두를 들뜨게 해."}},
+    {"key":"b","image":"☕","label":"카페에서 조곤조곤 수다","result":{"title":"깊은 대화러","body":"진솔한 이야기를 나누는 게 좋은 사람. 차분한 자리를 사랑하지. 그 진정성이 우정을 깊게 해."}},
+    {"key":"c","image":"🎮","label":"같이 게임·취미 활동","result":{"title":"함께 즐김러","body":"뭔가 같이 하는 걸 좋아하는 사람. 활동이 곧 유대지. 그 동지애가 끈끈함을 만들어."}},
+    {"key":"d","image":"🏕️","label":"여행·나들이 같이 떠나기","result":{"title":"추억 동행러","body":"함께 떠나는 걸 사랑하는 사람. 새 경험을 나누지. 그 모험이 평생 추억으로 남아."}}
+  ],
+  "resultMode": "per_option", "shareText": "내 친구 모임 스타일은 '깊은 대화러' 🎈", "estSec": 5
+}

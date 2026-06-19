@@ -1,0 +1,10 @@
+{
+  "id": "1528", "category": "friends", "isAdult": false, "format": "this_or_that", "emoji": "⚖️",
+  "teaser": "둘 중 하나", "title": "친구 vs 약속 밸런스",
+  "question": "오랜만에 친구 모임과 다른 선약이 겹쳤어. 너는?",
+  "options": [
+    {"key":"a","label":"먼저 한 약속을 지킨다 📌","result":{"title":"신의 원칙러","body":"먼저 한 약속을 중시하는 사람. 순서와 신의를 지키지. 그 일관성이 너를 신뢰받게 해."}},
+    {"key":"b","label":"더 소중한 자리를 택한다 💞","result":{"title":"우선순위 솔직러","body":"마음이 가는 쪽을 택하는 사람. 솔직한 선택을 하지. 다만 양해는 정중히 구하면 완벽해."}}
+  ],
+  "resultMode": "per_option", "shareText": "약속 겹칠 때, 넌 원칙파? 마음파? ⚖️", "estSec": 4
+}

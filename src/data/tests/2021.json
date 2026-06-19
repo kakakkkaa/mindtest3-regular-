@@ -1,0 +1,10 @@
+{
+  "id": "2021", "category": "balance", "isAdult": false, "format": "this_or_that", "emoji": "📺",
+  "teaser": "둘 중 하나", "title": "평생 폰만 vs 평생 TV만",
+  "question": "평생 둘 중 하나만 쓴다면?",
+  "options": [
+    {"key":"a","label":"스마트폰만 (TV 없음) 📱","result":{"title":"모바일 자유러","body":"손안의 세상을 택한 사람. 어디서든 즐기는 자유가 중요하지. 그 선택이 요즘 너답게 현실적이야."}},
+    {"key":"b","label":"TV만 (폰 없음) 📺","result":{"title":"디지털 디톡스러","body":"큰 화면과 단절을 택한 사람. 폰 없는 평화를 상상하지. 그 선택이 의외로 부러운 여유야."}}
+  ],
+  "resultMode": "per_option", "shareText": "평생 폰만? TV만? 📺", "estSec": 4
+}

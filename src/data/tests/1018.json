@@ -1,0 +1,10 @@
+{
+  "id": "1018", "category": "love", "isAdult": false, "format": "this_or_that", "emoji": "🌙",
+  "teaser": "둘 중 하나", "title": "짝사랑 밸런스",
+  "question": "절대 안 이뤄질 짝사랑, 너의 선택은?",
+  "options": [
+    {"key":"a","label":"고백이라도 하고 후련하게 끝 🗣️","result":{"title":"후회 제로파","body":"안 해보고 후회하느니 부딪히는 사람. 결과보다 시도에 의미를 두지. 그 용기가 너를 성장시키고, 미련 없는 삶을 만들어."}},
+    {"key":"b","label":"말 안 하고 혼자 간직 🤫","result":{"title":"마음 보관러","body":"감정 자체를 소중히 여기는 사람. 들키지 않아도 그 설렘이 충분한 타입이야. 다만 마음을 너무 오래 가두진 마, 새 인연도 기다려."}}
+  ],
+  "resultMode": "per_option", "shareText": "짝사랑, 넌 고백파? 간직파? 🌙", "estSec": 4
+}

@@ -1,0 +1,12 @@
+{
+  "id": "1604", "category": "money_work", "isAdult": false, "format": "image_choice", "emoji": "💎",
+  "teaser": "끌리는 부의 모습 하나", "title": "부의 상징으로 보는 욕망",
+  "question": "'부자' 하면 가장 끌리는 이미지는?",
+  "options": [
+    {"key":"a","image":"🏠","label":"넓고 좋은 집","result":{"title":"안정 기반러","body":"든든한 보금자리를 꿈꾸는 사람. 안전한 토대가 곧 부지. 그 가치관이 흔들림 없는 삶을 만들어."}},
+    {"key":"b","image":"✈️","label":"자유로운 여행·경험","result":{"title":"경험 부자러","body":"돈=자유라 보는 사람. 어디든 갈 수 있음을 부로 여기지. 그 가치관이 인생을 풍부하게 채워."}},
+    {"key":"c","image":"⏰","label":"일 안 해도 되는 시간","result":{"title":"시간 부자러","body":"시간의 자유가 진짜 부인 사람. 돈으로 시간을 사고 싶어 하지. 그 통찰이 현명한 목표를 만들어."}},
+    {"key":"d","image":"🛍️","label":"갖고 싶은 거 다 사기","result":{"title":"소비 자유러","body":"원하는 걸 누리는 게 부인 사람. 솔직한 욕망이 있지. 그 분명함이 동기부여의 원천이야."}}
+  ],
+  "resultMode": "per_option", "shareText": "내 부의 상징은 '시간'이래 💎", "estSec": 5
+}

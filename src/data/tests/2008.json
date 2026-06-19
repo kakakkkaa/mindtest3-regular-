@@ -1,0 +1,10 @@
+{
+  "id": "2008", "category": "balance", "isAdult": false, "format": "this_or_that", "emoji": "🏝️",
+  "teaser": "둘 중 하나", "title": "무인도 혼자 vs 싫은 사람과",
+  "question": "1년간 둘 중 하나라면?",
+  "options": [
+    {"key":"a","label":"무인도에서 완전히 혼자 🏝️","result":{"title":"고독 감수러","body":"외로움보다 불편함이 싫은 사람. 혼자를 견딜 줄 알지. 그 독립심이 단단함의 증거야."}},
+    {"key":"b","label":"편한 곳에서 싫은 사람과 😤","result":{"title":"환경 우선러","body":"고독보단 갈등이 낫다 보는 사람. 혼자가 더 무섭지. 그 선택이 너의 관계 지향을 보여줘."}}
+  ],
+  "resultMode": "per_option", "shareText": "무인도 혼자? 싫은 사람과? 🏝️", "estSec": 4
+}

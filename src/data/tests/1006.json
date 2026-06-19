@@ -1,0 +1,10 @@
+{
+  "id": "1006", "category": "love", "isAdult": false, "format": "this_or_that", "emoji": "💍",
+  "teaser": "둘 중 하나", "title": "고백 스타일 밸런스",
+  "question": "고백한다면 너는 어느 쪽?",
+  "options": [
+    {"key":"a","label":"분위기 잡고 준비된 멘트로 🌹","result":{"title":"연출가 고백러","body":"평생 기억될 한 장면을 만들고 싶은 사람. 타이밍·장소·말까지 세팅하는 정성파야. 그 진심이 통하면 영화 같은 연애 시작."}},
+    {"key":"b","label":"감정 차오를 때 즉흥적으로 💥","result":{"title":"날것 직진러","body":"꾸미지 않은 진심이 제일 세다고 믿는 사람. 떨려도 그 순간을 못 참고 질러버리지. 다듬어지지 않은 그 솔직함이 매력이야."}}
+  ],
+  "resultMode": "per_option", "shareText": "넌 연출파? 즉흥파? 고백 스타일은 💍", "estSec": 4
+}

@@ -1,0 +1,10 @@
+{
+  "id": "2019", "category": "balance", "isAdult": false, "format": "this_or_that", "emoji": "🏆",
+  "teaser": "둘 중 하나", "title": "유명하지만 욕먹기 vs 평범하지만 평온",
+  "question": "둘 중 하나의 삶이라면?",
+  "options": [
+    {"key":"a","label":"엄청 유명하지만 안티도 많음 🌟","result":{"title":"주목 추구러","body":"존재감을 택한 사람. 욕먹어도 영향력이 낫다 보지. 그 대담함이 무대 위의 기질이야."}},
+    {"key":"b","label":"아무도 모르지만 평온한 삶 🌿","result":{"title":"평온 추구러","body":"조용한 행복을 택한 사람. 주목보다 마음의 평화지. 그 현명함이 진짜 행복을 알아봐."}}
+  ],
+  "resultMode": "per_option", "shareText": "유명하지만 욕먹기? 평범하지만 평온? 🏆", "estSec": 4
+}

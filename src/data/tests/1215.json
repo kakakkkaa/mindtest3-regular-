@@ -1,0 +1,10 @@
+{
+  "id": "1215", "category": "personality", "isAdult": false, "format": "this_or_that", "emoji": "🌅",
+  "teaser": "둘 중 하나", "title": "아침형 vs 저녁형",
+  "question": "너의 집중력이 가장 폭발하는 시간은?",
+  "options": [
+    {"key":"a","label":"이른 아침, 머리 맑을 때 🌅","result":{"title":"아침 활력러","body":"하루를 일찍 여는 부지런한 사람. 고요한 아침에 가장 또렷하지. 그 규칙적인 리듬이 삶을 안정시켜."}},
+    {"key":"b","label":"고요한 밤, 다들 잠든 후 🌙","result":{"title":"심야 몰입러","body":"밤에 영감이 솟는 올빼미. 방해 없는 밤이 너의 무대지. 그 집중의 깊이가 남다른 결과를 만들어."}}
+  ],
+  "resultMode": "per_option", "shareText": "넌 아침형? 저녁형? 🌅", "estSec": 4
+}

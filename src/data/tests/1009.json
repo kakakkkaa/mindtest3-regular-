@@ -1,0 +1,8 @@
+{
+  "id": "1009", "category": "love", "isAdult": false, "format": "short_answer", "emoji": "💭",
+  "teaser": "떠오르는 한 단어만", "title": "이상형 단어 테스트",
+  "question": "이상형 하면 가장 먼저 떠오르는 단어 하나는?",
+  "placeholder": "예: 다정함, 유머, 키...",
+  "reflection": {"title":"그 단어에 숨은 너의 결핍","body":"방금 적은 **{입력}**, 그건 사실 지금 네가 가장 채우고 싶은 마음이야. 사람은 자기에게 부족하거나 간절한 걸 상대에게서 찾거든. 외형이면 자신감을, 다정함이면 안정을, 유머면 가벼운 즐거움을 바라는 중. 이상형은 거울이야, 그 단어가 곧 너의 요즘 마음이지."},
+  "resultMode": "reflection", "shareText": "내 이상형 키워드는 '___'. 넌? 💭", "estSec": 6
+}

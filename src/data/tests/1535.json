@@ -1,0 +1,12 @@
+{
+  "id": "1535", "category": "friends", "isAdult": false, "format": "image_choice", "emoji": "📍",
+  "teaser": "끌리는 장소 하나", "title": "친구와의 추억 장소로 보는 우정",
+  "question": "친구와 가장 즐거웠던 장소는?",
+  "options": [
+    {"key":"a","image":"🏫","label":"학교·동네 추억 장소","result":{"title":"오래된 우정러","body":"오랜 시간 함께한 친구가 소중한 사람. 추억이 곧 보물이지. 그 깊은 역사가 단단한 우정을 만들어."}},
+    {"key":"b","image":"🍻","label":"단골 술집·맛집","result":{"title":"일상 공유러","body":"평범한 일상을 함께 나누는 사람. 자주 가는 곳이 곧 아지트지. 그 익숙함이 편안한 우정이야."}},
+    {"key":"c","image":"🏖️","label":"함께 떠난 여행지","result":{"title":"모험 추억러","body":"같이 떠난 경험을 사랑하는 사람. 특별한 순간을 함께 만들지. 그 추억이 우정을 빛나게 해."}},
+    {"key":"d","image":"🏠","label":"서로의 집","result":{"title":"찐친 편안러","body":"집까지 오가는 진짜 친한 사이를 아는 사람. 꾸밈없이 편하지. 그 거리 없음이 깊은 우정의 증거야."}}
+  ],
+  "resultMode": "per_option", "shareText": "내 우정 추억 장소는 '여행지'래 📍", "estSec": 5
+}

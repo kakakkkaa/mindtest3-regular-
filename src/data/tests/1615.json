@@ -1,0 +1,10 @@
+{
+  "id": "1615", "category": "money_work", "isAdult": false, "format": "this_or_that", "emoji": "💳",
+  "teaser": "둘 중 하나", "title": "소비 vs 절약 밸런스",
+  "question": "평소 너의 돈 쓰는 성향은?",
+  "options": [
+    {"key":"a","label":"아끼고 모으는 짠테크러 🐷","result":{"title":"절약 고수러","body":"한 푼도 허투루 안 쓰는 사람. 모으는 재미를 알지. 그 절제가 단단한 자산을 쌓아."}},
+    {"key":"b","label":"쓸 땐 확실히 쓰는 플렉스러 💸","result":{"title":"플렉스 만족러","body":"누릴 땐 제대로 누리는 사람. 돈은 쓰라고 있다 믿지. 그 태도가 삶에 활력을 줘, 균형만 챙기면 완벽."}}
+  ],
+  "resultMode": "per_option", "shareText": "돈 성향, 넌 절약파? 플렉스파? 💳", "estSec": 4
+}

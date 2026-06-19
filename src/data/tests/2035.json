@@ -1,0 +1,10 @@
+{
+  "id": "2035", "category": "balance", "isAdult": false, "format": "this_or_that", "emoji": "💫",
+  "teaser": "둘 중 하나", "title": "시간 여행 1회 vs 순간이동 무제한",
+  "question": "둘 중 하나의 능력이라면?",
+  "options": [
+    {"key":"a","label":"딱 한 번뿐인 시간 여행 ⏳","result":{"title":"한 방 의미러","body":"단 한 번의 기회를 택한 사람. 무게 있는 한 순간을 원하지. 그 진중함이 너의 깊이야."}},
+    {"key":"b","label":"무제한 순간이동 🌍","result":{"title":"일상 자유러","body":"매일의 편리를 택한 사람. 어디든 가는 자유가 낫지. 그 실용성이 현실적인 너를 보여줘."}}
+  ],
+  "resultMode": "per_option", "shareText": "시간 여행 1회? 순간이동 무제한? 💫", "estSec": 4
+}

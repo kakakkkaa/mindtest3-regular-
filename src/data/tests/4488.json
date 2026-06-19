@@ -1,0 +1,10 @@
+{
+  "id": "4488", "category": "adult", "isAdult": true, "format": "this_or_that", "emoji": "🌙",
+  "teaser": "19금 밸런스, 하나만", "title": "둘만의 밤 밸런스",
+  "question": "연인과의 밤, 더 끌리는 쪽은?",
+  "options": [
+    {"key":"a","label":"분위기 가득한 농밀한 밤 🕯️","result":{"title":"무드 밤러","body":"감각적인 분위기를 사랑하는 타입. 무르익은 무드가 곧 행복이지. 그 감성이 밤을 특별하게 해."}},
+    {"key":"b","label":"속마음 다 터놓는 솔직한 밤 💬","result":{"title":"진심 밤러","body":"마음을 나누는 밤을 사랑하는 타입. 몸보다 마음의 거리지. 그 깊은 교감이 진짜 친밀함을 만들어."}}
+  ],
+  "resultMode": "per_option", "shareText": "둘만의 밤, 넌 무드파? 진심파? 🌙", "estSec": 4
+}

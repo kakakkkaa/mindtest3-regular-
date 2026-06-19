@@ -1,0 +1,12 @@
+{
+  "id": "1804", "category": "weird", "isAdult": false, "format": "multi_choice", "emoji": "🪑",
+  "teaser": "엉뚱하게 하나", "title": "내가 사물이 된다면",
+  "question": "갑자기 집 안의 사물이 된다면, 뭐가 될 것 같아?",
+  "options": [
+    {"key":"a","label":"포근한 침대 🛏️","result":{"title":"안식 제공러","body":"사람을 쉬게 하는 존재. 곁에 있으면 편안해지지. 그 포근함이 너의 진짜 매력이야."}},
+    {"key":"b","label":"밝은 조명 💡","result":{"title":"분위기 메이커러","body":"공간을 환하게 밝히는 존재. 있으면 자리가 살지. 그 에너지가 주변을 따뜻하게 해."}},
+    {"key":"c","label":"창문 🪟","result":{"title":"세상 연결러","body":"안과 밖을 잇는 존재. 새로운 시선을 주지. 그 개방성이 사람들에게 환기가 돼."}},
+    {"key":"d","label":"조용한 시계 🕰️","result":{"title":"묵묵 한결러","body":"티 안 나게 제 역할을 하는 존재. 꾸준히 곁을 지키지. 그 성실함이 신뢰를 만들어."}}
+  ],
+  "resultMode": "per_option", "shareText": "내가 사물이면 '창문'이래 🪑", "estSec": 5
+}

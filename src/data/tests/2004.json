@@ -1,0 +1,10 @@
+{
+  "id": "2004", "category": "balance", "isAdult": false, "format": "this_or_that", "emoji": "🗣️",
+  "teaser": "둘 중 하나", "title": "말 못 함 vs 못 들음",
+  "question": "평생 둘 중 하나라면?",
+  "options": [
+    {"key":"a","label":"말을 못 하고 산다 🤐","result":{"title":"경청 수용러","body":"듣는 쪽을 택한 사람. 표현보다 받아들임을 견디지. 그 인내가 깊은 이해심을 보여줘."}},
+    {"key":"b","label":"소리를 못 듣고 산다 🙉","result":{"title":"표현 우선러","body":"말할 수 있음을 택한 사람. 내 목소리를 내는 게 중요하지. 그 자기표현 욕구가 너의 에너지야."}}
+  ],
+  "resultMode": "per_option", "shareText": "말 못 함? 못 들음? 🗣️", "estSec": 4
+}

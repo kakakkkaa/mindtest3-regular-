@@ -1,0 +1,12 @@
+{
+  "id": "1702", "category": "dream", "isAdult": false, "format": "image_choice", "emoji": "🏰",
+  "teaser": "끌리는 세계 하나", "title": "판타지 세계로 보는 내면의 욕구",
+  "question": "하루만 살 수 있는 판타지 세계는?",
+  "options": [
+    {"key":"a","image":"🧙","label":"마법이 존재하는 세계","result":{"title":"가능성 갈망러","body":"한계를 넘고 싶은 사람. 마법은 곧 자유로운 가능성이지. 현실에도 너만의 '마법' 하나쯤 부려봐."}},
+    {"key":"b","image":"🚀","label":"우주를 누비는 미래","result":{"title":"미지 탐험러","body":"새로운 세계를 동경하는 사람. 끝없는 우주처럼 호기심이 크지. 그 모험심이 일상도 넓혀줘."}},
+    {"key":"c","image":"🧚","label":"신비로운 요정의 숲","result":{"title":"평화 추구러","body":"고요하고 신비로운 걸 사랑하는 사람. 분주함에서 벗어나고 싶지. 작은 쉼이 너에게 그 숲이 되어줄 거야."}},
+    {"key":"d","image":"🐉","label":"용과 기사의 모험 세계","result":{"title":"도전 모험러","body":"스릴과 영웅 서사를 꿈꾸는 사람. 평범함은 노잼이지. 그 열정이 인생을 모험으로 만들어."}}
+  ],
+  "resultMode": "per_option", "shareText": "내가 살고 싶은 판타지는 '마법 세계'래 🏰", "estSec": 5
+}

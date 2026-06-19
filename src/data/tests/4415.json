@@ -1,0 +1,10 @@
+{
+  "id": "4415", "category": "adult", "isAdult": true, "format": "this_or_that", "emoji": "🎯",
+  "teaser": "19금 밸런스, 하나만", "title": "유혹 밸런스",
+  "question": "마음에 든 상대, 너의 공략법은?",
+  "options": [
+    {"key":"a","label":"내가 먼저 적극적으로 유혹 💋","result":{"title":"선제 유혹러","body":"기회를 잡으러 가는 타입. 망설임 없이 다가가지. 그 자신감이 가장 강력한 매력이야."}},
+    {"key":"b","label":"상대가 넘어오게 분위기만 깐다 🪤","result":{"title":"유도 설계러","body":"덫을 놓고 기다리는 전략가. 직접보단 분위기로 끌어당기지. 그 여유가 치명적이야."}}
+  ],
+  "resultMode": "per_option", "shareText": "유혹, 넌 선제파? 유도파? 🎯", "estSec": 4
+}

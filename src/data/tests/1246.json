@@ -1,0 +1,10 @@
+{
+  "id": "1246", "category": "personality", "isAdult": false, "format": "this_or_that", "emoji": "🔁",
+  "teaser": "둘 중 하나", "title": "루틴 vs 변주 밸런스",
+  "question": "일상에서 너는 어느 쪽이 편해?",
+  "options": [
+    {"key":"a","label":"익숙한 루틴의 안정감 🔄","result":{"title":"루틴 안정러","body":"반복 속에서 평화를 찾는 사람. 예측 가능함이 곧 안심이지. 그 규칙성이 흔들리지 않는 하루를 만들어."}},
+    {"key":"b","label":"매일 다른 변화의 신선함 🎲","result":{"title":"변주 추구러","body":"똑같은 게 지루한 사람. 작은 변화로 활력을 얻지. 그 다채로움이 인생을 심심하지 않게 해."}}
+  ],
+  "resultMode": "per_option", "shareText": "넌 루틴파? 변주파? 🔁", "estSec": 4
+}

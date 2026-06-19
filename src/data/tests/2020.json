@@ -1,0 +1,10 @@
+{
+  "id": "2020", "category": "balance", "isAdult": false, "format": "this_or_that", "emoji": "💑",
+  "teaser": "둘 중 하나", "title": "인기 많은 솔로 vs 평범한 커플",
+  "question": "둘 중 하나라면?",
+  "options": [
+    {"key":"a","label":"인기 폭발하지만 솔로 💃","result":{"title":"자유 인기러","body":"사랑받는 자유를 택한 사람. 한 명에 매이기보단 여유를 즐기지. 그 자신감이 너의 매력이야."}},
+    {"key":"b","label":"평범하지만 행복한 커플 💕","result":{"title":"안정 사랑러","body":"한 사람과의 행복을 택한 사람. 인기보다 진짜 사랑이지. 그 가치관이 따뜻한 관계를 만들어."}}
+  ],
+  "resultMode": "per_option", "shareText": "인기 많은 솔로? 평범한 커플? 💑", "estSec": 4
+}

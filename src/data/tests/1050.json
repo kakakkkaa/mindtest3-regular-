@@ -1,0 +1,10 @@
+{
+  "id": "1050", "category": "love", "isAdult": false, "format": "this_or_that", "emoji": "📲",
+  "teaser": "둘 중 하나", "title": "연락 주도권 밸런스",
+  "question": "연애 중 연락, 너는 보통 어느 쪽이야?",
+  "options": [
+    {"key":"a","label":"내가 먼저 자주 연락하는 편 🙋","result":{"title":"먼저 다가감러","body":"좋으면 표현이 앞서는 사람. 보고 싶으면 바로 연락하지. 그 솔직함이 사랑스럽지만, 가끔은 기다려주는 여유도 즐겨봐."}},
+    {"key":"b","label":"상대가 먼저 해주길 기다리는 편 🕰️","result":{"title":"기다림 선호러","body":"상대의 마음을 확인하고 싶은 사람. 먼저 오는 연락에서 사랑을 느끼지. 단, 둘 다 기다리면 침묵만 길어지니 가끔은 네가 먼저."}}
+  ],
+  "resultMode": "per_option", "shareText": "연락, 넌 먼저파? 기다림파? 📲", "estSec": 4
+}

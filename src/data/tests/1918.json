@@ -1,0 +1,10 @@
+{
+  "id": "1918", "category": "relationship", "isAdult": false, "format": "this_or_that", "emoji": "⚖️",
+  "teaser": "둘 중 하나", "title": "남의 갈등 밸런스",
+  "question": "주변 사람들이 다투고 있어. 너는?",
+  "options": [
+    {"key":"a","label":"중재하러 나선다 🕊️","result":{"title":"중재 해결러","body":"갈등을 못 본 척 못 하는 사람. 평화를 만들려 나서지. 그 책임감이 분위기를 회복시켜."}},
+    {"key":"b","label":"끼지 않고 거리를 둔다 🚶","result":{"title":"중립 거리러","body":"남의 갈등에 휘말리지 않는 사람. 선을 지키지. 그 신중함이 불필요한 분란을 막아."}}
+  ],
+  "resultMode": "per_option", "shareText": "남의 갈등에 넌 중재파? 거리파? ⚖️", "estSec": 4
+}

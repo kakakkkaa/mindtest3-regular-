@@ -1,0 +1,12 @@
+{
+  "id": "1204", "category": "personality", "isAdult": false, "format": "image_choice", "emoji": "🏠",
+  "teaser": "끌리는 공간 하나", "title": "끌리는 방으로 보는 내면",
+  "question": "지금 들어가 쉬고 싶은 방은?",
+  "options": [
+    {"key":"a","image":"📚","label":"책 가득한 서재","result":{"title":"사색하는 사람","body":"혼자만의 깊은 시간을 사랑하는 사람. 생각을 정리할 때 가장 너다워지지. 조용한 충전이 너의 에너지원이야."}},
+    {"key":"b","image":"🪴","label":"식물 가득한 햇살 방","result":{"title":"평온 추구러","body":"잔잔하고 따뜻한 안정을 찾는 사람. 자극보다 고요함에서 행복을 느끼지. 곁에 있으면 마음이 편안해지는 타입이야."}},
+    {"key":"c","image":"🎮","label":"취미 굿즈 가득한 방","result":{"title":"몰입 덕후러","body":"좋아하는 것에 푹 빠지는 사람. 자기만의 세계가 확실하지. 그 열정이 너를 가장 빛나게 해."}},
+    {"key":"d","image":"🛋️","label":"널찍하고 깔끔한 미니멀 방","result":{"title":"비움의 미학러","body":"단순함에서 자유를 느끼는 사람. 불필요한 걸 덜어낼 줄 알지. 그 명료함이 머릿속까지 깔끔하게 만들어."}}
+  ],
+  "resultMode": "per_option", "shareText": "내 내면의 방은 '서재'래 🏠", "estSec": 5
+}

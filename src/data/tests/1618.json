@@ -1,0 +1,10 @@
+{
+  "id": "1618", "category": "money_work", "isAdult": false, "format": "this_or_that", "emoji": "🔥",
+  "teaser": "둘 중 하나", "title": "삶의 방식 밸런스",
+  "question": "너의 돈과 인생 철학에 더 가까운 건?",
+  "options": [
+    {"key":"a","label":"지금을 즐기는 욜로 🎉","result":{"title":"욜로 만끽러","body":"현재의 행복을 중시하는 사람. 오늘이 곧 인생이지. 그 태도가 삶을 생생하게 채워."}},
+    {"key":"b","label":"일찍 모아 자유 얻는 파이어 🏝️","result":{"title":"파이어 설계러","body":"미래의 자유를 위해 오늘을 아끼는 사람. 계획적으로 달리지. 그 절제가 빠른 자유를 만들어."}}
+  ],
+  "resultMode": "per_option", "shareText": "넌 욜로파? 파이어파? 🔥", "estSec": 4
+}

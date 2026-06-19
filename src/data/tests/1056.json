@@ -1,0 +1,12 @@
+{
+  "id": "1056", "category": "love", "isAdult": false, "format": "image_choice", "emoji": "🌈",
+  "teaser": "끌리는 색 하나", "title": "색으로 보는 나의 연애 스타일",
+  "question": "내 연애를 색으로 표현한다면?",
+  "options": [
+    {"key":"a","image":"❤️","label":"정열의 레드","result":{"title":"뜨거운 직진러","body":"사랑에 화끈하게 빠지는 사람. 표현도 감정도 강렬하지. 그 뜨거움이 상대를 단숨에 사로잡아."}},
+    {"key":"b","image":"💙","label":"잔잔한 블루","result":{"title":"차분 신뢰러","body":"흔들림 없는 안정형 연애를 하는 사람. 깊고 고요한 사랑을 주지. 그 한결같음이 큰 안정감을 선물해."}},
+    {"key":"c","image":"💛","label":"따스한 옐로","result":{"title":"햇살 다정러","body":"곁에 있으면 환해지는 사람. 밝고 다정한 에너지로 사랑하지. 함께 있으면 마음이 따뜻해지는 타입이야."}},
+    {"key":"d","image":"💜","label":"몽환의 퍼플","result":{"title":"감성 신비러","body":"남다른 감성으로 사랑하는 사람. 둘만의 특별한 세계를 만들지. 알아갈수록 빠져드는 묘한 매력의 소유자야."}}
+  ],
+  "resultMode": "per_option", "shareText": "내 연애 색깔은 '퍼플'이래 🌈", "estSec": 5
+}

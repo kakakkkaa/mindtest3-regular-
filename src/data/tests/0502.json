@@ -1,0 +1,15 @@
+{
+  "id": "0502",
+  "category": "dream",
+  "isAdult": false,
+  "format": "short_answer",
+  "emoji": "🦸",
+  "teaser": "딱 하나만 적어봐",
+  "title": "초능력으로 보는 진짜 욕구",
+  "question": "딱 하나 초능력을 가진다면 뭘 갖고 싶어?",
+  "placeholder": "예: 순간이동, 독심술, 시간정지...",
+  "reflection": { "title": "그 능력이 들킨 네 마음", "body": "네가 고른 **{입력}**, 사실 그건 지금 네가 가장 갖고 싶은 '현실의 무언가'야. 이동·비행이면 자유를, 독심술이면 관계의 확신을, 시간 조작이면 여유를 원하는 중. 능력에 비친 건 결핍이 아니라 네가 향하고 싶은 방향이야." },
+  "resultMode": "reflection",
+  "shareText": "내가 갖고 싶은 초능력은 '___'!",
+  "estSec": 6
+}

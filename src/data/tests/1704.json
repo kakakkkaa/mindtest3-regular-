@@ -1,0 +1,10 @@
+{
+  "id": "1704", "category": "dream", "isAdult": false, "format": "this_or_that", "emoji": "🌀",
+  "teaser": "둘 중 하나", "title": "시간 여행 밸런스",
+  "question": "단 한 번의 시간 여행, 너의 선택은?",
+  "options": [
+    {"key":"a","label":"과거로 돌아가기 ⏪","result":{"title":"과거 지향러","body":"지난 시간에 마음이 머무는 사람. 추억이나 후회가 소중하지. 그건 네가 지나온 길을 깊이 새긴다는 증거야."}},
+    {"key":"b","label":"미래로 가보기 ⏩","result":{"title":"미래 지향러","body":"앞날이 궁금한 사람. 과거보다 가능성을 보지. 그 시선이 너를 늘 앞으로 나아가게 해."}}
+  ],
+  "resultMode": "per_option", "shareText": "시간 여행, 넌 과거? 미래? 🌀", "estSec": 4
+}

@@ -1,0 +1,10 @@
+{
+  "id": "2015", "category": "balance", "isAdult": false, "format": "this_or_that", "emoji": "🦗",
+  "teaser": "둘 중 하나", "title": "모기 없는 세상 vs 미세먼지 없는 세상",
+  "question": "하나만 사라진다면?",
+  "options": [
+    {"key":"a","label":"모기가 영원히 사라짐 🦟","result":{"title":"눈앞 평화러","body":"당장의 괴로움을 없애려는 사람. 여름밤의 평화가 절실하지. 그 현실적 선택이 공감을 줘."}},
+    {"key":"b","label":"미세먼지가 영원히 사라짐 🌫️","result":{"title":"큰그림 건강러","body":"근본적 문제를 택한 사람. 매일의 공기가 더 중요하다 보지. 그 통찰이 멀리 보는 시야야."}}
+  ],
+  "resultMode": "per_option", "shareText": "모기 없는 세상? 미세먼지 없는 세상? 🦗", "estSec": 4
+}

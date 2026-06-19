@@ -1,0 +1,12 @@
+{
+  "id": "1310", "category": "daily", "isAdult": false, "format": "image_choice", "emoji": "🍂",
+  "teaser": "끌리는 계절 하나", "title": "끌리는 계절로 보는 라이프 무드",
+  "question": "지금 가장 끌리는 계절은?",
+  "options": [
+    {"key":"a","image":"🌸","label":"봄","result":{"title":"설렘 시작러","body":"새로움과 시작을 사랑하는 사람. 꽃 피듯 활기가 도는 타입이지. 그 산뜻함이 일상에 생기를 더해."}},
+    {"key":"b","image":"🌊","label":"여름","result":{"title":"열정 활력러","body":"뜨겁고 신나는 걸 좋아하는 사람. 에너지가 넘치지. 그 활력이 주변까지 들뜨게 해."}},
+    {"key":"c","image":"🍂","label":"가을","result":{"title":"감성 사색러","body":"잔잔하고 깊은 분위기를 즐기는 사람. 노을 같은 정취에 끌리지. 그 감성이 일상에 운치를 더해."}},
+    {"key":"d","image":"❄️","label":"겨울","result":{"title":"아늑 코지러","body":"포근하고 고요한 걸 사랑하는 사람. 따뜻한 실내가 천국이지. 그 아늑함 추구가 마음에 평화를 줘."}}
+  ],
+  "resultMode": "per_option", "shareText": "내 라이프 무드 계절은 '가을'이래 🍂", "estSec": 4
+}

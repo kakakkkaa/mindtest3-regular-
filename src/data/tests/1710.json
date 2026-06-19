@@ -1,0 +1,10 @@
+{
+  "id": "1710", "category": "dream", "isAdult": false, "format": "this_or_that", "emoji": "🕊️",
+  "teaser": "둘 중 하나", "title": "능력 밸런스",
+  "question": "둘 중 하나를 평생 가진다면?",
+  "options": [
+    {"key":"a","label":"하늘을 자유롭게 나는 능력 🕊️","result":{"title":"비상 자유러","body":"높이 날아오르고 싶은 사람. 제약 없는 자유를 꿈꾸지. 그 마음이 너를 늘 더 넓은 세상으로 이끌어."}},
+    {"key":"b","label":"물속에서 숨 쉬며 사는 능력 🌊","result":{"title":"심해 탐험러","body":"미지의 깊은 곳에 끌리는 사람. 고요한 미스터리를 사랑하지. 그 호기심이 너만의 세계를 만들어."}}
+  ],
+  "resultMode": "per_option", "shareText": "넌 하늘파? 바다파? 🕊️", "estSec": 4
+}

@@ -1,0 +1,10 @@
+{
+  "id": "2037", "category": "balance", "isAdult": false, "format": "this_or_that", "emoji": "💗",
+  "teaser": "둘 중 하나", "title": "모두에게 호감 vs 한 사람의 깊은 사랑",
+  "question": "둘 중 하나만 가질 수 있다면?",
+  "options": [
+    {"key":"a","label":"모든 사람에게 두루 사랑받기 🌍","result":{"title":"두루 호감러","body":"넓은 호감을 택한 사람. 많은 이에게 사랑받고 싶지. 그 따뜻한 욕구가 너의 사교성을 보여줘."}},
+    {"key":"b","label":"단 한 사람의 깊은 사랑 💞","result":{"title":"깊은 사랑러","body":"진한 하나를 택한 사람. 넓이보다 깊이지. 그 가치관이 진짜 사랑을 아는 거야."}}
+  ],
+  "resultMode": "per_option", "shareText": "모두의 호감? 한 사람의 깊은 사랑? 💗", "estSec": 4
+}

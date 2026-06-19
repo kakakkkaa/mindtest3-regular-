@@ -1,0 +1,10 @@
+{
+  "id": "2016", "category": "balance", "isAdult": false, "format": "this_or_that", "emoji": "🧒",
+  "teaser": "둘 중 하나", "title": "동안 vs 노안",
+  "question": "평생 둘 중 하나라면?",
+  "options": [
+    {"key":"a","label":"평생 어려 보이는 동안 🧒","result":{"title":"동안 선호러","body":"젊어 보이는 걸 택한 사람. 어려 보이는 게 이득이라 보지. 그 선택이 무난하고 솔직해."}},
+    {"key":"b","label":"평생 나이 들어 보이는 노안 🧓","result":{"title":"무게감 선호러","body":"성숙해 보이는 걸 택한 사람. 신뢰감을 더 중시하지. 그 선택이 의외로 멋진 통찰이야."}}
+  ],
+  "resultMode": "per_option", "shareText": "평생 동안? 노안? 🧒", "estSec": 4
+}

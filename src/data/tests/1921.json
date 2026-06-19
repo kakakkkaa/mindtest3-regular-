@@ -1,0 +1,12 @@
+{
+  "id": "1921", "category": "relationship", "isAdult": false, "format": "multi_choice", "emoji": "🤲",
+  "teaser": "하나만", "title": "누가 나에게 의지할 때 너는",
+  "question": "누군가 너에게 기대고 도움을 청해. 너는?",
+  "options": [
+    {"key":"a","label":"기꺼이, 내 일처럼 도움 💪","result":{"title":"든든 조력러","body":"기대오면 마다 않는 사람. 돕는 데서 보람을 느끼지. 그 따뜻함이 신뢰의 중심이 돼."}},
+    {"key":"b","label":"돕되 내 선은 지킴 ⚖️","result":{"title":"건강 조력러","body":"도움과 한계를 둘 다 아는 사람. 무리하지 않지. 그 균형이 오래 돕는 비결이야."}},
+    {"key":"c","label":"부담되지만 거절은 못 함 😅","result":{"title":"마음약한 수락러","body":"거절이 어려운 따뜻한 사람. 떠맡고 끙끙대지. 가끔은 '나도 지금 힘들어'라고 말해도 돼."}},
+    {"key":"d","label":"의지받는 게 좀 부담스러움 😶","result":{"title":"독립 선호러","body":"기대고 기대받는 게 어색한 사람. 각자 해결을 선호하지. 그 독립성도 너의 일부지만, 가끔 손 내밀어도 좋아."}}
+  ],
+  "resultMode": "per_option", "shareText": "누가 의지하면 난 '든든 조력러' 🤲", "estSec": 5
+}

@@ -1,0 +1,13 @@
+node_modules
+dist
+dist-ssr
+*.local
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+.wrangler
+
+# tsc -b 컴포지트 빌드 산출물 (scripts/*.ts 원본만 커밋)
+scripts/*.js
+scripts/*.d.ts
+*.tsbuildinfo

@@ -1,0 +1,10 @@
+{
+  "id": "2029", "category": "balance", "isAdult": false, "format": "this_or_that", "emoji": "😴",
+  "teaser": "둘 중 하나", "title": "잠 안 자도 됨 vs 늘 푹 잘 잠",
+  "question": "둘 중 하나의 체질이라면?",
+  "options": [
+    {"key":"a","label":"하루 2시간만 자도 멀쩡 ⚡","result":{"title":"시간 부자러","body":"깨어있는 시간을 택한 사람. 하루를 길게 쓰고 싶지. 그 욕심이 부지런한 너를 보여줘."}},
+    {"key":"b","label":"자면 무조건 꿀잠·개운 🛌","result":{"title":"숙면 행복러","body":"질 좋은 잠을 택한 사람. 푹 자는 행복을 아는 거지. 그 선택이 휴식의 가치를 아는 너를 보여줘."}}
+  ],
+  "resultMode": "per_option", "shareText": "잠 안 자도 됨? 늘 꿀잠? 😴", "estSec": 4
+}

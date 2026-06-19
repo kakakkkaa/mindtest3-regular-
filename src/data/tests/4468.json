@@ -1,0 +1,12 @@
+{
+  "id": "4468", "category": "adult", "isAdult": true, "format": "image_choice", "emoji": "💡",
+  "teaser": "끌리는 조명 하나", "title": "조명으로 보는 무드 취향",
+  "question": "둘만의 밤, 가장 끌리는 조명은?",
+  "options": [
+    {"key":"a","image":"🕯️","label":"흔들리는 캔들 불빛","result":{"title":"감성 캔들러","body":"따뜻하게 흔들리는 빛을 사랑하는 타입. 로맨틱한 무드를 즐기지. 그 감성이 밤을 부드럽게 해."}},
+    {"key":"b","image":"🌙","label":"달빛만 드는 어둠","result":{"title":"은밀 어둠러","body":"보일 듯 말 듯한 어둠을 즐기는 타입. 어둠 속 긴장이 짜릿하지. 그 은밀함이 설렘을 키워."}},
+    {"key":"c","image":"💡","label":"은은한 무드등","result":{"title":"포근 무드등러","body":"아늑한 간접 조명을 좋아하는 타입. 편안한 분위기를 원하지. 그 안온함이 친밀함을 만들어."}},
+    {"key":"d","image":"🔴","label":"붉은 네온 무드","result":{"title":"강렬 네온러","body":"대담하고 농밀한 분위기를 즐기는 타입. 평범하지 않은 무드를 사랑하지. 그 감각이 특별한 밤을 만들어."}}
+  ],
+  "resultMode": "per_option", "shareText": "내 무드 조명은 '달빛 어둠'이래 💡", "estSec": 5
+}

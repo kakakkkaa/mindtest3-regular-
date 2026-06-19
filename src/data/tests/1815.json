@@ -1,0 +1,10 @@
+{
+  "id": "1815", "category": "weird", "isAdult": false, "format": "this_or_that", "emoji": "🔮",
+  "teaser": "직감으로 하나", "title": "선택 본능 테스트",
+  "question": "처음 보는 두 문, 직감으로 어디로?",
+  "options": [
+    {"key":"a","label":"빛이 새어 나오는 밝은 문 🚪","result":{"title":"양지 본능러","body":"밝고 확실한 쪽으로 끌리는 사람. 안전과 희망을 본능적으로 택하지. 그 긍정이 너를 좋은 길로 이끌어."}},
+    {"key":"b","label":"어둠에 잠긴 신비한 문 🌑","result":{"title":"미지 본능러","body":"알 수 없는 쪽에 끌리는 사람. 미스터리에 설레지. 그 모험심이 남다른 길을 열어."}}
+  ],
+  "resultMode": "per_option", "shareText": "직감 선택, 넌 밝은 문? 어두운 문? 🔮", "estSec": 4
+}

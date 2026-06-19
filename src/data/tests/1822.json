@@ -1,0 +1,10 @@
+{
+  "id": "1822", "category": "weird", "isAdult": false, "format": "this_or_that", "emoji": "🎲",
+  "teaser": "둘 중 하나", "title": "운명 vs 우연 밸런스",
+  "question": "인생은 어느 쪽에 더 가깝다고 느껴?",
+  "options": [
+    {"key":"a","label":"다 정해진 운명이 있다 🔮","result":{"title":"운명 신봉러","body":"흐름에 의미를 부여하는 사람. 일어나는 일엔 이유가 있다 믿지. 그 시선이 마음에 평온을 줘."}},
+    {"key":"b","label":"우연과 선택이 만든다 🎲","result":{"title":"자유의지러","body":"내 선택이 인생을 만든다 믿는 사람. 주체적으로 살지. 그 능동성이 너를 움직이게 해."}}
+  ],
+  "resultMode": "per_option", "shareText": "인생은 운명? 우연? 🎲", "estSec": 4
+}

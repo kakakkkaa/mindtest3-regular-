@@ -1,0 +1,10 @@
+{
+  "id": "1902", "category": "relationship", "isAdult": false, "format": "this_or_that", "emoji": "⚔️",
+  "teaser": "둘 중 하나", "title": "갈등 대처 밸런스",
+  "question": "사람 사이 갈등이 생겼을 때 너는?",
+  "options": [
+    {"key":"a","label":"바로 마주해 풀어버린다 🗣️","result":{"title":"정면 해결러","body":"문제를 덮지 않는 사람. 곪기 전에 푸는 게 낫다 믿지. 그 용기가 관계를 건강하게 해."}},
+    {"key":"b","label":"일단 피하고 시간을 둔다 🌫️","result":{"title":"회피 신중러","body":"감정이 가라앉길 기다리는 사람. 충돌을 줄이려 하지. 단, 너무 미루면 곪으니 한 번은 짚고 가."}}
+  ],
+  "resultMode": "per_option", "shareText": "갈등 대처, 넌 직면파? 회피파? ⚔️", "estSec": 4
+}

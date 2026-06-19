@@ -1,0 +1,12 @@
+{
+  "id": "1911", "category": "relationship", "isAdult": false, "format": "multi_choice", "emoji": "🙏",
+  "teaser": "솔직하게 하나", "title": "부탁할 때 너의 스타일",
+  "question": "누군가에게 도움을 청해야 할 때 너는?",
+  "options": [
+    {"key":"a","label":"솔직하고 명확하게 부탁 🗣️","result":{"title":"당당 요청러","body":"도움 청하는 걸 부끄러워 않는 사람. 명확히 말하지. 그 솔직함이 오히려 좋은 인상을 줘."}},
+    {"key":"b","label":"미안해서 한참 망설임 😅","result":{"title":"배려 망설임러","body":"폐 끼칠까 조심하는 사람. 부탁이 어렵지. 사람들은 의외로 돕는 걸 좋아하니 편하게 청해도 돼."}},
+    {"key":"c","label":"대가·보답 먼저 챙김 🤝","result":{"title":"공정 거래러","body":"받은 만큼 돌려주려는 사람. 일방적인 게 불편하지. 그 책임감이 관계를 건강하게 해."}},
+    {"key":"d","label":"웬만하면 혼자 해결, 부탁 안 함 💪","result":{"title":"독립 자력러","body":"스스로 해내려는 사람. 의존을 꺼리지. 단단하지만, 가끔은 기대는 것도 관계를 깊게 해."}}
+  ],
+  "resultMode": "per_option", "shareText": "부탁할 때 난 '독립 자력러' 🙏", "estSec": 5
+}

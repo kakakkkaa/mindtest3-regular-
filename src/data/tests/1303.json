@@ -1,0 +1,10 @@
+{
+  "id": "1303", "category": "daily", "isAdult": false, "format": "this_or_that", "emoji": "🍳",
+  "teaser": "둘 중 하나", "title": "집밥 vs 배달 밸런스",
+  "question": "오늘 저녁, 너의 기본 선택은?",
+  "options": [
+    {"key":"a","label":"직접 요리해 먹기 🍳","result":{"title":"집밥 정성러","body":"손수 차려 먹는 데서 만족을 얻는 사람. 과정을 즐기는 알뜰 살림꾼이지. 그 정성이 일상을 건강하게 채워."}},
+    {"key":"b","label":"앱 켜고 배달 주문 🛵","result":{"title":"편리 실속러","body":"시간과 에너지를 아끼는 효율파. 클릭 한 번의 자유를 즐기지. 그 합리성이 바쁜 일상을 가볍게 해."}}
+  ],
+  "resultMode": "per_option", "shareText": "저녁은 집밥파? 배달파? 🍳", "estSec": 4
+}

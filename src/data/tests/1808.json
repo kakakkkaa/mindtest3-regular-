@@ -1,0 +1,10 @@
+{
+  "id": "1808", "category": "weird", "isAdult": false, "format": "this_or_that", "emoji": "🧠",
+  "teaser": "직감으로 하나", "title": "좌뇌 vs 우뇌 직감 테스트",
+  "question": "아무 생각 없이, 지금 더 끌리는 쪽은?",
+  "options": [
+    {"key":"a","label":"또박또박 정리된 글씨 ✍️","result":{"title":"논리 좌뇌러","body":"질서와 분석에 강한 사람. 또렷한 것에 끌리지. 그 체계성이 너의 무기야."}},
+    {"key":"b","label":"자유롭게 휘갈긴 낙서 🎨","result":{"title":"감성 우뇌러","body":"직관과 창의에 강한 사람. 자유로운 것에 끌리지. 그 상상력이 너만의 색을 만들어."}}
+  ],
+  "resultMode": "per_option", "shareText": "직감 테스트, 넌 좌뇌? 우뇌? 🧠", "estSec": 4
+}

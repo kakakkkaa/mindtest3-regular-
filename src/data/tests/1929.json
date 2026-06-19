@@ -1,0 +1,12 @@
+{
+  "id": "1929", "category": "relationship", "isAdult": false, "format": "multi_choice", "emoji": "🌐",
+  "teaser": "하나만", "title": "나의 대인관계 스타일 종합",
+  "question": "한마디로, 너는 사람들과 어떻게 지내는 편이야?",
+  "options": [
+    {"key":"a","label":"누구와도 두루 잘 지내는 편 🤝","result":{"title":"두루 친화러","body":"사람을 가리지 않는 사람. 적응력이 좋지. 그 친화력이 폭넓은 인연을 만들어."}},
+    {"key":"b","label":"소수와 깊고 끈끈하게 💎","result":{"title":"소수 정예러","body":"진한 관계를 추구하는 사람. 양보다 질이지. 그 깊이가 평생 가는 인연을 만들어."}},
+    {"key":"c","label":"혼자도 편하고 사람도 좋아 ⚖️","result":{"title":"균형 자족러","body":"관계와 고독을 둘 다 아는 사람. 흔들림이 적지. 그 안정감이 건강한 관계를 만들어."}},
+    {"key":"d","label":"낯가리지만 친해지면 진국 🐚","result":{"title":"느린 진심러","body":"처음엔 어렵지만 알수록 깊은 사람. 시간이 너의 편이지. 그 진정성이 단단한 관계를 만들어."}}
+  ],
+  "resultMode": "per_option", "shareText": "내 대인관계 스타일은 '소수 정예러' 🌐", "estSec": 5
+}

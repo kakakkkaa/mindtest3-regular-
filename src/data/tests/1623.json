@@ -1,0 +1,10 @@
+{
+  "id": "1623", "category": "money_work", "isAdult": false, "format": "this_or_that", "emoji": "💡",
+  "teaser": "둘 중 하나", "title": "수입 전략 밸런스",
+  "question": "돈을 더 벌고 싶을 때 너는?",
+  "options": [
+    {"key":"a","label":"부업·N잡으로 수입원 늘리기 🔀","result":{"title":"멀티 수입러","body":"여러 수입원을 만드는 사람. 부지런히 기회를 넓히지. 그 추진력이 경제적 여유를 키워."}},
+    {"key":"b","label":"본업에 집중해 몸값 올리기 🎯","result":{"title":"본업 집중러","body":"한 우물을 깊게 파는 사람. 전문성으로 가치를 올리지. 그 집념이 탄탄한 커리어를 만들어."}}
+  ],
+  "resultMode": "per_option", "shareText": "수입 전략, 넌 N잡파? 본업파? 💡", "estSec": 4
+}

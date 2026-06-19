@@ -1,0 +1,10 @@
+{
+  "id": "2011", "category": "balance", "isAdult": false, "format": "this_or_that", "emoji": "🍜",
+  "teaser": "둘 중 하나", "title": "평생 라면 vs 평생 치킨",
+  "question": "평생 하나만 먹어야 한다면?",
+  "options": [
+    {"key":"a","label":"평생 라면 🍜","result":{"title":"소박 만족러","body":"부담 없는 행복을 택한 사람. 질리지 않는 친근함이지. 그 소박함이 공감을 부르는 매력이야."}},
+    {"key":"b","label":"평생 치킨 🍗","result":{"title":"화끈 만족러","body":"확실한 행복을 택한 사람. 치킨은 진리지. 그 솔직한 식욕이 활기를 더해."}}
+  ],
+  "resultMode": "per_option", "shareText": "평생 라면? 평생 치킨? 🍜", "estSec": 4
+}

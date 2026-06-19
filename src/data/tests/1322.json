@@ -1,0 +1,12 @@
+{
+  "id": "1322", "category": "daily", "isAdult": false, "format": "image_choice", "emoji": "👟",
+  "teaser": "끌리는 신발 하나", "title": "신발로 보는 라이프스타일",
+  "question": "신발장에서 가장 손이 가는 신발은?",
+  "options": [
+    {"key":"a","image":"👟","label":"편한 운동화","result":{"title":"활동 실용러","body":"많이 걷고 움직이는 활동파. 편안함이 곧 자유지. 그 실용성이 너를 어디든 가게 해."}},
+    {"key":"b","image":"🥾","label":"튼튼한 부츠","result":{"title":"개성 단단러","body":"자기 색이 분명한 사람. 어떤 길도 거뜬히 가지. 그 단단함이 멋스러운 매력이야."}},
+    {"key":"c","image":"👞","label":"깔끔한 구두·로퍼","result":{"title":"단정 격식러","body":"매무새를 챙기는 사람. 깔끔한 인상을 중시하지. 그 정돈됨이 신뢰를 줘."}},
+    {"key":"d","image":"🩴","label":"가벼운 샌들·슬리퍼","result":{"title":"여유 편안러","body":"느슨함을 즐기는 사람. 격식보다 편함을 택하지. 그 여유로움이 너를 자연스럽게 해."}}
+  ],
+  "resultMode": "per_option", "shareText": "내 라이프스타일 신발은 '운동화' 👟", "estSec": 5
+}

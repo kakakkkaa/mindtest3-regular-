@@ -1,0 +1,10 @@
+{
+  "id": "1428", "category": "food", "isAdult": false, "format": "this_or_that", "emoji": "🍳",
+  "teaser": "둘 중 하나", "title": "아침 식사 밸런스",
+  "question": "너의 아침 식사 패턴은?",
+  "options": [
+    {"key":"a","label":"꼭 챙겨 먹어야 힘이 남 🍞","result":{"title":"아침 충전러","body":"아침을 든든히 여는 사람. 먹어야 하루가 돌아가지. 그 규칙성이 컨디션을 지켜."}},
+    {"key":"b","label":"안 먹어, 점심에 몰아서 🚫","result":{"title":"아침 패스러","body":"아침보다 잠·여유를 택하는 사람. 자기 리듬이 분명하지. 그 솔직함이 너답게 편안해."}}
+  ],
+  "resultMode": "per_option", "shareText": "아침 식사, 넌 챙김파? 패스파? 🍳", "estSec": 4
+}

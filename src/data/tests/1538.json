@@ -1,0 +1,12 @@
+{
+  "id": "1538", "category": "friends", "isAdult": false, "format": "multi_choice", "emoji": "🫶",
+  "teaser": "하나만", "title": "나는 어떤 친구일까",
+  "question": "친구들에게 너는 한마디로 어떤 존재야?",
+  "options": [
+    {"key":"a","label":"힘들 때 가장 먼저 떠오르는 사람 🆘","result":{"title":"든든 버팀목러","body":"위기에 떠오르는 사람. 의지가 되는 존재지. 그 신뢰가 너를 특별한 친구로 만들어."}},
+    {"key":"b","label":"같이 있으면 무조건 웃긴 사람 😆","result":{"title":"행복 메이커러","body":"함께하면 즐거운 사람. 웃음을 주는 존재지. 그 유쾌함이 모두를 기분 좋게 해."}},
+    {"key":"c","label":"조용하지만 늘 곁에 있는 사람 🌿","result":{"title":"잔잔 동행러","body":"티 안 나게 곁을 지키는 사람. 묵묵한 존재지. 그 한결같음이 깊은 안정감을 줘."}},
+    {"key":"d","label":"솔직한 조언을 해주는 사람 🗣️","result":{"title":"진심 조언러","body":"바른말을 해주는 사람. 진짜 위하는 존재지. 그 진정성이 신뢰를 만들어."}}
+  ],
+  "resultMode": "per_option", "shareText": "친구들에게 난 '든든 버팀목러' 🫶", "estSec": 5
+}

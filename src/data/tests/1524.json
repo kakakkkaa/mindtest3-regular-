@@ -1,0 +1,12 @@
+{
+  "id": "1524", "category": "friends", "isAdult": false, "format": "image_choice", "emoji": "🤝",
+  "teaser": "끌리는 상징 하나", "title": "우정의 상징으로 보는 나",
+  "question": "나에게 우정을 상징하는 이미지는?",
+  "options": [
+    {"key":"a","image":"🌳","label":"든든한 큰 나무","result":{"title":"버팀목 우정러","body":"한결같이 곁을 지키는 사람. 흔들림 없는 신뢰가 강점이지. 그 든든함이 친구의 그늘이 돼."}},
+    {"key":"b","image":"🔥","label":"따뜻한 모닥불","result":{"title":"온기 우정러","body":"함께 있으면 따뜻해지는 사람. 정으로 사람을 모으지. 그 온기가 관계를 포근하게 해."}},
+    {"key":"c","image":"⚓","label":"흔들림 없는 닻","result":{"title":"안정 우정러","body":"위기에 더 단단해지는 사람. 폭풍 속 닻 같은 존재지. 그 든든함이 친구에게 안심을 줘."}},
+    {"key":"d","image":"🎈","label":"신나는 풍선","result":{"title":"즐거움 우정러","body":"함께하면 즐거운 사람. 가볍고 밝은 에너지가 있지. 그 발랄함이 우정을 신나게 해."}}
+  ],
+  "resultMode": "per_option", "shareText": "내 우정 상징은 '큰 나무'래 🤝", "estSec": 5
+}

@@ -1,0 +1,12 @@
+{
+  "id": "1916", "category": "relationship", "isAdult": false, "format": "multi_choice", "emoji": "🫂",
+  "teaser": "솔직하게 하나", "title": "위로받고 싶을 때 너는",
+  "question": "힘들 때 사람들에게 바라는 위로는?",
+  "options": [
+    {"key":"a","label":"말없이 그냥 곁에 있어주기 🤍","result":{"title":"곁 위로러","body":"존재만으로 위로받는 사람. 말보다 함께가 필요하지. 그 마음을 아는 사람 곁에서 가장 편안해져."}},
+    {"key":"b","label":"공감하고 들어주기 👂","result":{"title":"공감 위로러","body":"마음을 알아주길 바라는 사람. 들어주는 게 곧 위로지. 진심 어린 공감 한마디에 큰 힘을 얻어."}},
+    {"key":"c","label":"현실적인 조언·해결책 🛠️","result":{"title":"해결 위로러","body":"답을 함께 찾고 싶은 사람. 막연한 위로보단 방향이지. 그 명료함이 너를 다시 움직이게 해."}},
+    {"key":"d","label":"혼자 두기, 알아서 회복함 🚪","result":{"title":"자가 회복러","body":"혼자 추스르는 사람. 위로가 부담일 때도 있지. 그 단단함이 너를 지키지만, 가끔은 기대도 돼."}}
+  ],
+  "resultMode": "per_option", "shareText": "위로받고 싶을 때 난 '곁 위로러' 🫂", "estSec": 5
+}

@@ -1,0 +1,12 @@
+{
+  "id": "1516", "category": "friends", "isAdult": false, "format": "multi_choice", "emoji": "🗣️",
+  "teaser": "솔직하게 하나", "title": "험담 자리에서 너의 모습",
+  "question": "다른 친구 험담이 시작됐어. 너는?",
+  "options": [
+    {"key":"a","label":"슬쩍 화제 돌리거나 빠짐 🔀","result":{"title":"중립 회피러","body":"험담에 끼지 않는 사람. 분란을 만들지 않지. 그 신중함이 너를 신뢰받게 해."}},
+    {"key":"b","label":"'그래도 걔 이런 면도 있어' 변호 🛡️","result":{"title":"균형 변호러","body":"없는 사람도 챙기는 사람. 한쪽으로 쏠리지 않지. 그 공정함이 진짜 어른의 태도야."}},
+    {"key":"c","label":"맞장구치며 같이 풀어줌 😅","result":{"title":"분위기 동조러","body":"자리의 흐름을 맞추는 사람. 공감해주는 거지. 단, 험담은 돌고 도니 선은 지켜."}},
+    {"key":"d","label":"불편하면 그만하자고 말함 🙅","result":{"title":"소신 발언러","body":"할 말은 하는 사람. 불편함을 솔직히 표현하지. 그 용기가 자리를 건강하게 해."}}
+  ],
+  "resultMode": "per_option", "shareText": "험담 자리에서 난 '중립 회피러' 🗣️", "estSec": 5
+}

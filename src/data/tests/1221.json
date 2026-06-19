@@ -1,0 +1,10 @@
+{
+  "id": "1221", "category": "personality", "isAdult": false, "format": "this_or_that", "emoji": "🎲",
+  "teaser": "둘 중 하나", "title": "안전 vs 도전 밸런스",
+  "question": "안정적인 길과 모험적인 길, 너의 선택은?",
+  "options": [
+    {"key":"a","label":"검증된 안전한 길 🛣️","result":{"title":"안정 항해러","body":"예측 가능한 길에서 힘을 내는 사람. 리스크를 줄이는 현명함이 있지. 그 신중함이 너를 흔들리지 않게 지켜."}},
+    {"key":"b","label":"불확실해도 새로운 길 🧗","result":{"title":"도전 개척러","body":"가보지 않은 길에 설레는 사람. 실패보다 안 해본 걸 두려워하지. 그 용기가 너만의 스토리를 만들어."}}
+  ],
+  "resultMode": "per_option", "shareText": "넌 안전파? 도전파? 🎲", "estSec": 4
+}

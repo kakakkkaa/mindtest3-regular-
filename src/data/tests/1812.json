@@ -1,0 +1,12 @@
+{
+  "id": "1812", "category": "weird", "isAdult": false, "format": "image_choice", "emoji": "🌿",
+  "teaser": "끌리는 자연 하나", "title": "자연 요소로 보는 본질",
+  "question": "내 본질에 가장 가까운 자연은?",
+  "options": [
+    {"key":"a","image":"🔥","label":"불","result":{"title":"열정의 불꽃","body":"뜨겁게 타오르는 사람. 강한 에너지로 주변을 움직이지. 그 열정이 너의 핵심이야."}},
+    {"key":"b","image":"💧","label":"물","result":{"title":"유연한 흐름","body":"어떤 그릇에도 맞추는 사람. 부드럽게 적응하지. 그 유연함이 어디서든 너를 살아남게 해."}},
+    {"key":"c","image":"🌬️","label":"바람","result":{"title":"자유로운 바람","body":"매이지 않는 자유로운 영혼. 한곳에 머물지 않지. 그 가벼움이 너만의 매력이야."}},
+    {"key":"d","image":"⛰️","label":"땅","result":{"title":"든든한 대지","body":"흔들림 없이 받쳐주는 사람. 안정과 신뢰의 상징이지. 그 단단함이 사람을 기대게 해."}}
+  ],
+  "resultMode": "per_option", "shareText": "내 본질은 '바람'이래 🌿", "estSec": 5
+}

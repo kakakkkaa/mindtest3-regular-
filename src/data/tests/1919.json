@@ -1,0 +1,12 @@
+{
+  "id": "1919", "category": "relationship", "isAdult": false, "format": "image_choice", "emoji": "🔗",
+  "teaser": "끌리는 상징 하나", "title": "관계 상징으로 보는 나",
+  "question": "사람 사이 관계를 상징하는 이미지로 끌리는 건?",
+  "options": [
+    {"key":"a","image":"🌉","label":"이어주는 다리","result":{"title":"연결 메신저러","body":"사람 사이를 잇는 사람. 흩어진 이들을 모으지. 그 역할이 공동체를 따뜻하게 해."}},
+    {"key":"b","image":"🪟","label":"서로 비추는 창","result":{"title":"교감 거울러","body":"마음을 비추고 나누는 사람. 진솔한 교감을 사랑하지. 그 깊이가 관계를 단단하게 해."}},
+    {"key":"c","image":"🧱","label":"적당한 담장","result":{"title":"경계 존중러","body":"선이 분명한 사람. 거리감이 곧 배려라 믿지. 그 균형이 건강한 관계를 만들어."}},
+    {"key":"d","image":"🔥","label":"함께 쬐는 모닥불","result":{"title":"온기 공유러","body":"정으로 사람을 모으는 사람. 따뜻함을 나누지. 그 온기가 곁의 사람을 머물게 해."}}
+  ],
+  "resultMode": "per_option", "shareText": "내 관계 상징은 '이어주는 다리'래 🔗", "estSec": 5
+}

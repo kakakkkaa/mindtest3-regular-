@@ -1,0 +1,12 @@
+{
+  "id": "1503", "category": "friends", "isAdult": false, "format": "multi_choice", "emoji": "💬",
+  "teaser": "솔직하게 하나", "title": "단톡방에서의 나",
+  "question": "친구 단톡방에서 너는 보통?",
+  "options": [
+    {"key":"a","label":"대화 주도, 톡 폭격기 📨","result":{"title":"수다 주도러","body":"단톡을 살아 숨 쉬게 하는 사람. 끊긴 대화도 되살리지. 그 활기가 단톡의 생명력이야."}},
+    {"key":"b","label":"눈팅만, 가끔 'ㅋㅋ' 👀","result":{"title":"조용한 눈팅러","body":"보는 건 다 보지만 말은 아끼는 사람. 존재감 없이 함께하지. 그 편안한 거리감이 너의 스타일이야."}},
+    {"key":"c","label":"필요한 말만 깔끔하게 ✂️","result":{"title":"효율 소통러","body":"군더더기 없는 사람. 핵심만 전하지. 그 깔끔함이 단톡을 정돈해줘."}},
+    {"key":"d","label":"드립·짤로 분위기 담당 😎","result":{"title":"짤 장인러","body":"적재적소 드립으로 빵 터뜨리는 사람. 센스가 남다르지. 그 유머가 단톡을 즐겁게 해."}}
+  ],
+  "resultMode": "per_option", "shareText": "단톡방에서 난 '조용한 눈팅러' 💬", "estSec": 5
+}

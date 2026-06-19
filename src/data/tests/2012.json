@@ -1,0 +1,10 @@
+{
+  "id": "2012", "category": "balance", "isAdult": false, "format": "this_or_that", "emoji": "❤️",
+  "teaser": "둘 중 하나", "title": "짝사랑 마음 알기 vs 모르기",
+  "question": "내가 좋아하는 사람의 진심, 어느 쪽?",
+  "options": [
+    {"key":"a","label":"날 어떻게 생각하는지 다 알기 👀","result":{"title":"확실 추구러","body":"불확실함을 못 견디는 사람. 알아야 마음이 놓이지. 그 솔직함이 관계를 명확하게 해."}},
+    {"key":"b","label":"모른 채 설렘을 즐기기 💭","result":{"title":"설렘 즐김러","body":"두근거림 자체를 사랑하는 사람. 모르는 게 낭만이지. 그 감성이 일상을 설레게 해."}}
+  ],
+  "resultMode": "per_option", "shareText": "짝사랑 마음, 알래 모를래? ❤️", "estSec": 4
+}

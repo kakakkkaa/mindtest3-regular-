@@ -1,0 +1,12 @@
+{
+  "id": "1617", "category": "money_work", "isAdult": false, "format": "multi_choice", "emoji": "👜",
+  "teaser": "솔직하게 하나", "title": "명품·사치에 대한 태도",
+  "question": "비싼 명품, 너의 생각은?",
+  "options": [
+    {"key":"a","label":"가치 있으면 큰맘 먹고 산다 💎","result":{"title":"가치 소비러","body":"좋은 걸 누릴 줄 아는 사람. 만족에 투자하지. 그 태도가 삶의 질을 높여, 무리만 안 하면 완벽."}},
+    {"key":"b","label":"가성비가 최고, 굳이 명품은 X 🧮","result":{"title":"실속 합리러","body":"실용을 중시하는 사람. 브랜드보다 가치를 보지. 그 똑똑함이 돈을 알차게 써."}},
+    {"key":"c","label":"하나쯤 갖고 싶지만 부담 🥲","result":{"title":"동경 현실러","body":"갖고 싶지만 신중한 사람. 욕망과 현실 사이를 재지. 목표로 두면 좋은 동기가 될 거야."}},
+    {"key":"d","label":"관심 없음, 남 시선 신경 안 씀 😎","result":{"title":"무관심 마이웨이러","body":"남의 기준에 안 흔들리는 사람. 내 만족이 우선이지. 그 단단함이 진짜 멋이야."}}
+  ],
+  "resultMode": "per_option", "shareText": "명품에 대한 나는 '실속 합리러' 👜", "estSec": 5
+}

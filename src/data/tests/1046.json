@@ -1,0 +1,10 @@
+{
+  "id": "1046", "category": "love", "isAdult": false, "format": "this_or_that", "emoji": "🎢",
+  "teaser": "둘 중 하나", "title": "연애 가치 밸런스: 안정 vs 설렘",
+  "question": "오래 가는 연애를 위해 더 중요한 건?",
+  "options": [
+    {"key":"a","label":"흔들림 없는 안정과 신뢰 🛡️","result":{"title":"안정 신봉러","body":"편안함이 곧 사랑이라 믿는 사람. 불안 없는 관계에서 진짜 행복을 느끼지. 단단한 토대 위에서 오래 가는 연애를 만들어."}},
+    {"key":"b","label":"식지 않는 설렘과 자극 ✨","result":{"title":"설렘 신봉러","body":"두근거림이 사라지면 끝이라 보는 사람. 늘 새로움을 찾는 로맨티스트야. 권태를 깨는 노력으로 관계를 생생하게 유지하지."}}
+  ],
+  "resultMode": "per_option", "shareText": "오래 가려면 안정파? 설렘파? 🎢", "estSec": 4
+}

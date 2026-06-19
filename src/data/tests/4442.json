@@ -1,0 +1,10 @@
+{
+  "id": "4442", "category": "adult", "isAdult": true, "format": "this_or_that", "emoji": "🤫",
+  "teaser": "19금 밸런스, 하나만", "title": "연애 방식 밸런스",
+  "question": "더 짜릿한 연애는?",
+  "options": [
+    {"key":"a","label":"아무도 모르는 비밀 연애의 스릴 🤐","result":{"title":"비밀 스릴러","body":"둘만 아는 긴장감을 즐기는 타입. 숨겨진 사랑의 짜릿함을 사랑하지. 그 은밀함이 설렘을 키워."}},
+    {"key":"b","label":"당당히 공개하는 안정적인 연애 📢","result":{"title":"공개 안정러","body":"떳떳한 사랑을 원하는 타입. 숨기는 것보다 자랑이지. 그 당당함이 단단한 신뢰를 만들어."}}
+  ],
+  "resultMode": "per_option", "shareText": "연애, 넌 비밀 스릴? 공개 안정? 🤫", "estSec": 4
+}

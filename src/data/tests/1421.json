@@ -1,0 +1,12 @@
+{
+  "id": "1421", "category": "food", "isAdult": false, "format": "image_choice", "emoji": "🧁",
+  "teaser": "끌리는 디저트 하나", "title": "디저트로 보는 나의 취향",
+  "question": "디저트 카페, 손이 가는 메뉴는?",
+  "options": [
+    {"key":"a","image":"🍰","label":"부드러운 케이크","result":{"title":"부드러움 추구러","body":"포근하고 달콤한 걸 사랑하는 사람. 부드러운 행복을 즐기지. 그 다정한 취향이 너를 사랑스럽게 해."}},
+    {"key":"b","image":"🍫","label":"진한 초콜릿","result":{"title":"깊은 만족러","body":"진하고 풍부한 맛을 원하는 사람. 강렬한 한 입에 빠지지. 그 몰입이 너의 취향을 보여줘."}},
+    {"key":"c","image":"🍨","label":"시원한 아이스크림","result":{"title":"청량 즐김러","body":"시원하고 가벼운 걸 좋아하는 사람. 산뜻한 단맛을 택하지. 그 발랄함이 기분을 띄워."}},
+    {"key":"d","image":"🍮","label":"쫀득한 푸딩·젤리","result":{"title":"식감 마니아","body":"맛만큼 식감을 중시하는 사람. 쫀득한 재미를 즐기지. 그 섬세함이 너의 미각을 풍부하게 해."}}
+  ],
+  "resultMode": "per_option", "shareText": "내 디저트 취향은 '초콜릿'이래 🧁", "estSec": 5
+}

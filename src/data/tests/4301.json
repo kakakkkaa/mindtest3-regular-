@@ -1,0 +1,15 @@
+{
+  "id": "4301",
+  "category": "adult",
+  "isAdult": true,
+  "format": "short_answer",
+  "emoji": "😳",
+  "teaser": "한 단어로 솔직하게",
+  "title": "속마음 19금 단어 테스트",
+  "question": "연인에게 '이것만은 더 해줬으면' 하는 거 한 단어로?",
+  "placeholder": "예: 스킨십, 칭찬, 데이트...",
+  "reflection": { "title": "그 단어, 사실은 이런 신호야", "body": "방금 적은 **{입력}**, 그게 요즘 네 관계에서 가장 채우고 싶은 칸이야. 부족함이 아니라 '이만큼 더 가까워지고 싶다'는 솔직한 욕구의 표현. 부끄러워 말고 다음 데이트에서 살짝 흘려봐, 의외로 상대도 같은 생각 중일지 몰라." },
+  "resultMode": "reflection",
+  "shareText": "내가 더 바라는 건 '___'. 너는? 😳",
+  "estSec": 6
+}

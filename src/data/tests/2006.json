@@ -1,0 +1,10 @@
+{
+  "id": "2006", "category": "balance", "isAdult": false, "format": "this_or_that", "emoji": "📱",
+  "teaser": "둘 중 하나", "title": "카톡 공개 vs 검색기록 공개",
+  "question": "하나는 전부 공개해야 한다면?",
+  "options": [
+    {"key":"a","label":"내 모든 카톡 대화 💬","result":{"title":"대화 떳떳러","body":"남과의 대화는 깔끔한 사람. 검색기록만은 못 들킨다 싶지. 그 솔직한 우선순위가 웃음을 줘."}},
+    {"key":"b","label":"내 검색기록 전부 🔍","result":{"title":"호기심 떳떳러","body":"내 검색은 떳떳한 사람. 대화의 사생활을 더 지키고 싶지. 그 선택이 너의 관계 중시를 보여줘."}}
+  ],
+  "resultMode": "per_option", "shareText": "카톡 공개? 검색기록 공개? 📱", "estSec": 4
+}

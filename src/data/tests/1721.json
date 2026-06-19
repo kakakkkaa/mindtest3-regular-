@@ -1,0 +1,12 @@
+{
+  "id": "1721", "category": "dream", "isAdult": false, "format": "multi_choice", "emoji": "🐉",
+  "teaser": "상상해봐, 하나만", "title": "전설의 생물이 된다면",
+  "question": "신화 속 존재가 될 수 있다면?",
+  "options": [
+    {"key":"a","label":"하늘을 지배하는 용 🐉","result":{"title":"위엄 군림러","body":"강하고 위엄 있는 존재를 꿈꾸는 사람. 압도적인 힘에 끌리지. 그 포부가 너를 당당하게 해."}},
+    {"key":"b","label":"불사조, 재생의 상징 🔥","result":{"title":"불굴 회복러","body":"넘어져도 다시 일어나는 사람. 재생의 의미에 끌리지. 그 회복력이 너의 가장 큰 힘이야."}},
+    {"key":"c","label":"바다의 인어 🧜","result":{"title":"자유 영혼러","body":"미지의 세계를 자유로이 누비는 사람. 틀에 매이기 싫지. 그 자유로움이 너만의 매력이야."}},
+    {"key":"d","label":"숲의 유니콘 🦄","result":{"title":"순수 신비러","body":"맑고 신비로운 존재에 끌리는 사람. 특별한 아름다움을 동경하지. 그 순수함이 너의 결을 보여줘."}}
+  ],
+  "resultMode": "per_option", "shareText": "전설의 생물이 된다면 난 '불사조'! 🐉", "estSec": 5
+}

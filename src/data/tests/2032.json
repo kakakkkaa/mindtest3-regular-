@@ -1,0 +1,10 @@
+{
+  "id": "2032", "category": "balance", "isAdult": false, "format": "this_or_that", "emoji": "💪",
+  "teaser": "둘 중 하나", "title": "영원한 젊은 외모 vs 영원한 건강",
+  "question": "평생 둘 중 하나를 가진다면?",
+  "options": [
+    {"key":"a","label":"늙지 않는 젊은 외모 ✨","result":{"title":"외모 영생러","body":"보이는 젊음을 택한 사람. 거울 속 모습이 중요하지. 그 솔직함이 공감을 부르는 매력이야."}},
+    {"key":"b","label":"평생 아프지 않는 건강 🏃","result":{"title":"건강 영생러","body":"속의 튼튼함을 택한 사람. 결국 건강이 전부라 보지. 그 통찰이 가장 현명한 선택이야."}}
+  ],
+  "resultMode": "per_option", "shareText": "영원한 젊은 외모? 영원한 건강? 💪", "estSec": 4
+}

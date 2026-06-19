@@ -1,0 +1,10 @@
+{
+  "id": "2027", "category": "balance", "isAdult": false, "format": "this_or_that", "emoji": "👥",
+  "teaser": "둘 중 하나", "title": "얕은 친구 100명 vs 깊은 친구 1명",
+  "question": "둘 중 하나만 가질 수 있다면?",
+  "options": [
+    {"key":"a","label":"가볍게 아는 친구 100명 🎉","result":{"title":"넓은 연결러","body":"다양한 관계를 택한 사람. 폭넓은 인맥이 곧 자산이지. 그 사교성이 기회를 넓혀."}},
+    {"key":"b","label":"진심 나눌 친구 단 1명 💎","result":{"title":"깊은 우정러","body":"진짜 하나를 택한 사람. 양보다 질이지. 그 가치관이 평생 가는 우정을 만들어."}}
+  ],
+  "resultMode": "per_option", "shareText": "얕은 친구 100명? 깊은 친구 1명? 👥", "estSec": 4
+}

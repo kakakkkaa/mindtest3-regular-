@@ -1,0 +1,10 @@
+{
+  "id": "2033", "category": "balance", "isAdult": false, "format": "this_or_that", "emoji": "🎁",
+  "teaser": "둘 중 하나", "title": "평생 신상폰 무료 vs 평생 커피 무료",
+  "question": "평생 공짜로 받는다면?",
+  "options": [
+    {"key":"a","label":"매년 최신 스마트폰 무료 📱","result":{"title":"테크 선호러","body":"최신 기기를 택한 사람. 비싼 걸 아끼는 실속이지. 그 선택이 합리적인 너를 보여줘."}},
+    {"key":"b","label":"매일 좋아하는 커피 무료 ☕","result":{"title":"일상 행복러","body":"매일의 소소함을 택한 사람. 작지만 확실한 행복을 알지. 그 선택이 일상을 아는 너를 보여줘."}}
+  ],
+  "resultMode": "per_option", "shareText": "평생 신상폰? 평생 커피? 🎁", "estSec": 4
+}

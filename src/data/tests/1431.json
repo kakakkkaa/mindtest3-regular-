@@ -1,0 +1,12 @@
+{
+  "id": "1431", "category": "food", "isAdult": false, "format": "multi_choice", "emoji": "🍲",
+  "teaser": "하나만", "title": "국물 사랑으로 보는 취향",
+  "question": "국물 음식, 너에게 어떤 의미야?",
+  "options": [
+    {"key":"a","label":"국물 없으면 밥 못 먹음 🥣","result":{"title":"국물 필수러","body":"뜨끈한 국물에 안정을 찾는 사람. 한국인의 정석 입맛이지. 그 따뜻함이 너를 든든하게 해."}},
+    {"key":"b","label":"있으면 좋고 없어도 OK 🤷","result":{"title":"유연 무던러","body":"국물에 크게 연연 안 하는 사람. 뭐든 잘 먹는 무던파지. 그 융통성이 너를 편하게 해."}},
+    {"key":"c","label":"건더기만, 국물은 잘 안 먹음 🥢","result":{"title":"건더기 집중러","body":"알맹이를 챙기는 사람. 실속 있게 먹는 타입이지. 그 명확한 취향이 너답게 깔끔해."}},
+    {"key":"d","label":"국물까지 싹 비워야 완성 ✨","result":{"title":"완벽 마무리러","body":"끝까지 비워야 직성이 풀리는 사람. 정성스럽게 즐기지. 그 진심이 음식에 대한 예의야."}}
+  ],
+  "resultMode": "per_option", "shareText": "국물 사랑, 난 '국물 필수러' 🍲", "estSec": 5
+}

@@ -1,0 +1,12 @@
+{
+  "id": "1304", "category": "daily", "isAdult": false, "format": "image_choice", "emoji": "🏪",
+  "teaser": "끌리는 야식 하나", "title": "편의점 야식으로 보는 취향",
+  "question": "밤 11시 편의점, 손이 가는 건?",
+  "options": [
+    {"key":"a","image":"🍜","label":"컵라면","result":{"title":"클래식 만족러","body":"검증된 행복을 아는 사람. 밤의 컵라면만 한 게 없지. 그 소박한 즐거움이 너를 위로해."}},
+    {"key":"b","image":"🍫","label":"달달한 디저트","result":{"title":"당 충전러","body":"단맛으로 하루를 마무리하는 사람. 달콤함이 곧 보상이지. 그 작은 사치가 내일을 버티게 해."}},
+    {"key":"c","image":"🍗","label":"치킨·핫바 같은 든든한 거","result":{"title":"든든 본능러","body":"제대로 채워야 직성이 풀리는 사람. 야식도 푸짐하게가 신조지. 그 솔직한 식욕이 건강한 매력이야."}},
+    {"key":"d","image":"🥤","label":"음료·아이스크림","result":{"title":"가볍게 즐김러","body":"부담 없이 입을 달래는 사람. 무겁지 않게 마무리하지. 그 가벼움이 너를 산뜻하게 해."}}
+  ],
+  "resultMode": "per_option", "shareText": "내 편의점 야식 취향은 '컵라면' 🏪", "estSec": 5
+}

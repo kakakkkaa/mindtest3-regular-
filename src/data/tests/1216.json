@@ -1,0 +1,12 @@
+{
+  "id": "1216", "category": "personality", "isAdult": false, "format": "image_choice", "emoji": "🌦️",
+  "teaser": "끌리는 날씨 하나", "title": "날씨로 보는 요즘 마음",
+  "question": "지금 네 마음에 가장 가까운 날씨는?",
+  "options": [
+    {"key":"a","image":"☀️","label":"쨍한 맑음","result":{"title":"활짝 갠 마음","body":"요즘 컨디션도 기분도 좋은 상태. 의욕이 넘치고 뭐든 할 수 있을 것 같지. 이 에너지로 미뤘던 거 하나 시작해봐."}},
+    {"key":"b","image":"⛅","label":"구름 조금","result":{"title":"잔잔한 평온","body":"크게 좋지도 나쁘지도 않은 안정 모드. 무난하게 흘러가는 중이야. 이런 날엔 소소한 즐거움 하나면 충분해."}},
+    {"key":"c","image":"🌧️","label":"비 오는 날","result":{"title":"가라앉은 마음","body":"조금 지치고 센치한 상태. 쉬어가라는 마음의 신호일지도. 자책 말고 따뜻한 거 하나로 너를 다독여줘."}},
+    {"key":"d","image":"🌪️","label":"바람 부는 흐림","result":{"title":"뒤숭숭한 마음","body":"생각이 많고 어수선한 시기. 변화 앞에서 마음이 흔들리는 중이야. 다 정리하려 말고, 하나씩 천천히 풀어도 돼."}}
+  ],
+  "resultMode": "per_option", "shareText": "요즘 내 마음 날씨는 '비'래 🌦️", "estSec": 4
+}

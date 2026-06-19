@@ -1,0 +1,10 @@
+{
+  "id": "1419", "category": "food", "isAdult": false, "format": "this_or_that", "emoji": "🍞",
+  "teaser": "둘 중 하나", "title": "빵 vs 밥 밸런스",
+  "question": "주식으로 하나만 골라야 한다면?",
+  "options": [
+    {"key":"a","label":"고소한 빵, 베이커리 러버 🥐","result":{"title":"빵순이·빵돌이","body":"빵의 다채로움을 사랑하는 사람. 새로운 맛에 늘 설레지. 그 호기심이 입맛도 인생도 풍부하게 해."}},
+    {"key":"b","label":"든든한 밥, 한식 본능 🍚","result":{"title":"밥심 본능러","body":"밥 없으면 허전한 사람. 든든함이 곧 안정이지. 그 한결같음이 너의 뿌리 깊은 매력이야."}}
+  ],
+  "resultMode": "per_option", "shareText": "넌 빵파? 밥파? 🍞", "estSec": 4
+}

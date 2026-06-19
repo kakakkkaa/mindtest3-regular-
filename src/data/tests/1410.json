@@ -1,0 +1,12 @@
+{
+  "id": "1410", "category": "food", "isAdult": false, "format": "multi_choice", "emoji": "🍴",
+  "teaser": "하나만", "title": "새 맛집 도전 태도",
+  "question": "안 가본 식당, 너는 어떻게 골라?",
+  "options": [
+    {"key":"a","label":"리뷰·평점 꼼꼼히 보고 선택 ⭐","result":{"title":"검증 신중러","body":"실패를 싫어하는 사람. 정보로 무장하지. 그 꼼꼼함이 만족스러운 한 끼를 보장해."}},
+    {"key":"b","label":"끌리면 일단 들어가 본다 🚪","result":{"title":"즉흥 모험러","body":"감으로 도전하는 사람. 새로움이 곧 설렘이지. 그 모험심이 숨은 맛집을 발견하게 해."}},
+    {"key":"c","label":"가던 데만, 검증된 곳 고집 🔁","result":{"title":"단골 안정러","body":"익숙한 맛이 최고인 사람. 모험보다 확실함을 택하지. 그 일관성이 마음을 편하게 해."}},
+    {"key":"d","label":"누가 추천하면 그대로 따름 🗣️","result":{"title":"추천 신뢰러","body":"믿는 사람 말을 따르는 사람. 검증된 정보를 신뢰하지. 그 판단이 시간을 아껴줘."}}
+  ],
+  "resultMode": "per_option", "shareText": "새 맛집 고를 때 난 '즉흥 모험러' 🍴", "estSec": 5
+}

@@ -1,0 +1,12 @@
+{
+  "id": "1245", "category": "personality", "isAdult": false, "format": "multi_choice", "emoji": "🚨",
+  "teaser": "솔직하게 하나", "title": "위기 상황 첫 반응",
+  "question": "갑자기 큰 사고·문제가 터졌어. 너의 첫 반응은?",
+  "options": [
+    {"key":"a","label":"침착하게 상황부터 파악 🧊","result":{"title":"냉정 컨트롤러","body":"위기에 더 차분해지는 사람. 패닉 대신 분석을 택하지. 그 침착함이 모두를 안심시키는 닻이 돼."}},
+    {"key":"b","label":"일단 움직여 빠르게 대응 🏃","result":{"title":"즉각 행동러","body":"몸이 먼저 반응하는 사람. 멈추기보다 부딪히지. 그 순발력이 골든타임을 잡아."}},
+    {"key":"c","label":"머리 하얘져 잠깐 멈춤 😶","result":{"title":"순간 정지러","body":"충격에 잠시 얼어붙는 사람. 곧 정신 차리고 움직이지. 심호흡 한 번이면 회복이 빨라져."}},
+    {"key":"d","label":"도와줄 사람부터 부름 📞","result":{"title":"협력 동원러","body":"혼자보다 함께 푸는 사람. 도움을 청할 줄 아는 게 지혜지. 그 판단이 문제를 빨리 해결해."}}
+  ],
+  "resultMode": "per_option", "shareText": "위기에서 난 '냉정 컨트롤러' 🚨", "estSec": 5
+}

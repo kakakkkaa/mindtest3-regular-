@@ -1,0 +1,10 @@
+{
+  "id": "1036", "category": "love", "isAdult": false, "format": "this_or_that", "emoji": "💬",
+  "teaser": "둘 중 하나", "title": "애정 표현 밸런스",
+  "question": "연인 사이 애정 표현, 너는 어느 쪽이 좋아?",
+  "options": [
+    {"key":"a","label":"매일 '사랑해' 자주 말로 표현 🗨️","result":{"title":"표현 풍부러","body":"마음은 말해야 안다고 믿는 사람. 아낌없는 표현으로 상대를 안심시키지. 그 다정함이 관계를 늘 따뜻하게 유지해."}},
+    {"key":"b","label":"말보단 행동으로 묵묵히 🤲","result":{"title":"행동 진심러","body":"사랑은 보여주는 거라 믿는 사람. 말은 적어도 챙김은 가득하지. 상대가 이 언어를 읽어주면 누구보다 든든한 연인이야."}}
+  ],
+  "resultMode": "per_option", "shareText": "애정 표현, 넌 말파? 행동파? 💬", "estSec": 4
+}

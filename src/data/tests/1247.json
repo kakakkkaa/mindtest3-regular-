@@ -1,0 +1,12 @@
+{
+  "id": "1247", "category": "personality", "isAdult": false, "format": "image_choice", "emoji": "🎨",
+  "teaser": "끌리는 무늬 하나", "title": "무늬로 보는 내면의 결",
+  "question": "왠지 마음이 가는 무늬는?",
+  "options": [
+    {"key":"a","image":"🔵","label":"규칙적인 도트","result":{"title":"질서 안정러","body":"반복되는 규칙에서 편안함을 느끼는 사람. 정돈된 세계가 너를 안심시키지. 그 균형감이 단단한 토대가 돼."}},
+    {"key":"b","image":"🌊","label":"흐르는 물결","result":{"title":"유연 흐름러","body":"틀에 매이지 않는 자유로운 사람. 상황에 부드럽게 적응하지. 그 유연함이 어디서든 너를 살아남게 해."}},
+    {"key":"c","image":"⚡","label":"날카로운 지그재그","result":{"title":"역동 에너지러","body":"강렬하고 다이내믹한 사람. 정적인 건 답답하지. 그 역동성이 변화를 이끄는 힘이야."}},
+    {"key":"d","image":"🌸","label":"부드러운 꽃무늬","result":{"title":"따뜻 감성러","body":"섬세하고 다정한 결을 가진 사람. 작은 아름다움을 알아보지. 그 감성이 일상을 곱게 물들여."}}
+  ],
+  "resultMode": "per_option", "shareText": "내 내면의 결은 '물결'이래 🎨", "estSec": 5
+}

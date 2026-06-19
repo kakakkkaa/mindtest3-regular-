@@ -1,0 +1,12 @@
+{
+  "id": "1230", "category": "personality", "isAdult": false, "format": "image_choice", "emoji": "💎",
+  "teaser": "끌리는 보석 하나", "title": "보석으로 보는 나의 강점",
+  "question": "왠지 나를 닮은 보석은?",
+  "options": [
+    {"key":"a","image":"💎","label":"다이아몬드","result":{"title":"단단한 신념러","body":"쉽게 깨지지 않는 강인한 사람. 압박 속에서 더 단단해지지. 그 흔들림 없는 심지가 너의 빛이야."}},
+    {"key":"b","image":"💚","label":"에메랄드","result":{"title":"균형의 치유러","body":"안정과 조화를 주는 사람. 곁에 있으면 마음이 편해지지. 그 차분한 에너지가 주변을 치유해."}},
+    {"key":"c","image":"❤️","label":"루비","result":{"title":"열정의 불꽃러","body":"뜨거운 에너지를 품은 사람. 하고 싶은 게 분명하고 강렬하지. 그 열정이 사람들을 끌어당겨."}},
+    {"key":"d","image":"💙","label":"사파이어","result":{"title":"지혜의 통찰러","body":"깊고 차분한 지성의 사람. 핵심을 꿰뚫어 보지. 그 통찰이 어려운 순간에 길을 밝혀."}}
+  ],
+  "resultMode": "per_option", "shareText": "내 강점은 '사파이어'래 💎", "estSec": 5
+}

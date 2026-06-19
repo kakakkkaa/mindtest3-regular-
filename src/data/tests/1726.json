@@ -1,0 +1,12 @@
+{
+  "id": "1726", "category": "dream", "isAdult": false, "format": "image_choice", "emoji": "🌃",
+  "teaser": "끌리는 미래 하나", "title": "꿈꾸는 미래 도시로 보는 가치관",
+  "question": "살고 싶은 미래의 모습은?",
+  "options": [
+    {"key":"a","image":"🤖","label":"첨단 기술의 도시","result":{"title":"혁신 동경러","body":"발전과 편리함을 사랑하는 사람. 새로운 기술에 설레지. 그 진취성이 변화를 즐기게 해."}},
+    {"key":"b","image":"🌳","label":"자연과 공존하는 친환경 세상","result":{"title":"조화 추구러","body":"자연과의 균형을 꿈꾸는 사람. 지속 가능함을 중시하지. 그 가치관이 따뜻한 미래를 그려."}},
+    {"key":"c","image":"🚀","label":"우주로 뻗어나간 인류","result":{"title":"확장 비전러","body":"무한한 가능성을 꿈꾸는 사람. 경계 밖을 보지. 그 큰 그림이 너를 꿈꾸게 해."}},
+    {"key":"d","image":"🏡","label":"지금과 비슷한 따뜻한 일상","result":{"title":"소박 안정러","body":"변화보다 지금의 온기를 지키고 싶은 사람. 익숙한 행복을 사랑하지. 그 가치관이 마음을 편하게 해."}}
+  ],
+  "resultMode": "per_option", "shareText": "내가 꿈꾸는 미래는 '친환경 세상'이래 🌃", "estSec": 5
+}

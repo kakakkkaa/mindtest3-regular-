@@ -1,0 +1,12 @@
+{
+  "id": "1904", "category": "relationship", "isAdult": false, "format": "image_choice", "emoji": "💬",
+  "teaser": "끌리는 대화 하나", "title": "선호하는 대화로 보는 소통 스타일",
+  "question": "가장 편안하게 느끼는 대화는?",
+  "options": [
+    {"key":"a","image":"☕","label":"속마음 나누는 깊은 대화","result":{"title":"진심 소통러","body":"표면보다 본심을 나누는 사람. 깊은 대화에서 연결을 느끼지. 그 진정성이 관계를 단단하게 해."}},
+    {"key":"b","image":"😂","label":"가볍게 웃긴 수다","result":{"title":"유쾌 소통러","body":"웃음으로 거리를 좁히는 사람. 무거운 건 부담이지. 그 가벼움이 분위기를 편하게 해."}},
+    {"key":"c","image":"🧠","label":"지적인 토론·정보 교환","result":{"title":"지성 소통러","body":"생각을 주고받는 걸 즐기는 사람. 배움이 있는 대화를 사랑하지. 그 깊이가 매력적이야."}},
+    {"key":"d","image":"👂","label":"말없이 들어주는 시간","result":{"title":"경청 소통러","body":"듣는 게 편한 사람. 말보다 공감으로 이어지지. 그 따뜻함이 사람을 안심시켜."}}
+  ],
+  "resultMode": "per_option", "shareText": "내 소통 스타일은 '진심 소통러' 💬", "estSec": 5
+}

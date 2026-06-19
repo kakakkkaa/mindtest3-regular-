@@ -1,0 +1,10 @@
+{
+  "id": "4467", "category": "adult", "isAdult": true, "format": "this_or_that", "emoji": "💋",
+  "teaser": "19금 밸런스, 하나만", "title": "스킨십 결 밸런스",
+  "question": "더 끌리는 스킨십의 결은?",
+  "options": [
+    {"key":"a","label":"강렬하고 깊은 스킨십 🔥","result":{"title":"강렬 선호러","body":"진한 스킨십에서 설렘을 느끼는 타입. 뜨거운 순간을 사랑하지. 그 솔직한 욕구가 너의 매력이야."}},
+    {"key":"b","label":"부드럽고 잔잔한 스킨십 🤍","result":{"title":"부드러움 선호러","body":"잔잔한 손길에 녹는 타입. 강렬함보다 다정함이지. 그 따뜻함이 깊은 친밀함을 만들어."}}
+  ],
+  "resultMode": "per_option", "shareText": "스킨십, 넌 강렬파? 부드러움파? 💋", "estSec": 4
+}

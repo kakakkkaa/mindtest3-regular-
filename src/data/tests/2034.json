@@ -1,0 +1,10 @@
+{
+  "id": "2034", "category": "balance", "isAdult": false, "format": "this_or_that", "emoji": "🤫",
+  "teaser": "둘 중 하나", "title": "큰돈 비밀 vs 적은 돈 자랑",
+  "question": "둘 중 하나라면?",
+  "options": [
+    {"key":"a","label":"엄청난 부자지만 아무도 모름 🤐","result":{"title":"실속 만족러","body":"남의 시선 없는 부를 택한 사람. 인정보다 실리지. 그 단단함이 진짜 여유를 아는 거야."}},
+    {"key":"b","label":"적당한 부자인데 다들 부러워함 🌟","result":{"title":"인정 만족러","body":"부러움받는 걸 택한 사람. 인정도 행복의 일부지. 그 솔직함이 너의 동기부여를 보여줘."}}
+  ],
+  "resultMode": "per_option", "shareText": "큰돈 비밀? 적은 돈 자랑? 🤫", "estSec": 4
+}

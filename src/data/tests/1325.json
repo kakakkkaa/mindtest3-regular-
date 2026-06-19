@@ -1,0 +1,10 @@
+{
+  "id": "1325", "category": "daily", "isAdult": false, "format": "this_or_that", "emoji": "🚿",
+  "teaser": "둘 중 하나", "title": "샤워 타이밍 밸런스",
+  "question": "너는 주로 언제 샤워해?",
+  "options": [
+    {"key":"a","label":"아침에, 개운하게 시작 🌅","result":{"title":"아침 리셋러","body":"하루를 상쾌하게 여는 사람. 개운함으로 시동을 걸지. 그 산뜻함이 활기찬 하루를 만들어."}},
+    {"key":"b","label":"밤에, 하루를 씻어내고 🌙","result":{"title":"밤 정화러","body":"하루의 피로를 씻고 자는 사람. 깨끗하게 마무리해야 편하지. 그 습관이 포근한 잠을 선물해."}}
+  ],
+  "resultMode": "per_option", "shareText": "샤워, 넌 아침파? 밤파? 🚿", "estSec": 4
+}

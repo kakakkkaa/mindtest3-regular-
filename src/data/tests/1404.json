@@ -1,0 +1,12 @@
+{
+  "id": "1404", "category": "food", "isAdult": false, "format": "image_choice", "emoji": "🍱",
+  "teaser": "끌리는 음식 하나", "title": "끌리는 요리로 보는 성향",
+  "question": "오늘 딱 끌리는 음식 스타일은?",
+  "options": [
+    {"key":"a","image":"🍲","label":"든든한 한식","result":{"title":"기본 충실러","body":"익숙하고 든든한 걸 좋아하는 사람. 정직한 맛에서 안정을 찾지. 그 한결같음이 너의 편안한 매력이야."}},
+    {"key":"b","image":"🍜","label":"얼큰한 중식·면","result":{"title":"진한 만족러","body":"강하고 풍부한 맛을 즐기는 사람. 확실한 자극을 원하지. 그 솔직한 식욕이 활기를 더해."}},
+    {"key":"c","image":"🍣","label":"정갈한 일식","result":{"title":"섬세 미식러","body":"깔끔하고 정성스러운 걸 좋아하는 사람. 디테일을 음미하지. 그 섬세함이 너의 취향을 보여줘."}},
+    {"key":"d","image":"🍝","label":"분위기 있는 양식","result":{"title":"무드 즐김러","body":"맛과 분위기를 함께 즐기는 사람. 식사에 낭만을 더하지. 그 감각이 평범한 끼니를 특별하게 해."}}
+  ],
+  "resultMode": "per_option", "shareText": "오늘 내 끌리는 요리는 '일식'이래 🍱", "estSec": 5
+}

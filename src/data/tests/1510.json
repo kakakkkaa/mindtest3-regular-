@@ -1,0 +1,12 @@
+{
+  "id": "1510", "category": "friends", "isAdult": false, "format": "image_choice", "emoji": "🐝",
+  "teaser": "끌리는 동물 하나", "title": "동물로 보는 친구 포지션",
+  "question": "친구 사이에서 나는 어떤 동물 같아?",
+  "options": [
+    {"key":"a","image":"🐕","label":"강아지","result":{"title":"충성 다정러","body":"친구를 진심으로 아끼는 사람. 곁을 지키는 의리파지. 그 따뜻함이 우정의 든든한 버팀목이야."}},
+    {"key":"b","image":"🐰","label":"토끼","result":{"title":"사랑스러움러","body":"있으면 분위기가 환해지는 사람. 귀엽고 발랄한 매력이 있지. 그 에너지가 모임을 즐겁게 해."}},
+    {"key":"c","image":"🦉","label":"부엉이","result":{"title":"지혜 조언러","body":"고민 있으면 찾게 되는 사람. 차분한 통찰이 있지. 그 현명함이 친구들의 길잡이가 돼."}},
+    {"key":"d","image":"🐺","label":"늑대","result":{"title":"의리 단단러","body":"무리를 지키는 든든한 사람. 한번 친구는 끝까지지. 그 의리가 깊은 신뢰를 만들어."}}
+  ],
+  "resultMode": "per_option", "shareText": "친구들 사이 난 '부엉이'래 🐝", "estSec": 5
+}

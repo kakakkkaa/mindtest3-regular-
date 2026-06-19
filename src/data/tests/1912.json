@@ -1,0 +1,12 @@
+{
+  "id": "1912", "category": "relationship", "isAdult": false, "format": "image_choice", "emoji": "🐾",
+  "teaser": "끌리는 동물 하나", "title": "동물로 보는 대인관계 거리",
+  "question": "사람을 대하는 나는 어떤 동물 같아?",
+  "options": [
+    {"key":"a","image":"🐕","label":"강아지 — 다가가는 형","result":{"title":"적극 친밀러","body":"먼저 다가가는 따뜻한 사람. 거리감을 빨리 좁히지. 그 친화력이 관계를 쉽게 열어."}},
+    {"key":"b","image":"🐈","label":"고양이 — 거리 두는 형","result":{"title":"적정 거리러","body":"내 공간을 지키는 사람. 천천히 곁을 내주지. 그 신중함이 안정적인 관계를 만들어."}},
+    {"key":"c","image":"🐧","label":"펭귄 — 무리 어울림 형","result":{"title":"공동체 소속러","body":"무리 안에서 편안한 사람. 함께함을 사랑하지. 그 소속감이 너를 든든하게 해."}},
+    {"key":"d","image":"🦅","label":"독수리 — 독립 형","result":{"title":"독립 마이웨이러","body":"혼자서도 단단한 사람. 무리에 얽매이지 않지. 그 자립심이 너만의 멋이야."}}
+  ],
+  "resultMode": "per_option", "shareText": "내 대인관계 동물은 '고양이'래 🐾", "estSec": 5
+}

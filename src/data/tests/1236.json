@@ -1,0 +1,12 @@
+{
+  "id": "1236", "category": "personality", "isAdult": false, "format": "image_choice", "emoji": "🌟",
+  "teaser": "끌리는 빛 하나", "title": "빛으로 보는 나의 매력",
+  "question": "나를 비추는 빛을 고른다면?",
+  "options": [
+    {"key":"a","image":"🔥","label":"활활 타는 모닥불","result":{"title":"온기 매력러","body":"곁에 있으면 따뜻해지는 사람. 사람을 끌어모으는 정이 있지. 그 다정한 온기가 너의 매력이야."}},
+    {"key":"b","image":"⭐","label":"또렷한 별빛","result":{"title":"선명 존재감러","body":"멀리서도 눈에 띄는 사람. 자기 색이 분명하지. 그 또렷함이 너를 기억에 남게 해."}},
+    {"key":"c","image":"🕯️","label":"은은한 촛불","result":{"title":"잔잔 매력러","body":"화려하진 않지만 오래 머무는 사람. 알수록 빠지는 은은함이 있지. 그 깊이가 진짜 매력이야."}},
+    {"key":"d","image":"🌈","label":"다채로운 무지개","result":{"title":"다재다능러","body":"여러 색을 가진 입체적인 사람. 어떤 자리에서도 빛을 내지. 그 다양함이 너를 질리지 않게 해."}}
+  ],
+  "resultMode": "per_option", "shareText": "내 매력은 '촛불'이래 🌟", "estSec": 5
+}

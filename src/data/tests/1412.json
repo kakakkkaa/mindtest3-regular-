@@ -1,0 +1,12 @@
+{
+  "id": "1412", "category": "food", "isAdult": false, "format": "image_choice", "emoji": "🍜",
+  "teaser": "끌리는 면 하나", "title": "면 요리로 보는 기분",
+  "question": "지금 딱 먹고 싶은 면 요리는?",
+  "options": [
+    {"key":"a","image":"🍜","label":"뜨끈한 국물 라면","result":{"title":"위로 갈망러","body":"따뜻한 국물에 마음이 녹는 사람. 지금 위로가 필요한지도. 뜨끈한 한 그릇으로 너를 다독여줘."}},
+    {"key":"b","image":"🍝","label":"꾸덕한 파스타","result":{"title":"기분전환러","body":"분위기 있는 한 끼를 원하는 사람. 평범함에서 벗어나고 싶지. 작은 사치 하나가 기분을 바꿔줄 거야."}},
+    {"key":"c","image":"🍲","label":"얼큰한 짬뽕·우동","result":{"title":"확실 충전러","body":"진하고 든든한 걸 원하는 사람. 에너지가 필요한 상태지. 화끈한 한 그릇으로 텐션을 올려봐."}},
+    {"key":"d","image":"🥗","label":"시원한 비빔·냉면","result":{"title":"산뜻 추구러","body":"무겁지 않게 즐기고 싶은 사람. 개운함을 원하는 중이야. 상큼한 한 그릇이 기분을 가볍게 해줄 거야."}}
+  ],
+  "resultMode": "per_option", "shareText": "지금 내 기분 면 요리는 '라면'이래 🍜", "estSec": 5
+}

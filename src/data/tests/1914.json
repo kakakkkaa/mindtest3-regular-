@@ -1,0 +1,10 @@
+{
+  "id": "1914", "category": "relationship", "isAdult": false, "format": "this_or_that", "emoji": "👀",
+  "teaser": "둘 중 하나", "title": "사회생활 밸런스",
+  "question": "사회생활에서 너에게 더 가까운 건?",
+  "options": [
+    {"key":"a","label":"솔직하게 내 색 드러내기 🎨","result":{"title":"솔직 표현러","body":"가식 없이 나를 보여주는 사람. 진짜 모습으로 승부하지. 그 솔직함이 진정한 관계를 만들어."}},
+    {"key":"b","label":"눈치껏 맞추며 둥글게 🌀","result":{"title":"센스 적응러","body":"분위기를 읽고 맞추는 사람. 마찰을 줄이지. 그 사회성이 어디서든 너를 편하게 해."}}
+  ],
+  "resultMode": "per_option", "shareText": "사회생활, 넌 솔직파? 눈치파? 👀", "estSec": 4
+}

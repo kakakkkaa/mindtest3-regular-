@@ -1,0 +1,12 @@
+{
+  "id": "4475", "category": "adult", "isAdult": true, "format": "image_choice", "emoji": "🎬",
+  "teaser": "끌리는 장르 하나", "title": "로맨스 장르로 보는 연애 판타지",
+  "question": "내 연애를 19금 로맨스로 만든다면 어떤 톤?",
+  "options": [
+    {"key":"a","image":"🔥","label":"불꽃 튀는 격정 로맨스","result":{"title":"격정 판타지러","body":"강렬하고 뜨거운 사랑을 꿈꾸는 타입. 밍밍한 건 노잼이지. 그 열정이 관계를 생생하게 해."}},
+    {"key":"b","image":"🌹","label":"애틋한 슬로우 로맨스","result":{"title":"애틋 판타지러","body":"천천히 무르익는 사랑을 꿈꾸는 타입. 빌드업의 깊이를 사랑하지. 그 여운이 너의 결이야."}},
+    {"key":"c","image":"😏","label":"밀당 가득 텐션 로맨스","result":{"title":"텐션 판타지러","body":"티격태격 케미를 꿈꾸는 타입. 긴장감이 곧 재미지. 그 다이내믹함이 관계를 짜릿하게 해."}},
+    {"key":"d","image":"🌙","label":"은밀한 비밀 로맨스","result":{"title":"비밀 판타지러","body":"둘만 아는 사랑을 꿈꾸는 타입. 숨겨진 긴장이 짜릿하지. 그 은밀함이 설렘을 키워."}}
+  ],
+  "resultMode": "per_option", "shareText": "내 연애 판타지 장르는 '격정 로맨스'래 🎬", "estSec": 5
+}

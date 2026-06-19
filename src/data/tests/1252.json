@@ -1,0 +1,12 @@
+{
+  "id": "1252", "category": "personality", "isAdult": false, "format": "image_choice", "emoji": "🚗",
+  "teaser": "끌리는 운전 스타일 하나", "title": "운전으로 보는 인생 사는 법",
+  "question": "내 인생을 자동차 운전에 비유하면?",
+  "options": [
+    {"key":"a","image":"🏎️","label":"빠르게 질주","result":{"title":"속도 추구러","body":"목표를 향해 빠르게 달리는 사람. 멈춰 있는 걸 못 견디지. 그 추진력이 너를 멀리 데려가, 가끔 풍경도 봐줘."}},
+    {"key":"b","image":"🚙","label":"안전하게 정속","result":{"title":"안정 주행러","body":"무리 없이 꾸준히 가는 사람. 사고 없는 길을 택하지. 그 신중함이 결국 멀리 가는 비결이야."}},
+    {"key":"c","image":"🛻","label":"내키는 대로 드라이브","result":{"title":"자유 유랑러","body":"정해진 길 없이 흐르는 사람. 목적지보다 여정을 즐기지. 그 자유로움이 인생을 모험으로 만들어."}},
+    {"key":"d","image":"🚐","label":"사람들 태우고 함께","result":{"title":"동행 운전러","body":"혼자보다 함께 가는 사람. 곁의 사람을 챙기며 달리지. 그 따뜻함이 여정을 풍성하게 해."}}
+  ],
+  "resultMode": "per_option", "shareText": "내 인생 운전은 '자유 유랑러'! 🚗", "estSec": 5
+}

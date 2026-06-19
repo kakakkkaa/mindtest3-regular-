@@ -1,0 +1,10 @@
+{
+  "id": "1227", "category": "personality", "isAdult": false, "format": "this_or_that", "emoji": "⚖️",
+  "teaser": "둘 중 하나", "title": "솔직함 vs 배려 밸런스",
+  "question": "친구의 별로인 선택, 너는?",
+  "options": [
+    {"key":"a","label":"아니다 싶으면 솔직하게 말함 🗣️","result":{"title":"직언 진심러","body":"진짜 위하면 쓴소리도 한다는 사람. 듣기 좋은 말보다 도움 되는 말을 택하지. 그 진정성이 깊은 신뢰를 만들어."}},
+    {"key":"b","label":"상처될까 봐 돌려 말하거나 응원 🤍","result":{"title":"배려 응원러","body":"상대 마음을 먼저 챙기는 사람. 선택을 존중하며 곁을 지키지. 그 따뜻함이 사람을 편안하게 해."}}
+  ],
+  "resultMode": "per_option", "shareText": "넌 솔직파? 배려파? ⚖️", "estSec": 4
+}

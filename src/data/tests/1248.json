@@ -1,0 +1,12 @@
+{
+  "id": "1248", "category": "personality", "isAdult": false, "format": "multi_choice", "emoji": "🔙",
+  "teaser": "솔직하게 하나", "title": "후회를 다루는 방식",
+  "question": "지난 선택이 자꾸 후회될 때, 너는?",
+  "options": [
+    {"key":"a","label":"교훈 챙기고 빠르게 넘김 ➡️","result":{"title":"전진 회복러","body":"후회를 짧게 끝내는 사람. 과거보다 다음을 보지. 그 회복력이 너를 가볍게 나아가게 해."}},
+    {"key":"b","label":"한참 곱씹으며 자책 🌀","result":{"title":"깊은 반추러","body":"후회를 오래 품는 사람. 그만큼 진지하게 사는 거지. 다만 자책은 적당히, 너에게도 관대해도 돼."}},
+    {"key":"c","label":"'그럴 만했어' 합리화로 마무리 🤷","result":{"title":"수용 정리러","body":"지난 일을 받아들이는 사람. 자책 대신 의미를 부여하지. 그 긍정이 마음을 편하게 해."}},
+    {"key":"d","label":"애초에 후회 잘 안 함 😎","result":{"title":"노후회 직진러","body":"선택에 미련을 안 두는 사람. 그 순간 최선이었다 믿지. 그 쿨함이 너를 자유롭게 해."}}
+  ],
+  "resultMode": "per_option", "shareText": "후회를 다룰 때 난 '전진 회복러' 🔙", "estSec": 5
+}

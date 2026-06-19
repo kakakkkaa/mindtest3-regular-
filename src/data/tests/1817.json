@@ -1,0 +1,12 @@
+{
+  "id": "1817", "category": "weird", "isAdult": false, "format": "image_choice", "emoji": "🗝️",
+  "teaser": "끌리는 상징 하나", "title": "신비 상징으로 보는 잠재 욕망",
+  "question": "왠지 끌리는 신비로운 상징은?",
+  "options": [
+    {"key":"a","image":"🌙","label":"초승달","result":{"title":"성장 욕망러","body":"차오를 가능성에 끌리는 사람. 지금보다 나아지고 싶지. 그 욕망이 너를 키우는 힘이야."}},
+    {"key":"b","image":"🔮","label":"수정구","result":{"title":"통찰 욕망러","body":"보이지 않는 걸 알고 싶은 사람. 미래와 진실이 궁금하지. 그 호기심이 깊은 통찰로 이어져."}},
+    {"key":"c","image":"🗝️","label":"오래된 열쇠","result":{"title":"해답 욕망러","body":"닫힌 무언가를 열고 싶은 사람. 풀고 싶은 게 있는 거지. 그 의지가 막힌 길을 뚫어."}},
+    {"key":"d","image":"🕯️","label":"촛불","result":{"title":"위안 욕망러","body":"작은 빛에서 위로를 찾는 사람. 따뜻함이 고픈 상태지. 그 마음을 스스로에게도 건네줘."}}
+  ],
+  "resultMode": "per_option", "shareText": "내 잠재 욕망 상징은 '오래된 열쇠'래 🗝️", "estSec": 5
+}

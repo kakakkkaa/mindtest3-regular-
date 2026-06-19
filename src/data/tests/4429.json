@@ -1,0 +1,10 @@
+{
+  "id": "4429", "category": "adult", "isAdult": true, "format": "this_or_that", "emoji": "🎭",
+  "teaser": "19금 밸런스, 하나만", "title": "연애 주도권 밸런스",
+  "question": "연애에서 너는 어느 쪽이 편해?",
+  "options": [
+    {"key":"a","label":"내가 리드하는 연애 👑","result":{"title":"리드 주도러","body":"분위기와 흐름을 이끄는 타입. 주도권을 쥘 때 편안하지. 그 자신감이 관계를 이끄는 매력이야."}},
+    {"key":"b","label":"상대가 리드해주는 연애 🫶","result":{"title":"맡김 안정러","body":"이끌어주는 상대에게 편안함을 느끼는 타입. 기댈 수 있는 관계를 좋아하지. 그 신뢰가 깊은 안정감을 줘."}}
+  ],
+  "resultMode": "per_option", "shareText": "연애 주도권, 넌 리드파? 맡김파? 🎭", "estSec": 4
+}

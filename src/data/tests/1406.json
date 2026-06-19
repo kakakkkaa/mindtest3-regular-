@@ -1,0 +1,10 @@
+{
+  "id": "1406", "category": "food", "isAdult": false, "format": "this_or_that", "emoji": "🍜",
+  "teaser": "둘 중 하나, 영원한 고민", "title": "짜장 vs 짬뽕",
+  "question": "중국집 왔다! 너의 선택은?",
+  "options": [
+    {"key":"a","label":"고소달콤 짜장면 🖤","result":{"title":"안정 정착러","body":"실패 없는 선택을 사랑하는 사람. 익숙한 만족을 택하지. 그 한결같음이 마음을 편하게 해."}},
+    {"key":"b","label":"얼큰시원 짬뽕 🌶️","result":{"title":"자극 모험러","body":"화끈한 한 그릇을 원하는 사람. 강한 맛에서 살아나지. 그 에너지가 식사를 이벤트로 만들어."}}
+  ],
+  "resultMode": "per_option", "shareText": "넌 짜장파? 짬뽕파? 🍜", "estSec": 4
+}

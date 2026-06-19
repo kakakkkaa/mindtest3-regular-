@@ -1,0 +1,10 @@
+{
+  "id": "1602", "category": "money_work", "isAdult": false, "format": "this_or_that", "emoji": "💼",
+  "teaser": "둘 중 하나", "title": "직업 가치 밸런스",
+  "question": "일을 고를 때 더 중요한 건?",
+  "options": [
+    {"key":"a","label":"안정적이고 꾸준한 일 🏛️","result":{"title":"안정 추구러","body":"흔들림 없는 길을 택하는 사람. 예측 가능함에서 힘을 내지. 그 신중함이 든든한 삶을 만들어."}},
+    {"key":"b","label":"불안정해도 성장하는 일 🚀","result":{"title":"성장 도전러","body":"가능성에 베팅하는 사람. 안정보다 발전을 택하지. 그 도전정신이 너를 멀리 데려가."}}
+  ],
+  "resultMode": "per_option", "shareText": "일 고를 때, 넌 안정파? 성장파? 💼", "estSec": 4
+}

@@ -1,0 +1,10 @@
+{
+  "id": "1209", "category": "personality", "isAdult": false, "format": "this_or_that", "emoji": "🧠",
+  "teaser": "둘 중 하나", "title": "머리 vs 가슴 밸런스",
+  "question": "판단할 때 너를 움직이는 건?",
+  "options": [
+    {"key":"a","label":"논리와 사실, 머리로 판단 🧮","result":{"title":"이성 우선러","body":"감정에 휘둘리지 않는 사람. 차분하게 사실을 보지. 그 냉철함이 위기에 가장 빛나는 강점이야."}},
+    {"key":"b","label":"마음과 공감, 가슴으로 판단 💗","result":{"title":"감성 우선러","body":"사람의 마음을 먼저 보는 사람. 공감 능력이 뛰어나지. 그 따뜻함이 주변을 안심시키는 힘이야."}}
+  ],
+  "resultMode": "per_option", "shareText": "넌 머리파? 가슴파? 🧠", "estSec": 4
+}

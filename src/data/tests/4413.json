@@ -1,0 +1,12 @@
+{
+  "id": "4413", "category": "adult", "isAdult": true, "format": "image_choice", "emoji": "💄",
+  "teaser": "끌리는 분위기 하나", "title": "끌리는 무드 소품으로 보는 취향",
+  "question": "야릇한 밤 분위기에 빠질 수 없는 건?",
+  "options": [
+    {"key":"a","image":"🕯️","label":"은은한 캔들 불빛","result":{"title":"감성 무드러","body":"흔들리는 불빛에 약한 타입. 시각적 분위기를 중시하지. 그 감성이 공간의 온도를 바꿔."}},
+    {"key":"b","image":"🎵","label":"낮게 깔리는 음악","result":{"title":"사운드 무드러","body":"소리로 분위기를 타는 타입. 적당한 BGM이 긴장을 녹이지. 그 청각적 센스가 무드를 완성해."}},
+    {"key":"c","image":"🍷","label":"한 잔의 와인","result":{"title":"릴렉스 무드러","body":"적당한 취기의 여유를 즐기는 타입. 긴장이 풀려야 가까워지지. 그 편안함이 거리를 좁혀."}},
+    {"key":"d","image":"🌸","label":"은은한 향","result":{"title":"향 무드러","body":"코끝의 향으로 기억하는 타입. 은은한 향이 분위기를 결정하지. 그 섬세함이 깊은 인상을 남겨."}}
+  ],
+  "resultMode": "per_option", "shareText": "내 무드 소품은 '캔들 불빛'이래 💄", "estSec": 5
+}

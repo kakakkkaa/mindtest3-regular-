@@ -1,0 +1,10 @@
+{
+  "id": "4453", "category": "adult", "isAdult": true, "format": "this_or_that", "emoji": "🎭",
+  "teaser": "19금 밸런스, 하나만", "title": "분위기 주도 밸런스",
+  "question": "야릇한 순간, 너는 어느 쪽이 편해?",
+  "options": [
+    {"key":"a","label":"내가 분위기를 이끄는 쪽 👑","result":{"title":"주도 리드러","body":"흐름을 만드는 타입. 분위기를 내 손에 쥘 때 편안하지. 그 자신감이 강렬한 매력이야."}},
+    {"key":"b","label":"상대에게 맡기고 따라가는 쪽 🫶","result":{"title":"맡김 몰입러","body":"이끌어주는 흐름에 몸을 맡기는 타입. 긴장을 내려놓는 편안함을 알지. 그 신뢰가 깊은 친밀함을 만들어."}}
+  ],
+  "resultMode": "per_option", "shareText": "분위기 주도, 넌 리드파? 맡김파? 🎭", "estSec": 4
+}

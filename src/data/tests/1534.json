@@ -1,0 +1,10 @@
+{
+  "id": "1534", "category": "friends", "isAdult": false, "format": "this_or_that", "emoji": "🗨️",
+  "teaser": "둘 중 하나", "title": "친구 조언 밸런스",
+  "question": "친구가 안 좋은 선택을 하려 할 때 너는?",
+  "options": [
+    {"key":"a","label":"걱정돼서 솔직하게 말린다 🛑","result":{"title":"직언 진심러","body":"진짜 위하면 쓴소리도 하는 사람. 듣기 싫은 말도 용기 내지. 그 진정성이 깊은 우정의 증거야."}},
+    {"key":"b","label":"선택을 존중하고 응원한다 📣","result":{"title":"존중 응원러","body":"친구의 결정을 믿는 사람. 곁에서 지지하지. 그 신뢰가 친구에게 큰 힘이 돼."}}
+  ],
+  "resultMode": "per_option", "shareText": "친구 조언, 넌 직언파? 응원파? 🗨️", "estSec": 4
+}

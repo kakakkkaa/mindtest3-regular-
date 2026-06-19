@@ -1,0 +1,12 @@
+{
+  "id": "4454", "category": "adult", "isAdult": true, "format": "image_choice", "emoji": "🌃",
+  "teaser": "끌리는 한 장면 하나", "title": "끌리는 무드 장면",
+  "question": "상상만으로 설레는 야릇한 장면은?",
+  "options": [
+    {"key":"a","image":"🍷","label":"와인잔 부딪히며 눈 마주침","result":{"title":"눈맞춤 무드러","body":"시선이 얽히는 순간에 설레는 타입. 잔 너머의 눈빛에 약하지. 그 긴장감을 즐기는 거야."}},
+    {"key":"b","image":"🌧️","label":"비 오는 창가, 둘만의 공간","result":{"title":"감성 무드러","body":"빗소리와 단둘의 공기에 끌리는 타입. 잔잔한 무드가 깊지. 그 감성이 친밀함을 농밀하게 해."}},
+    {"key":"c","image":"🔥","label":"벽난로 앞 따뜻한 밤","result":{"title":"온기 무드러","body":"포근한 불빛 속 친밀함을 사랑하는 타입. 따뜻함이 곧 분위기지. 그 안온함이 마음을 녹여."}},
+    {"key":"d","image":"🌙","label":"달빛만 드는 어두운 방","result":{"title":"은밀 무드러","body":"어둠 속 둘만의 긴장을 즐기는 타입. 보이지 않는 게 더 짜릿하지. 그 은밀함이 설렘을 키워."}}
+  ],
+  "resultMode": "per_option", "shareText": "내가 설레는 무드 장면은 '비 오는 창가'래 🌃", "estSec": 5
+}

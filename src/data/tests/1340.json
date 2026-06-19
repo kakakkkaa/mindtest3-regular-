@@ -1,0 +1,12 @@
+{
+  "id": "1340", "category": "daily", "isAdult": false, "format": "multi_choice", "emoji": "📱",
+  "teaser": "솔직하게 하나", "title": "폰 배경화면으로 보는 마음",
+  "question": "지금 네 휴대폰 배경화면은?",
+  "options": [
+    {"key":"a","label":"소중한 사람·반려동물 사진 🖼️","result":{"title":"애정 간직러","body":"소중한 존재를 늘 곁에 두는 사람. 사랑이 곧 힘이지. 그 따뜻함이 일상을 든든하게 해."}},
+    {"key":"b","label":"풍경·여행 사진 🏞️","result":{"title":"낭만 추억러","body":"좋았던 순간을 간직하는 사람. 풍경이 곧 위로지. 그 감성이 일상에 여유를 더해."}},
+    {"key":"c","label":"기본 배경, 깔끔하게 ⬛","result":{"title":"심플 본질러","body":"군더더기 없는 걸 좋아하는 사람. 기능에 충실하지. 그 담백함이 너의 깔끔한 매력이야."}},
+    {"key":"d","label":"좋아하는 캐릭터·연예인 ⭐","result":{"title":"덕심 충전러","body":"좋아하는 것에서 힘을 얻는 사람. 볼 때마다 기분이 좋지. 그 애정이 하루의 비타민이 돼."}}
+  ],
+  "resultMode": "per_option", "shareText": "내 폰 배경은 '애정 간직러' 📱", "estSec": 5
+}

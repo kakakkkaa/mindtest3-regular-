@@ -1,0 +1,10 @@
+{
+  "id": "1502", "category": "friends", "isAdult": false, "format": "this_or_that", "emoji": "🌐",
+  "teaser": "둘 중 하나", "title": "인맥 스타일 밸런스",
+  "question": "너의 인간관계는 어느 쪽에 가까워?",
+  "options": [
+    {"key":"a","label":"넓고 다양하게, 많은 사람과 🌍","result":{"title":"넓은 인맥러","body":"다양한 사람을 만나는 걸 즐기는 사람. 폭넓은 관계가 곧 자산이지. 그 사교성이 기회를 넓혀."}},
+    {"key":"b","label":"좁고 깊게, 소수의 진짜 친구 💎","result":{"title":"깊은 우정러","body":"진심을 나눌 소수면 충분한 사람. 양보다 질을 택하지. 그 진정성이 평생 가는 우정을 만들어."}}
+  ],
+  "resultMode": "per_option", "shareText": "넌 넓은 인맥파? 깊은 우정파? 🌐", "estSec": 4
+}

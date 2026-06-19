@@ -1,0 +1,12 @@
+{
+  "id": "1829", "category": "weird", "isAdult": false, "format": "image_choice", "emoji": "🗺️",
+  "teaser": "끌리는 장소 하나", "title": "미스터리 장소로 보는 호기심",
+  "question": "탐험할 수 있다면 가장 끌리는 미스터리 장소는?",
+  "options": [
+    {"key":"a","image":"🏚️","label":"버려진 폐가","result":{"title":"이야기 탐색러","body":"숨은 사연에 끌리는 사람. 흔적 속 이야기를 좇지. 그 상상력이 평범한 것도 특별하게 봐."}},
+    {"key":"b","image":"🕳️","label":"끝없는 지하 동굴","result":{"title":"심연 탐험러","body":"깊은 미지로 들어가는 사람. 어둠을 두려워 않지. 그 대담함이 남다른 발견을 부르지."}},
+    {"key":"c","image":"🏝️","label":"지도에 없는 섬","result":{"title":"미지 개척러","body":"아무도 안 가본 곳을 꿈꾸는 사람. 새 영역에 설레지. 그 모험심이 너만의 길을 만들어."}},
+    {"key":"d","image":"🏰","label":"오래된 고성","result":{"title":"역사 낭만러","body":"시간이 쌓인 곳에 끌리는 사람. 과거의 흔적을 사랑하지. 그 감성이 깊은 운치를 더해."}}
+  ],
+  "resultMode": "per_option", "shareText": "내가 끌리는 미스터리 장소는 '지도에 없는 섬'! 🗺️", "estSec": 5
+}

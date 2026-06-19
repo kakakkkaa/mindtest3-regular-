@@ -1,0 +1,12 @@
+{
+  "id": "1901", "category": "relationship", "isAdult": false, "format": "multi_choice", "emoji": "👨‍👩‍👧",
+  "teaser": "솔직하게 하나", "title": "가족과의 소통 스타일",
+  "question": "가족과 너는 보통 어떻게 지내?",
+  "options": [
+    {"key":"a","label":"시시콜콜 다 공유하는 절친형 💬","result":{"title":"오픈 가족러","body":"가족이 곧 친구인 사람. 일상을 다 나누지. 그 친밀함이 든든한 울타리가 돼."}},
+    {"key":"b","label":"말 안 해도 통하는 무던형 🤝","result":{"title":"무던 신뢰러","body":"표현은 적어도 믿음은 깊은 사람. 굳이 말 안 해도 알지. 그 묵직한 정이 가족을 지탱해."}},
+    {"key":"c","label":"필요한 것만, 적당한 거리형 🚪","result":{"title":"적정 거리러","body":"가족도 선을 지키는 사람. 각자의 영역을 존중하지. 그 거리감이 오히려 갈등을 줄여."}},
+    {"key":"d","label":"애정은 큰데 표현이 서툰형 🥲","result":{"title":"속정 깊은러","body":"사랑은 가득한데 쑥스러운 사람. 마음을 잘 못 꺼내지. 가끔 '고마워' 한마디면 가족이 환해질 거야."}}
+  ],
+  "resultMode": "per_option", "shareText": "가족과 난 '속정 깊은러' 👨‍👩‍👧", "estSec": 5
+}

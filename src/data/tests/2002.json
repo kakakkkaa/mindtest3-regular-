@@ -1,0 +1,10 @@
+{
+  "id": "2002", "category": "balance", "isAdult": false, "format": "this_or_that", "emoji": "💸",
+  "teaser": "둘 중 하나", "title": "돈 많은 백수 vs 바쁜 부자",
+  "question": "둘 중 하나의 삶을 산다면?",
+  "options": [
+    {"key":"a","label":"적당히 살 만한 한가한 백수 🏖️","result":{"title":"여유 우선러","body":"시간의 자유를 택하는 사람. 바쁨보다 여유지. 그 가치관이 마음의 평화를 만들어."}},
+    {"key":"b","label":"엄청 바쁜 대신 큰 부자 💼","result":{"title":"성취 우선러","body":"바빠도 풍요를 택하는 사람. 일과 보상을 사랑하지. 그 추진력이 큰 결과를 만들어."}}
+  ],
+  "resultMode": "per_option", "shareText": "한가한 백수? 바쁜 부자? 💸", "estSec": 4
+}

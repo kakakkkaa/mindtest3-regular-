@@ -1,0 +1,12 @@
+{
+  "id": "1832", "category": "weird", "isAdult": false, "format": "image_choice", "emoji": "🚪",
+  "teaser": "끌리는 문 하나", "title": "신비한 문으로 보는 내면의 방향",
+  "question": "어둠 속 빛나는 네 개의 문, 끌리는 곳은?",
+  "options": [
+    {"key":"a","image":"🌅","label":"황금빛 새벽의 문","result":{"title":"새 시작 갈망러","body":"네 마음은 '새로운 출발'을 원해. 뭔가 다시 시작하고 싶은 시기지. 그 의지가 변화를 부르는 힘이야."}},
+    {"key":"b","image":"🌊","label":"파도치는 물의 문","result":{"title":"감정 정화러","body":"마음을 씻어내고 싶은 상태. 묵은 감정을 흘려보내고 싶지. 그 정화가 너를 가볍게 해."}},
+    {"key":"c","image":"🌳","label":"울창한 생명의 문","result":{"title":"성장 갈망러","body":"안에서 자라고 싶은 사람. 더 풍성해지길 바라지. 그 욕구가 너를 키우는 양분이야."}},
+    {"key":"d","image":"🌙","label":"고요한 달빛의 문","result":{"title":"내면 탐구러","body":"자신을 들여다보고 싶은 사람. 고요 속 답을 찾지. 그 깊이가 너만의 지혜를 만들어."}}
+  ],
+  "resultMode": "per_option", "shareText": "내 내면이 끌린 문은 '달빛의 문'이래 🚪", "estSec": 5
+}

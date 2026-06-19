@@ -1,0 +1,12 @@
+{
+  "id": "1714", "category": "dream", "isAdult": false, "format": "image_choice", "emoji": "🏝️",
+  "teaser": "끌리는 보금자리 하나", "title": "꿈꾸는 집으로 보는 이상향",
+  "question": "돈 걱정 없다면 살고 싶은 곳은?",
+  "options": [
+    {"key":"a","image":"🏝️","label":"한적한 바닷가 집","result":{"title":"평온 이상향러","body":"고요한 쉼을 꿈꾸는 사람. 자연 속 평화를 원하지. 그 바람은 마음의 여유를 향한 갈망이야."}},
+    {"key":"b","image":"🌆","label":"화려한 도심 펜트하우스","result":{"title":"활기 이상향러","body":"역동적인 도시를 사랑하는 사람. 편리함과 자극을 원하지. 그 에너지가 너를 살아있게 해."}},
+    {"key":"c","image":"⛰️","label":"산속 통나무집","result":{"title":"자연 은둔러","body":"세상과 거리를 두고 싶은 사람. 자연과의 교감을 원하지. 그 고독을 즐길 줄 아는 단단함이 있어."}},
+    {"key":"d","image":"🏡","label":"마당 있는 시골 전원주택","result":{"title":"소박 행복러","body":"따뜻한 일상을 꿈꾸는 사람. 작은 행복을 가꾸고 싶지. 그 소박함이 진짜 풍요로움이야."}}
+  ],
+  "resultMode": "per_option", "shareText": "내 이상향 집은 '바닷가 집'이래 🏝️", "estSec": 5
+}

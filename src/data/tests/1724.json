@@ -1,0 +1,10 @@
+{
+  "id": "1724", "category": "dream", "isAdult": false, "format": "this_or_that", "emoji": "🪞",
+  "teaser": "둘 중 하나", "title": "만남 밸런스",
+  "question": "딱 한 번 만날 수 있다면?",
+  "options": [
+    {"key":"a","label":"과거의 어린 나 👶","result":{"title":"위로 회귀러","body":"지난 나에게 해주고 싶은 말이 있는 사람. 그만큼 성장했다는 증거지. 그 따뜻한 마음을 지금의 너에게도 건네줘."}},
+    {"key":"b","label":"미래의 나이 든 나 👴","result":{"title":"지혜 탐색러","body":"앞으로의 길을 묻고 싶은 사람. 더 나은 선택을 고민하지. 그 진지함이 너를 신중하게 만들어."}}
+  ],
+  "resultMode": "per_option", "shareText": "딱 한 번 만난다면, 넌 과거의 나? 미래의 나? 🪞", "estSec": 4
+}

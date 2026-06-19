@@ -1,0 +1,10 @@
+{
+  "id": "1014", "category": "love", "isAdult": false, "format": "this_or_that", "emoji": "🔥",
+  "teaser": "둘 중 하나", "title": "첫눈에 반함 vs 서서히 스며듦",
+  "question": "너의 사랑은 보통 어떻게 시작돼?",
+  "options": [
+    {"key":"a","label":"첫눈에 번쩍, 보자마자 끌림 ⚡","result":{"title":"스파크 점화형","body":"직감으로 사랑하는 사람. 끌리면 머리보다 가슴이 먼저 반응하지. 화끈하게 타오르는 만큼, 식지 않게 관리하는 게 숙제야."}},
+    {"key":"b","label":"같이 지내다 어느 순간 스며듦 🌧️","result":{"title":"천천히 물드는형","body":"익숙함 속에서 사랑을 발견하는 사람. 처음엔 친구 같다가 어느새 마음이 깊어지지. 이렇게 시작된 사랑이 제일 단단해."}}
+  ],
+  "resultMode": "per_option", "shareText": "내 사랑은 스파크형? 스며듦형? 🔥", "estSec": 4
+}

@@ -1,0 +1,10 @@
+{
+  "id": "2030", "category": "balance", "isAdult": false, "format": "this_or_that", "emoji": "🧭",
+  "teaser": "둘 중 하나", "title": "정해진 길 vs 자유로운 길",
+  "question": "인생의 길이 둘 중 하나라면?",
+  "options": [
+    {"key":"a","label":"성공 보장되지만 정해진 길 🛤️","result":{"title":"안정 보장러","body":"확실한 결과를 택한 사람. 불안 없는 길이 낫다 보지. 그 신중함이 든든한 미래를 만들어."}},
+    {"key":"b","label":"불확실하지만 자유로운 길 🗺️","result":{"title":"자유 개척러","body":"내 뜻대로 가는 걸 택한 사람. 정해진 건 답답하지. 그 도전정신이 너만의 이야기를 만들어."}}
+  ],
+  "resultMode": "per_option", "shareText": "정해진 길? 자유로운 길? 🧭", "estSec": 4
+}

@@ -1,0 +1,10 @@
+{
+  "id": "1907", "category": "relationship", "isAdult": false, "format": "this_or_that", "emoji": "🙇",
+  "teaser": "둘 중 하나", "title": "사과 밸런스",
+  "question": "애매하게 둘 다 잘못한 상황, 너는?",
+  "options": [
+    {"key":"a","label":"내가 먼저 사과한다 🤲","result":{"title":"선제 사과러","body":"관계를 자존심보다 위에 두는 사람. 먼저 손 내밀지. 그 성숙함이 갈등을 빨리 끝내."}},
+    {"key":"b","label":"상대가 먼저 하길 기다린다 ⏳","result":{"title":"자존심 대기러","body":"공정함을 따지는 사람. 일방적 사과는 싫지. 그 마음도 이해되지만, 가끔 먼저 가면 더 편해져."}}
+  ],
+  "resultMode": "per_option", "shareText": "사과, 넌 먼저파? 기다림파? 🙇", "estSec": 4
+}

@@ -1,0 +1,12 @@
+{
+  "id": "1240", "category": "personality", "isAdult": false, "format": "image_choice", "emoji": "🕰️",
+  "teaser": "끌리는 시간 하나", "title": "끌리는 시간대로 보는 기질",
+  "question": "하루 중 가장 너다운 시간은?",
+  "options": [
+    {"key":"a","image":"🌅","label":"새벽 동틀 무렵","result":{"title":"고요한 개척자","body":"남들보다 먼저 하루를 여는 사람. 조용한 시작에서 힘을 얻지. 그 부지런함이 인생의 속도를 만들어."}},
+    {"key":"b","image":"🌞","label":"활기찬 한낮","result":{"title":"활동 에너지러","body":"밝고 분주한 시간이 어울리는 사람. 움직일 때 가장 살아나지. 그 활력이 주변까지 깨워."}},
+    {"key":"c","image":"🌆","label":"노을 지는 저녁","result":{"title":"감성 여운러","body":"하루를 음미하는 사람. 노을 같은 잔잔함에 끌리지. 그 감성이 일상에 깊이를 더해."}},
+    {"key":"d","image":"🌌","label":"깊은 밤","result":{"title":"심야 사색러","body":"고요한 밤에 진짜 생각이 깨는 사람. 어둠 속에서 영감을 얻지. 그 깊이가 너만의 세계를 만들어."}}
+  ],
+  "resultMode": "per_option", "shareText": "내 기질의 시간대는 '깊은 밤'이래 🕰️", "estSec": 5
+}

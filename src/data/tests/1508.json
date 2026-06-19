@@ -1,0 +1,10 @@
+{
+  "id": "1508", "category": "friends", "isAdult": false, "format": "this_or_that", "emoji": "📆",
+  "teaser": "둘 중 하나", "title": "약속 잡기 밸런스",
+  "question": "친구와 약속, 너는 어느 쪽이 편해?",
+  "options": [
+    {"key":"a","label":"미리 날짜 정하고 준비하기 🗓️","result":{"title":"계획 약속러","body":"예고된 만남이 편한 사람. 마음의 준비 시간이 필요하지. 그 신중함이 약속을 알차게 만들어."}},
+    {"key":"b","label":"지금 나와! 즉흥 번개 ⚡","result":{"title":"번개 즉흥러","body":"갑작스러운 만남을 즐기는 사람. 계획 없이도 신나지. 그 자유로움이 우정에 활기를 더해."}}
+  ],
+  "resultMode": "per_option", "shareText": "약속 잡기, 넌 계획파? 번개파? 📆", "estSec": 4
+}

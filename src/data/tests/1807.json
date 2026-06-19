@@ -1,0 +1,12 @@
+{
+  "id": "1807", "category": "weird", "isAdult": false, "format": "multi_choice", "emoji": "🚪",
+  "teaser": "직감으로 하나", "title": "문 너머 상상으로 보는 기대",
+  "question": "낡은 문 하나가 있어. 열면 뭐가 있을 것 같아?",
+  "options": [
+    {"key":"a","label":"눈부신 정원 🌷","result":{"title":"낙관 기대러","body":"세상을 밝게 보는 사람. 문 너머에 좋은 걸 상상하지. 그 긍정이 행운을 끌어당겨."}},
+    {"key":"b","label":"끝없는 계단 🪜","result":{"title":"도전 예감러","body":"앞날을 과정으로 보는 사람. 오를 길을 떠올리지. 그 진취성이 너를 성장시켜."}},
+    {"key":"c","label":"텅 빈 방 🕳️","result":{"title":"백지 가능성러","body":"비어 있음을 새 시작으로 보는 사람. 채워갈 여백을 떠올리지. 그 시선이 무한한 가능성을 품어."}},
+    {"key":"d","label":"또 다른 문 🚪","result":{"title":"탐험 지속러","body":"끝없는 호기심의 사람. 답보다 다음 질문에 설레지. 그 탐구심이 인생을 모험으로 만들어."}}
+  ],
+  "resultMode": "per_option", "shareText": "문 너머엔 '눈부신 정원'을 상상한 나 🚪", "estSec": 5
+}

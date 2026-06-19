@@ -1,0 +1,12 @@
+{
+  "id": "1338", "category": "daily", "isAdult": false, "format": "image_choice", "emoji": "🐾",
+  "teaser": "끌리는 존재 하나", "title": "함께 살고 싶은 존재로 보는 취향",
+  "question": "내 일상에 함께라면 좋을 존재는?",
+  "options": [
+    {"key":"a","image":"🐶","label":"활발한 강아지","result":{"title":"활기 동행러","body":"부산스러운 즐거움을 사랑하는 사람. 함께 뛰노는 에너지가 좋지. 그 활력이 일상을 밝게 해."}},
+    {"key":"b","image":"🐱","label":"도도한 고양이","result":{"title":"적당 거리러","body":"각자의 공간을 지키는 관계가 편한 사람. 곁에 있되 독립적인 걸 좋아하지. 그 균형감이 너를 편안하게 해."}},
+    {"key":"c","image":"🪴","label":"조용한 반려식물","result":{"title":"고요 돌봄러","body":"잔잔한 돌봄에서 안정을 찾는 사람. 천천히 자라는 걸 지켜보지. 그 평온함이 마음을 채워."}},
+    {"key":"d","image":"🐠","label":"바라보는 물고기","result":{"title":"관조 힐링러","body":"바라보는 것만으로 위로받는 사람. 잔잔한 움직임에 마음이 가라앉지. 그 차분함이 일상의 쉼표가 돼."}}
+  ],
+  "resultMode": "per_option", "shareText": "내 일상 동반자는 '고양이'래 🐾", "estSec": 5
+}

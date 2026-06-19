@@ -1,0 +1,12 @@
+{
+  "id": "1805", "category": "weird", "isAdult": false, "format": "image_choice", "emoji": "🌌",
+  "teaser": "끌리는 우주 하나", "title": "우주로 보는 내면 풍경",
+  "question": "지금 가장 끌리는 우주의 모습은?",
+  "options": [
+    {"key":"a","image":"🌟","label":"반짝이는 별빛","result":{"title":"희망 품은 영혼","body":"어둠 속에서도 빛을 찾는 사람. 마음에 작은 희망이 살아있지. 그 반짝임이 너를 이끌어."}},
+    {"key":"b","image":"🌑","label":"고요한 암흑","result":{"title":"깊은 사색러","body":"고요함 속에서 자신을 보는 사람. 정적이 곧 위로지. 그 깊이가 너를 단단하게 해."}},
+    {"key":"c","image":"☄️","label":"질주하는 혜성","result":{"title":"열정 질주러","body":"빠르게 타오르는 에너지의 사람. 멈춰 있는 걸 못 견디지. 그 추진력이 인생을 다이내믹하게 해."}},
+    {"key":"d","image":"🪐","label":"신비로운 행성","result":{"title":"미지 동경러","body":"알 수 없는 세계에 끌리는 사람. 호기심이 끝이 없지. 그 탐구심이 너만의 우주를 만들어."}}
+  ],
+  "resultMode": "per_option", "shareText": "내 내면 우주는 '고요한 암흑'이래 🌌", "estSec": 5
+}

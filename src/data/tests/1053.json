@@ -1,0 +1,10 @@
+{
+  "id": "1053", "category": "love", "isAdult": false, "format": "this_or_that", "emoji": "🎨",
+  "teaser": "둘 중 하나", "title": "커플 취미 밸런스",
+  "question": "연애할 때 취미 생활, 너는 어느 쪽?",
+  "options": [
+    {"key":"a","label":"뭐든 같이! 취미도 공유 🤼","result":{"title":"공유 커플러","body":"함께하는 게 곧 사랑인 사람. 취미까지 나누며 추억을 쌓지. 그 끈끈함이 둘을 둘도 없는 단짝으로 만들어."}},
+    {"key":"b","label":"각자 취미는 따로, 존중이 최고 🎭","result":{"title":"독립 커플러","body":"각자의 세계를 지켜주는 성숙한 사람. 떨어져 있는 시간이 오히려 관계를 신선하게 하지. 건강한 거리감의 고수야."}}
+  ],
+  "resultMode": "per_option", "shareText": "커플 취미, 넌 공유파? 따로파? 🎨", "estSec": 4
+}

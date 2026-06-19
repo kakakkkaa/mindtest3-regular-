@@ -1,0 +1,12 @@
+{
+  "id": "1613", "category": "money_work", "isAdult": false, "format": "image_choice", "emoji": "🏢",
+  "teaser": "끌리는 일터 하나", "title": "이상적인 일터로 보는 가치관",
+  "question": "내가 일하고 싶은 환경은?",
+  "options": [
+    {"key":"a","image":"🏢","label":"체계적인 대기업·조직","result":{"title":"안정 시스템러","body":"탄탄한 체계에서 힘을 내는 사람. 명확한 구조를 선호하지. 그 안정 추구가 든든한 커리어를 만들어."}},
+    {"key":"b","image":"🚀","label":"역동적인 스타트업","result":{"title":"성장 역동러","body":"빠르게 변하는 환경을 즐기는 사람. 도전과 성장을 사랑하지. 그 에너지가 너를 빛나게 해."}},
+    {"key":"c","image":"💻","label":"자유로운 재택·프리랜서","result":{"title":"자율 추구러","body":"내 시간과 방식을 지키는 사람. 자유가 곧 효율이지. 그 독립성이 너만의 일을 만들어."}},
+    {"key":"d","image":"🎨","label":"창의적인 작업 공간","result":{"title":"창작 몰입러","body":"만들고 표현하는 일에 끌리는 사람. 창의성이 곧 즐거움이지. 그 열정이 의미 있는 결과를 낳아."}}
+  ],
+  "resultMode": "per_option", "shareText": "내 이상적 일터는 '재택·프리랜서'래 🏢", "estSec": 5
+}

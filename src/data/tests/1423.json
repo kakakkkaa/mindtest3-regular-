@@ -1,0 +1,10 @@
+{
+  "id": "1423", "category": "food", "isAdult": false, "format": "this_or_that", "emoji": "🥩",
+  "teaser": "둘 중 하나", "title": "회 vs 고기 밸런스",
+  "question": "특별한 날 외식, 너의 선택은?",
+  "options": [
+    {"key":"a","label":"신선한 회·해산물 🍣","result":{"title":"담백 미식러","body":"재료 본연의 맛을 아는 사람. 깔끔하고 신선한 걸 즐기지. 그 섬세한 입맛이 너의 매력이야."}},
+    {"key":"b","label":"지글지글 고기 🥩","result":{"title":"화끈 만족러","body":"든든하게 구워 먹는 걸 사랑하는 사람. 풍부한 맛에서 행복을 찾지. 그 솔직한 식욕이 활기를 더해."}}
+  ],
+  "resultMode": "per_option", "shareText": "특별한 날, 넌 회파? 고기파? 🥩", "estSec": 4
+}

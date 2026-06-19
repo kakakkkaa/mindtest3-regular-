@@ -1,0 +1,12 @@
+{
+  "id": "4493", "category": "adult", "isAdult": true, "format": "image_choice", "emoji": "🎶",
+  "teaser": "끌리는 음악 하나", "title": "야릇한 밤의 BGM",
+  "question": "둘만의 밤에 깔고 싶은 음악은?",
+  "options": [
+    {"key":"a","image":"🎷","label":"나른한 재즈","result":{"title":"재즈 무드러","body":"여유롭고 농밀한 분위기를 사랑하는 타입. 어른스러운 무드를 알지. 그 감각이 밤을 깊게 해."}},
+    {"key":"b","image":"🎹","label":"감성 발라드","result":{"title":"발라드 무드러","body":"진한 감정의 분위기를 좋아하는 타입. 가사에 마음을 싣지. 그 감성이 친밀함을 농밀하게 해."}},
+    {"key":"c","image":"🎧","label":"몽환적 로파이","result":{"title":"로파이 무드러","body":"잔잔하고 몽환적인 무드를 즐기는 타입. 편안한 분위기를 원하지. 그 감각이 둘만의 세계를 만들어."}},
+    {"key":"d","image":"🔊","label":"분위기 있는 알앤비","result":{"title":"알앤비 무드러","body":"섹시하고 그루비한 분위기를 사랑하는 타입. 농밀한 무드를 즐기지. 그 감각이 밤을 짜릿하게 해."}}
+  ],
+  "resultMode": "per_option", "shareText": "내 야릇한 밤 BGM은 '재즈'래 🎶", "estSec": 5
+}

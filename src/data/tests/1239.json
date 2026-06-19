@@ -1,0 +1,10 @@
+{
+  "id": "1239", "category": "personality", "isAdult": false, "format": "this_or_that", "emoji": "🎯",
+  "teaser": "둘 중 하나", "title": "과정 vs 결과 밸런스",
+  "question": "무언가를 할 때 너에게 더 중요한 건?",
+  "options": [
+    {"key":"a","label":"즐거운 과정 그 자체 🎨","result":{"title":"과정 음미러","body":"하는 동안 행복한 게 중요한 사람. 결과에 덜 휘둘리지. 그 여유가 너를 지치지 않게 해."}},
+    {"key":"b","label":"확실한 결과와 성취 🏆","result":{"title":"결과 추구러","body":"끝에 남는 성과가 중요한 사람. 명확한 목표가 동력이지. 그 집념이 너를 결승선까지 데려가."}}
+  ],
+  "resultMode": "per_option", "shareText": "넌 과정파? 결과파? 🎯", "estSec": 4
+}

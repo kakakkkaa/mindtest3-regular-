@@ -1,0 +1,10 @@
+{
+  "id": "1628", "category": "money_work", "isAdult": false, "format": "this_or_that", "emoji": "⭐",
+  "teaser": "둘 중 하나", "title": "욕망 밸런스",
+  "question": "둘 중 하나만 가질 수 있다면?",
+  "options": [
+    {"key":"a","label":"많은 돈, 경제적 풍요 💰","result":{"title":"실리 추구러","body":"실질적 풍요를 택하는 사람. 돈이 주는 자유를 알지. 그 현실 감각이 든든한 삶을 만들어."}},
+    {"key":"b","label":"명예와 인정, 존경받는 삶 🏅","result":{"title":"명예 추구러","body":"인정과 존경을 택하는 사람. 이름값을 중시하지. 그 자부심이 너를 빛나게 해."}}
+  ],
+  "resultMode": "per_option", "shareText": "넌 돈파? 명예파? ⭐", "estSec": 4
+}

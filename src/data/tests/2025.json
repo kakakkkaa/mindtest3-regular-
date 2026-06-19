@@ -1,0 +1,10 @@
+{
+  "id": "2025", "category": "balance", "isAdult": false, "format": "this_or_that", "emoji": "🗣️",
+  "teaser": "둘 중 하나", "title": "평생 반말 vs 평생 존댓말",
+  "question": "누구에게나 평생 둘 중 하나만 쓴다면?",
+  "options": [
+    {"key":"a","label":"모두에게 평생 반말 😎","result":{"title":"격식 타파러","body":"거리감 없는 편함을 택한 사람. 친근함이 곧 매력이지. 그 솔직함이 사람을 편하게 해, 가끔 오해는 조심."}},
+    {"key":"b","label":"모두에게 평생 존댓말 🙇","result":{"title":"예의 단정러","body":"정중함을 택한 사람. 깍듯함이 안전하다 보지. 그 선택이 신뢰감 있는 너를 보여줘."}}
+  ],
+  "resultMode": "per_option", "shareText": "평생 반말? 평생 존댓말? 🗣️", "estSec": 4
+}

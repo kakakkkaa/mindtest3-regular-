@@ -1,0 +1,12 @@
+{
+  "id": "1809", "category": "weird", "isAdult": false, "format": "image_choice", "emoji": "🎨",
+  "teaser": "끌리는 색 조합 하나", "title": "색 조합으로 보는 잠재 기분",
+  "question": "지금 눈이 가는 색 조합은?",
+  "options": [
+    {"key":"a","image":"🌅","label":"따뜻한 노을빛","result":{"title":"포근 감성러","body":"지금 넌 따뜻함을 찾고 있어. 안정과 위로가 고픈 상태지. 노을 같은 그 마음이 사람을 편하게 해."}},
+    {"key":"b","image":"🌊","label":"시원한 청량 블루","result":{"title":"청량 평온러","body":"머리를 식히고 싶은 상태. 차분함을 원하는 중이지. 그 맑은 마음이 너를 또렷하게 해."}},
+    {"key":"c","image":"🌈","label":"알록달록 비비드","result":{"title":"활기 폭발러","body":"에너지가 차오르는 상태. 다채로운 자극이 끌리지. 그 생동감이 일상을 신나게 해."}},
+    {"key":"d","image":"🌫️","label":"몽환적 파스텔","result":{"title":"몽환 감성러","body":"현실보다 상상에 마음이 가 있어. 부드러운 분위기를 원하지. 그 감성이 너만의 세계를 만들어."}}
+  ],
+  "resultMode": "per_option", "shareText": "내 잠재 기분 색은 '파스텔'이래 🎨", "estSec": 5
+}

@@ -1,0 +1,12 @@
+{
+  "id": "1328", "category": "daily", "isAdult": false, "format": "image_choice", "emoji": "🛋️",
+  "teaser": "끌리는 공간 톤 하나", "title": "인테리어 취향으로 보는 나",
+  "question": "내 방을 꾸민다면 어떤 분위기?",
+  "options": [
+    {"key":"a","image":"🤍","label":"화이트 미니멀","result":{"title":"심플 정돈러","body":"비움에서 평화를 찾는 사람. 군더더기 없는 공간을 사랑하지. 그 명료함이 머릿속까지 깔끔하게 해."}},
+    {"key":"b","image":"🪵","label":"우드 내추럴","result":{"title":"포근 자연러","body":"따뜻하고 편안한 분위기를 좋아하는 사람. 자연스러운 결에 끌리지. 그 안온함이 마음을 쉬게 해."}},
+    {"key":"c","image":"🌈","label":"컬러풀 개성","result":{"title":"개성 표현러","body":"공간으로 나를 드러내는 사람. 색과 소품이 가득하지. 그 생동감이 일상을 즐겁게 해."}},
+    {"key":"d","image":"🖤","label":"다크 무드","result":{"title":"감성 무드러","body":"차분하고 분위기 있는 공간을 좋아하는 사람. 묵직한 톤에 끌리지. 그 감각이 너만의 아늑함을 만들어."}}
+  ],
+  "resultMode": "per_option", "shareText": "내 인테리어 취향은 '우드 내추럴' 🛋️", "estSec": 5
+}

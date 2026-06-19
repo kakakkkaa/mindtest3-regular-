@@ -1,0 +1,12 @@
+{
+  "id": "1924", "category": "relationship", "isAdult": false, "format": "multi_choice", "emoji": "🙅",
+  "teaser": "솔직하게 하나", "title": "거절당했을 때 너의 모습",
+  "question": "용기 내 한 제안이나 부탁이 거절당했어. 너는?",
+  "options": [
+    {"key":"a","label":"쿨하게 인정, 그럴 수 있지 😌","result":{"title":"쿨한 수용러","body":"거절을 담담히 받아들이는 사람. 마음에 오래 안 두지. 그 여유가 너를 가볍게 해."}},
+    {"key":"b","label":"속으론 좀 상처, 곱씹음 🥲","result":{"title":"속앓이 예민러","body":"거절에 마음이 쓰이는 사람. 의미를 곱씹지. 거절은 너 자체의 부정이 아니란 걸 기억해."}},
+    {"key":"c","label":"이유를 분석하고 다음에 활용 🔍","result":{"title":"성장 분석러","body":"거절을 배움으로 바꾸는 사람. 원인을 살피지. 그 태도가 다음 기회를 잡게 해."}},
+    {"key":"d","label":"거절당할까 봐 애초에 잘 안 함 🚪","result":{"title":"신중 보호러","body":"거절이 두려워 조심하는 사람. 상처를 미리 피하지. 근데 시도해야 기회도 오니, 가끔은 부딪혀봐."}}
+  ],
+  "resultMode": "per_option", "shareText": "거절당하면 난 '성장 분석러' 🙅", "estSec": 5
+}

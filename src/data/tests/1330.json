@@ -1,0 +1,10 @@
+{
+  "id": "1330", "category": "daily", "isAdult": false, "format": "this_or_that", "emoji": "🗃️",
+  "teaser": "둘 중 하나", "title": "물건 다루기 밸런스",
+  "question": "추억 담긴 물건이나 영수증, 너는?",
+  "options": [
+    {"key":"a","label":"웬만하면 모아두는 보관파 📦","result":{"title":"추억 보관러","body":"물건에 깃든 의미를 소중히 하는 사람. 쉽게 못 버리지. 그 따뜻함이 추억을 오래 간직하게 해."}},
+    {"key":"b","label":"필요 없으면 바로 비우는 정리파 🗑️","result":{"title":"비움 실천러","body":"홀가분함을 사랑하는 사람. 안 쓰면 미련 없이 비우지. 그 결단력이 공간과 마음을 가볍게 해."}}
+  ],
+  "resultMode": "per_option", "shareText": "물건, 넌 보관파? 비움파? 🗃️", "estSec": 4
+}

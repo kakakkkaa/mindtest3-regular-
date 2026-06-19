@@ -1,0 +1,12 @@
+{
+  "id": "1823", "category": "weird", "isAdult": false, "format": "image_choice", "emoji": "🖼️",
+  "teaser": "끌리는 풍경 하나", "title": "무의식 풍경 테스트",
+  "question": "눈 감으면 가장 먼저 떠오르는 풍경은?",
+  "options": [
+    {"key":"a","image":"🌊","label":"끝없는 바다","result":{"title":"자유 갈망러","body":"넓게 트인 곳을 떠올리는 너는 자유를 원하는 중. 답답함에서 벗어나고 싶지. 그 마음이 너를 멀리 보게 해."}},
+    {"key":"b","image":"🌲","label":"깊은 숲속","result":{"title":"안식 추구러","body":"포근히 둘러싸인 곳을 떠올리는 너는 보호받고 싶은 상태. 쉼이 고프지. 잠시 너를 돌볼 시간이 필요해."}},
+    {"key":"c","image":"🏙️","label":"북적이는 도시","result":{"title":"활기 추구러","body":"사람과 활기 가득한 곳을 떠올리는 너는 자극과 연결을 원해. 혼자보단 함께지. 그 에너지가 너를 살아있게 해."}},
+    {"key":"d","image":"🌌","label":"고요한 밤하늘","result":{"title":"사색 갈망러","body":"고요하고 광활한 곳을 떠올리는 너는 깊은 생각에 잠긴 중. 혼자만의 시간이 필요하지. 그 깊이가 너의 매력이야."}}
+  ],
+  "resultMode": "per_option", "shareText": "내 무의식 풍경은 '밤하늘'이래 🖼️", "estSec": 5
+}

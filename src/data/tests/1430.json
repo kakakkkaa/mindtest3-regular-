@@ -1,0 +1,12 @@
+{
+  "id": "1430", "category": "food", "isAdult": false, "format": "multi_choice", "emoji": "📋",
+  "teaser": "솔직하게 하나", "title": "단골 메뉴로 보는 성향",
+  "question": "자주 가는 식당에서 너는?",
+  "options": [
+    {"key":"a","label":"늘 시키던 메뉴 고정 🎯","result":{"title":"확신 단골러","body":"검증된 만족을 택하는 사람. 실패 없는 선택을 사랑하지. 그 일관성이 마음을 편하게 해."}},
+    {"key":"b","label":"매번 다른 메뉴 도전 🔄","result":{"title":"메뉴 탐험러","body":"새로운 시도를 즐기는 사람. 익숙함보다 모험을 택하지. 그 호기심이 식사를 늘 신선하게 해."}},
+    {"key":"c","label":"기본 + 신메뉴 한 개씩 추가 ➕","result":{"title":"안정 속 모험러","body":"확실함과 새로움을 둘 다 챙기는 사람. 균형 잡힌 선택을 하지. 그 영리함이 만족을 극대화해."}},
+    {"key":"d","label":"그날 기분·끌림 따라 🎲","result":{"title":"즉흥 본능러","body":"순간의 끌림을 믿는 사람. 그때그때 다르지. 그 자유로움이 식사를 즐겁게 해."}}
+  ],
+  "resultMode": "per_option", "shareText": "단골집에서 난 '확신 단골러' 📋", "estSec": 5
+}

@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm --version)",
+      "Bash(npm run *)",
+      "Bash(git --version)",
+      "Bash(git init *)",
+      "Bash(git add *)",
+      "Bash(git -c 'user.name=ONE PICK' -c user.email=tntejddl@gmail.com commit -q -m 'ONE PICK: 한 문제 심리테스트 500종 완성 *)"
+    ]
+  }
+}

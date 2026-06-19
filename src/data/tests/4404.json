@@ -1,0 +1,10 @@
+{
+  "id": "4404", "category": "adult", "isAdult": true, "format": "this_or_that", "emoji": "🔥",
+  "teaser": "19금 밸런스, 하나만", "title": "끌림의 방식 밸런스",
+  "question": "더 짜릿한 쪽은?",
+  "options": [
+    {"key":"a","label":"천천히 달아오르는 슬로우 빌드업 🕯️","result":{"title":"빌드업 로맨티스트","body":"서서히 쌓이는 긴장을 즐기는 타입. 급한 것보다 무르익는 과정이 짜릿하지. 그 인내가 깊은 여운을 만들어."}},
+    {"key":"b","label":"순식간에 타오르는 스파크 ⚡","result":{"title":"스파크 본능러","body":"지금 이 순간의 전기에 약한 타입. 예측불가한 끌림을 사랑하지. 그 즉흥성이 너를 생생하게 해."}}
+  ],
+  "resultMode": "per_option", "shareText": "넌 빌드업파? 스파크파? 🔥", "estSec": 4
+}

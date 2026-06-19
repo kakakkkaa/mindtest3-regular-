@@ -1,0 +1,10 @@
+{
+  "id": "2018", "category": "balance", "isAdult": false, "format": "this_or_that", "emoji": "🌧️",
+  "teaser": "둘 중 하나", "title": "평생 비 vs 평생 맑음",
+  "question": "내가 외출할 때마다 둘 중 하나라면?",
+  "options": [
+    {"key":"a","label":"나갈 때마다 항상 비 🌧️","result":{"title":"감성 빗속러","body":"비의 운치를 견딜 줄 아는 사람. 흐린 날의 정취를 알지. 그 감성이 일상에 깊이를 더해."}},
+    {"key":"b","label":"나갈 때마다 항상 쨍쨍 ☀️","result":{"title":"햇살 활기러","body":"맑은 날의 에너지를 택한 사람. 비보단 더위가 낫다 보지. 그 밝음이 너의 기운이야."}}
+  ],
+  "resultMode": "per_option", "shareText": "외출할 때 평생 비? 평생 맑음? 🌧️", "estSec": 4
+}

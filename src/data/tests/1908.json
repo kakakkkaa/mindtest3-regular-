@@ -1,0 +1,12 @@
+{
+  "id": "1908", "category": "relationship", "isAdult": false, "format": "multi_choice", "emoji": "🧑‍🏫",
+  "teaser": "솔직하게 하나", "title": "윗사람·어른과 대화할 때",
+  "question": "선배나 어른과 대화할 때 너는?",
+  "options": [
+    {"key":"a","label":"예의 갖추되 할 말은 함 🗣️","result":{"title":"당당 예의러","body":"존중과 소신을 둘 다 지키는 사람. 주눅 들지 않지. 그 균형감이 신뢰를 얻어."}},
+    {"key":"b","label":"긴장돼서 말수가 줄어듦 😶","result":{"title":"긴장 신중러","body":"윗사람 앞에선 조심스러운 사람. 실수할까 봐 굳지. 너의 진짜 모습도 충분히 매력 있으니 편하게 해."}},
+    {"key":"c","label":"잘 맞춰주는 센스 만점 😊","result":{"title":"센스 적응러","body":"분위기를 잘 읽는 사람. 어른들이 편해하지. 그 사회성이 큰 자산이야."}},
+    {"key":"d","label":"나이 상관없이 편하게 대함 🤙","result":{"title":"수평 소통러","body":"위아래보다 사람을 보는 사람. 격의 없이 대하지. 그 솔직함이 매력이지만, 선은 살짝 챙겨."}}
+  ],
+  "resultMode": "per_option", "shareText": "어른과 대화할 때 난 '당당 예의러' 🧑‍🏫", "estSec": 5
+}

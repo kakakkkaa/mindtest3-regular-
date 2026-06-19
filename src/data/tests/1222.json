@@ -1,0 +1,12 @@
+{
+  "id": "1222", "category": "personality", "isAdult": false, "format": "image_choice", "emoji": "🛤️",
+  "teaser": "끌리는 길 하나", "title": "갈림길로 보는 인생 태도",
+  "question": "눈앞에 네 갈래 길. 어디로 갈래?",
+  "options": [
+    {"key":"a","image":"🌲","label":"울창한 숲길","result":{"title":"탐험 본능러","body":"미지를 향해 걷는 걸 두려워 않는 사람. 어두워도 호기심이 앞서지. 그 모험심이 인생을 풍부하게 채워."}},
+    {"key":"b","image":"🏙️","label":"환한 도시 대로","result":{"title":"현실 직진러","body":"명확하고 빠른 길을 선호하는 사람. 효율과 목표가 분명하지. 그 추진력이 너를 멀리 데려가."}},
+    {"key":"c","image":"🌊","label":"바다 옆 해안길","result":{"title":"여유 만끽러","body":"과정을 즐기며 걷는 사람. 속도보다 풍경이 중요하지. 그 여유가 삶을 더 깊게 음미하게 해."}},
+    {"key":"d","image":"⛰️","label":"가파른 산길","result":{"title":"성취 등반러","body":"힘들어도 정상을 향하는 사람. 고생 끝의 보람을 아는 타입이야. 그 끈기가 큰 성취를 만들어."}}
+  ],
+  "resultMode": "per_option", "shareText": "내 인생 태도는 '해안길'이래 🛤️", "estSec": 5
+}

@@ -1,0 +1,12 @@
+{
+  "id": "1309", "category": "daily", "isAdult": false, "format": "multi_choice", "emoji": "👕",
+  "teaser": "하나만", "title": "옷 입는 스타일로 보는 성향",
+  "question": "외출 준비할 때 너의 옷차림 기준은?",
+  "options": [
+    {"key":"a","label":"편한 게 최고, 트레이닝룩 🧦","result":{"title":"편안 우선러","body":"몸이 편해야 마음도 편한 사람. 꾸밈보다 실용을 택하지. 그 솔직함이 너를 자유롭게 해."}},
+    {"key":"b","label":"트렌드 챙기는 패션러 ✨","result":{"title":"감각 표현러","body":"옷으로 나를 표현하는 사람. 유행과 개성을 즐기지. 그 감각이 너의 매력을 더해."}},
+    {"key":"c","label":"늘 비슷한 무난한 조합 🧥","result":{"title":"안정 유니폼러","body":"고민 없는 자기 스타일이 있는 사람. 실패 없는 조합을 알지. 그 일관성이 깔끔한 인상을 만들어."}},
+    {"key":"d","label":"TPO 맞춰 상황별로 🎭","result":{"title":"센스 맞춤러","body":"자리에 맞게 입을 줄 아는 사람. 분위기를 읽는 센스가 있지. 그 배려가 좋은 인상을 남겨."}}
+  ],
+  "resultMode": "per_option", "shareText": "내 옷 스타일은 '편안 우선러' 👕", "estSec": 5
+}

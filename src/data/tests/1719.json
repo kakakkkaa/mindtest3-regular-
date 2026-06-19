@@ -1,0 +1,12 @@
+{
+  "id": "1719", "category": "dream", "isAdult": false, "format": "image_choice", "emoji": "🗺️",
+  "teaser": "끌리는 모험 하나", "title": "꿈꾸는 모험으로 보는 성향",
+  "question": "조건 없이 떠날 수 있다면 어떤 모험?",
+  "options": [
+    {"key":"a","image":"🚀","label":"우주로 떠나는 여행","result":{"title":"극한 탐험러","body":"가장 먼 미지를 꿈꾸는 사람. 한계 밖이 궁금하지. 그 무한한 호기심이 너의 매력이야."}},
+    {"key":"b","image":"🌋","label":"오지·자연 탐험","result":{"title":"야생 모험러","body":"날것의 자연에 끌리는 사람. 길들지 않은 세계를 원하지. 그 도전정신이 살아있음을 느끼게 해."}},
+    {"key":"c","image":"🏛️","label":"세계 곳곳 문화 여행","result":{"title":"문화 수집러","body":"다양한 세계를 경험하고 싶은 사람. 사람과 역사가 궁금하지. 그 폭넓은 시선이 너를 풍부하게 해."}},
+    {"key":"d","image":"🌊","label":"깊은 바다 탐사","result":{"title":"심해 탐험러","body":"고요한 미지에 끌리는 사람. 보이지 않는 세계를 동경하지. 그 호기심이 깊은 사색으로 이어져."}}
+  ],
+  "resultMode": "per_option", "shareText": "내가 꿈꾸는 모험은 '우주 여행'이래 🗺️", "estSec": 5
+}

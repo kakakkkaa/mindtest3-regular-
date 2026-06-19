@@ -1,0 +1,12 @@
+{
+  "id": "1212", "category": "personality", "isAdult": false, "format": "image_choice", "emoji": "🦁",
+  "teaser": "끌리는 동물 하나", "title": "동물로 보는 타고난 기질",
+  "question": "왠지 나랑 닮은 것 같은 동물은?",
+  "options": [
+    {"key":"a","image":"🦁","label":"사자","result":{"title":"타고난 리더","body":"주도하고 책임지는 게 자연스러운 사람. 사람들이 너를 따르지. 그 카리스마가 무리를 이끄는 힘이야."}},
+    {"key":"b","image":"🦉","label":"부엉이","result":{"title":"통찰의 현자","body":"조용히 보고 깊게 생각하는 사람. 핵심을 꿰뚫는 눈이 있지. 그 지혜가 주변의 길잡이가 돼."}},
+    {"key":"c","image":"🐬","label":"돌고래","result":{"title":"사교적 자유혼","body":"밝고 영리하며 어울림을 즐기는 사람. 분위기를 환하게 만들지. 그 다정한 에너지가 모두를 기분 좋게 해."}},
+    {"key":"d","image":"🐈","label":"고양이","result":{"title":"독립 마이웨이","body":"내 리듬대로 사는 자유로운 사람. 휘둘리지 않는 단단함이 있지. 그 도도한 매력에 사람들이 끌려."}}
+  ],
+  "resultMode": "per_option", "shareText": "내 기질은 '부엉이'래 🦉", "estSec": 5
+}

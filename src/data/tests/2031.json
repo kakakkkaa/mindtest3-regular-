@@ -1,0 +1,10 @@
+{
+  "id": "2031", "category": "balance", "isAdult": false, "format": "this_or_that", "emoji": "🧠",
+  "teaser": "둘 중 하나", "title": "남이 내 맘 읽음 vs 내가 남 맘 읽음",
+  "question": "둘 중 하나의 능력(?)이 생긴다면?",
+  "options": [
+    {"key":"a","label":"모두가 내 마음을 읽음 📖","result":{"title":"투명 솔직러","body":"숨길 게 없는 떳떳한 사람... 이고 싶은 거지. 그 선택이 솔직함을 중시하는 너를 보여줘. 근데 좀 부끄럽긴 할걸."}},
+    {"key":"b","label":"내가 모두의 마음을 읽음 🔮","result":{"title":"통찰 우위러","body":"정보의 우위를 택한 사람. 진심을 알고 싶지. 그 선택이 관계를 주도하고 싶은 너를 보여줘. 단, 너무 많이 알면 피곤할지도."}}
+  ],
+  "resultMode": "per_option", "shareText": "남이 내 맘 읽음? 내가 남 맘 읽음? 🧠", "estSec": 4
+}

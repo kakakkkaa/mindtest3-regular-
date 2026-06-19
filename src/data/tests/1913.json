@@ -1,0 +1,12 @@
+{
+  "id": "1913", "category": "relationship", "isAdult": false, "format": "multi_choice", "emoji": "🙋",
+  "teaser": "솔직하게 하나", "title": "단체에서 의견 낼 때 너는",
+  "question": "여러 사람 앞에서 의견을 말해야 할 때 너는?",
+  "options": [
+    {"key":"a","label":"먼저 손 들고 적극적으로 ✋","result":{"title":"적극 발언러","body":"생각을 바로 표현하는 사람. 침묵을 못 견디지. 그 적극성이 분위기를 이끌어."}},
+    {"key":"b","label":"분위기 보다가 적절할 때 🎯","result":{"title":"타이밍 발언러","body":"때를 아는 사람. 무게 있게 한마디 하지. 그 신중함이 발언에 힘을 실어."}},
+    {"key":"c","label":"누가 물어보면 그제야 😶","result":{"title":"수동 신중러","body":"먼저 나서기보단 요청받길 기다리는 사람. 생각은 깊지. 가끔 먼저 말하면 너의 진가가 드러나."}},
+    {"key":"d","label":"속으론 많은데 말은 잘 안 함 🤐","result":{"title":"내면 풍부러","body":"머릿속은 가득한데 꺼내기 어려운 사람. 좋은 생각이 많지. 작게라도 표현하면 다들 놀랄 거야."}}
+  ],
+  "resultMode": "per_option", "shareText": "단체에서 난 '타이밍 발언러' 🙋", "estSec": 5
+}

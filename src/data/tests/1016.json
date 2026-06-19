@@ -1,0 +1,12 @@
+{
+  "id": "1016", "category": "love", "isAdult": false, "format": "image_choice", "emoji": "💐",
+  "teaser": "끌리는 꽃 하나", "title": "꽃으로 보는 연애할 때 매력",
+  "question": "나를 닮은 꽃 하나를 고른다면?",
+  "options": [
+    {"key":"a","image":"🌹","label":"장미","result":{"title":"치명적 매력러","body":"강렬하게 시선을 사로잡는 사람. 가시가 있어도 그게 또 매력이지. 한번 빠지면 못 잊는 존재감의 소유자야."}},
+    {"key":"b","image":"🌻","label":"해바라기","result":{"title":"햇살 직진러","body":"밝고 한결같은 에너지로 사랑하는 사람. 좋아하는 쪽만 바라보는 순정파야. 그 따뜻함에 옆 사람도 같이 환해져."}},
+    {"key":"c","image":"🌷","label":"튤립","result":{"title":"설렘 유발러","body":"보면 기분 좋아지는 산뜻한 매력의 소유자. 부담 없이 다가가게 만드는 사랑스러움이 있지. 봄 같은 연애를 하는 타입이야."}},
+    {"key":"d","image":"🪻","label":"라벤더","result":{"title":"은은한 중독러","body":"화려하진 않지만 곁에 두고 싶은 사람. 시간이 지날수록 향이 깊어지는 매력이야. 알아갈수록 빠지는 슬로우 매력파."}}
+  ],
+  "resultMode": "per_option", "shareText": "내 연애 매력은 '라벤더'래 🪻", "estSec": 5
+}

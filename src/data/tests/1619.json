@@ -1,0 +1,12 @@
+{
+  "id": "1619", "category": "money_work", "isAdult": false, "format": "image_choice", "emoji": "🔮",
+  "teaser": "끌리는 미래 하나", "title": "꿈꾸는 미래로 보는 야망",
+  "question": "10년 뒤 가장 되고 싶은 모습은?",
+  "options": [
+    {"key":"a","image":"👑","label":"분야의 인정받는 전문가","result":{"title":"전문성 추구러","body":"실력으로 인정받고 싶은 사람. 한 분야의 정점을 꿈꾸지. 그 집념이 너를 전문가로 키워."}},
+    {"key":"b","image":"🏖️","label":"경제적 자유를 누리는 사람","result":{"title":"자유 설계러","body":"돈 걱정 없는 삶을 꿈꾸는 사람. 자유를 목표로 달리지. 그 비전이 너를 움직이게 해."}},
+    {"key":"c","image":"🏡","label":"가족과 안정된 삶","result":{"title":"안정 행복러","body":"포근한 일상을 꿈꾸는 사람. 소중한 사람과의 평화를 원하지. 그 가치관이 따뜻한 미래를 만들어."}},
+    {"key":"d","image":"🌍","label":"세상에 영향을 주는 사람","result":{"title":"영향력 추구러","body":"의미 있는 흔적을 남기고 싶은 사람. 큰 그림을 보지. 그 포부가 세상을 바꾸는 힘이야."}}
+  ],
+  "resultMode": "per_option", "shareText": "내 꿈꾸는 미래는 '경제적 자유'래 🔮", "estSec": 5
+}

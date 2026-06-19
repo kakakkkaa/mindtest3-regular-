@@ -1,0 +1,17 @@
+{
+  "id": "0101",
+  "category": "balance",
+  "isAdult": false,
+  "format": "this_or_that",
+  "emoji": "⚖️",
+  "teaser": "둘 중 딱 하나만",
+  "title": "인생 밸런스: 평생 둘 중 하나",
+  "question": "평생 한 가지만 가능하다면?",
+  "options": [
+    { "key": "a", "label": "맛있는데 매번 30분 기다리기 🍜", "result": { "title": "경험주의자", "body": "기다림도 과정이라 믿는 사람. 좋은 건 좀 기다려도 된다는 여유가 있어. 인생을 '얼마나'보다 '어떻게'로 사는 타입." } },
+    { "key": "b", "label": "평범한데 바로 나오기 ⚡", "result": { "title": "효율 끝판왕", "body": "시간이 곧 돈이자 생명. 군더더기 싫어하고 결정 빠른 실속파. 남들이 고민할 때 넌 이미 다음 단계야." } }
+  ],
+  "resultMode": "per_option",
+  "shareText": "넌 기다릴래, 바로 먹을래?",
+  "estSec": 4
+}

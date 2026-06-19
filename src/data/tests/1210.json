@@ -1,0 +1,8 @@
+{
+  "id": "1210", "category": "personality", "isAdult": false, "format": "short_answer", "emoji": "🪪",
+  "teaser": "한 단어로", "title": "나를 한 단어로",
+  "question": "지금의 너를 한 단어로 표현한다면?",
+  "placeholder": "예: 열정, 무던함, 호기심...",
+  "reflection": {"title":"네가 고른 단어의 의미","body":"방금 적은 **{입력}**, 그건 네가 스스로를 어떻게 보고 싶은지를 보여줘. 사람은 수많은 면 중에 지금 가장 중요하게 여기는 하나를 꺼내거든. 그 단어가 긍정적이라면 넌 지금 너 자신과 사이가 좋은 상태고, 무겁다면 조금 다독여줄 시기야. 어떤 단어든, 너를 한 단어로 줄일 순 없어. 그건 수많은 너 중 오늘의 한 조각일 뿐이야."},
+  "resultMode": "reflection", "shareText": "나를 한 단어로 하면 '___'. 넌? 🪪", "estSec": 6
+}

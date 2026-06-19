@@ -1,0 +1,12 @@
+{
+  "id": "1820", "category": "weird", "isAdult": false, "format": "image_choice", "emoji": "🌈",
+  "teaser": "끌리는 현상 하나", "title": "자연 현상으로 보는 마음의 상태",
+  "question": "지금 가장 보고 싶은 자연 현상은?",
+  "options": [
+    {"key":"a","image":"🌈","label":"비 온 뒤 무지개","result":{"title":"희망 회복러","body":"힘든 뒤의 보상을 믿는 사람. 어둠 끝의 빛을 기다리지. 그 긍정이 너를 다시 일으켜."}},
+    {"key":"b","image":"⚡","label":"번쩍이는 번개","result":{"title":"자극 갈망러","body":"강렬한 변화를 원하는 사람. 잔잔함이 답답한 시기지. 그 에너지가 새로운 걸 터뜨려."}},
+    {"key":"c","image":"🌫️","label":"몽환적인 안개","result":{"title":"몽환 사색러","body":"흐릿함 속 신비를 즐기는 사람. 명확함보다 여운에 끌리지. 그 감성이 깊은 사색으로 이어져."}},
+    {"key":"d","image":"❄️","label":"고요히 내리는 눈","result":{"title":"평온 갈망러","body":"고요한 정적을 원하는 사람. 모든 걸 잠시 덮고 싶지. 그 마음은 쉼이 필요하다는 신호야."}}
+  ],
+  "resultMode": "per_option", "shareText": "내 마음 상태 현상은 '안개'래 🌈", "estSec": 5
+}

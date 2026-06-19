@@ -1,0 +1,12 @@
+{
+  "id": "1917", "category": "relationship", "isAdult": false, "format": "multi_choice", "emoji": "😶",
+  "teaser": "솔직하게 하나", "title": "어색한 침묵이 흐를 때 너는",
+  "question": "대화 중 갑자기 어색한 침묵이 찾아왔어. 너는?",
+  "options": [
+    {"key":"a","label":"못 참고 아무 말이나 던짐 🗯️","result":{"title":"침묵 타파러","body":"정적을 못 견디는 사람. 분위기를 살리려 애쓰지. 그 노력이 자리를 편하게 만들어."}},
+    {"key":"b","label":"질문 던져 자연스럽게 이어감 🎤","result":{"title":"대화 유도러","body":"흐름을 잇는 센스파. 상대가 말하게 만들지. 그 배려가 소통을 부드럽게 해."}},
+    {"key":"c","label":"침묵도 편안, 그냥 둠 🧘","result":{"title":"여유 침묵러","body":"고요함이 불편하지 않은 사람. 억지로 채우지 않지. 그 여유가 관계를 자연스럽게 해."}},
+    {"key":"d","label":"속으로 안절부절 식은땀 😰","result":{"title":"내심 긴장러","body":"겉은 멀쩡, 속은 초조한 사람. 침묵에 마음이 쓰이지. 사실 침묵은 자연스러운 거니 너무 애쓰지 마."}}
+  ],
+  "resultMode": "per_option", "shareText": "어색한 침묵엔 난 '여유 침묵러' 😶", "estSec": 5
+}

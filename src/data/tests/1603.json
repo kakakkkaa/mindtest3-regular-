@@ -1,0 +1,12 @@
+{
+  "id": "1603", "category": "money_work", "isAdult": false, "format": "multi_choice", "emoji": "🔥",
+  "teaser": "솔직하게 하나", "title": "일에 대한 욕심으로 보는 나",
+  "question": "일이나 공부에 대한 너의 태도는?",
+  "options": [
+    {"key":"a","label":"최고가 되고 싶어, 야망 가득 🏆","result":{"title":"정상 추구러","body":"최고를 향해 달리는 사람. 야망이 곧 연료지. 그 열정이 너를 높은 곳으로 끌어올려."}},
+    {"key":"b","label":"맡은 만큼만 깔끔하게 ✅","result":{"title":"적정 책임러","body":"제 몫을 분명히 하는 사람. 과욕 없이 성실하지. 그 균형감이 지치지 않는 비결이야."}},
+    {"key":"c","label":"일은 일, 삶이 더 중요 🌴","result":{"title":"워라밸 신봉러","body":"일보다 삶을 택하는 사람. 행복의 우선순위가 분명하지. 그 가치관이 너를 풍요롭게 해."}},
+    {"key":"d","label":"의미·재미 있어야 열정 솟음 ✨","result":{"title":"의미 추구러","body":"가치 있는 일에 불타는 사람. 돈보다 보람이지. 그 진정성이 일을 즐겁게 만들어."}}
+  ],
+  "resultMode": "per_option", "shareText": "일에 대한 나는 '정상 추구러' 🔥", "estSec": 5
+}

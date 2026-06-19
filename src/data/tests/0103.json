@@ -1,0 +1,17 @@
+{
+  "id": "0103",
+  "category": "love",
+  "isAdult": false,
+  "format": "this_or_that",
+  "emoji": "💌",
+  "teaser": "둘 중 하나",
+  "title": "썸 탈 때 진짜 성향",
+  "question": "좋아하는 사람 카톡, 답장 언제 해?",
+  "options": [
+    { "key": "a", "label": "보자마자 바로 ✅", "result": { "title": "직진 표현러", "body": "좋으면 숨기질 못하는 사람. 빠른 답장이 곧 진심의 증거지. 단, 상대 페이스도 한 번씩 살펴주면 밸런스 완벽." } },
+    { "key": "b", "label": "일부러 좀 뜸 들였다가 ⏳", "result": { "title": "전략적 밀당러", "body": "감정도 타이밍이라 믿는 사람. 여유 있어 보이고 싶은 마음 반, 설레는 마음 반. 머리 쓰는 만큼 들키면 더 귀여운 타입." } }
+  ],
+  "resultMode": "per_option",
+  "shareText": "썸 탈 때 넌 직진? 밀당?",
+  "estSec": 4
+}

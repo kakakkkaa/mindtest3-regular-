@@ -1,0 +1,12 @@
+{
+  "id": "1047", "category": "love", "isAdult": false, "format": "image_choice", "emoji": "🎵",
+  "teaser": "끌리는 분위기 하나", "title": "음악으로 보는 나의 연애 무드",
+  "question": "내 연애에 BGM을 깐다면 어떤 느낌?",
+  "options": [
+    {"key":"a","image":"🎸","label":"신나는 팝·밴드","result":{"title":"발랄 에너지러","body":"통통 튀는 즐거운 연애를 하는 사람. 같이 웃고 떠드는 게 사랑이지. 그 밝은 에너지가 관계를 늘 산뜻하게 해."}},
+    {"key":"b","image":"🎹","label":"잔잔한 발라드","result":{"title":"감성 깊이러","body":"마음 깊이 스미는 연애를 하는 사람. 진한 감정과 여운을 사랑하지. 잔잔하지만 누구보다 깊게 사랑하는 타입이야."}},
+    {"key":"c","image":"🎷","label":"분위기 있는 재즈","result":{"title":"무드 세련러","body":"분위기와 여유를 아는 사람. 서두르지 않는 어른스러운 연애를 하지. 그 은은한 멋이 상대를 천천히 빠지게 만들어."}},
+    {"key":"d","image":"🎧","label":"몽환적인 인디·로파이","result":{"title":"나만의 감성러","body":"남들과 다른 결의 연애를 하는 사람. 둘만 아는 세계를 만드는 걸 좋아하지. 독특한 감성이 너만의 매력이야."}}
+  ],
+  "resultMode": "per_option", "shareText": "내 연애 BGM은 '재즈'래 🎵", "estSec": 5
+}

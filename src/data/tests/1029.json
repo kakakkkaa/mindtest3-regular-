@@ -1,0 +1,10 @@
+{
+  "id": "1029", "category": "love", "isAdult": false, "format": "this_or_that", "emoji": "🔁",
+  "teaser": "둘 중 하나", "title": "재회 밸런스",
+  "question": "헤어진 그 사람이 다시 만나자고 해. 너는?",
+  "options": [
+    {"key":"a","label":"좋았던 기억 믿고 다시 시작 🌈","result":{"title":"두 번째 기회파","body":"사람은 변할 수 있다 믿는 따뜻한 사람. 좋았던 순간에 한 번 더 걸어보는 용기가 있지. 다만 헤어진 이유가 해결됐는지는 꼭 확인해."}},
+    {"key":"b","label":"이유가 있었으니, 정중히 거절 🚪","result":{"title":"앞으로만파","body":"끝난 건 끝이라 보는 단호한 사람. 같은 자리로 돌아가는 걸 경계하지. 그 결단력이 너를 더 나은 인연으로 데려가."}}
+  ],
+  "resultMode": "per_option", "shareText": "재회하자면 넌? 다시 vs 거절 🔁", "estSec": 4
+}

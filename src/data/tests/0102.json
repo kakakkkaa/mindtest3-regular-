@@ -1,0 +1,17 @@
+{
+  "id": "0102",
+  "category": "friends",
+  "isAdult": false,
+  "format": "this_or_that",
+  "emoji": "📱",
+  "teaser": "솔직하게 하나",
+  "title": "약속 잡기로 보는 인간관계 에너지",
+  "question": "주말, 친구가 갑자기 '지금 나올래?' 하면?",
+  "options": [
+    { "key": "a", "label": "좋아 콜! 바로 준비 🏃", "result": { "title": "즉흥 인싸", "body": "사람 만나면 충전되는 외향 배터리. 계획 없어도 일단 가서 즐기는 타입. 다만 너무 다 받아주다 방전되지 않게 'NO'도 연습해." } },
+    { "key": "b", "label": "음… 다음에 미리 잡자 🛋️", "result": { "title": "예고 필수러", "body": "마음의 준비 시간이 필요한 사람. 갑작스러운 건 부담, 예고된 만남은 즐거움. 적은 사람과 깊게 가는 관계 부자야." } }
+  ],
+  "resultMode": "per_option",
+  "shareText": "넌 즉흥파야 예고파야?",
+  "estSec": 4
+}

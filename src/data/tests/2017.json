@@ -1,0 +1,10 @@
+{
+  "id": "2017", "category": "balance", "isAdult": false, "format": "this_or_that", "emoji": "🧠",
+  "teaser": "둘 중 하나", "title": "똑똑한데 게으름 vs 평범한데 부지런",
+  "question": "둘 중 하나라면?",
+  "options": [
+    {"key":"a","label":"천재인데 엄청 게으름 🛌","result":{"title":"잠재력 의존러","body":"타고난 재능을 택한 사람. 마음만 먹으면 된다 믿지. 그 여유가 매력이지만, 한 번 발동 걸리면 무서워."}},
+    {"key":"b","label":"평범한데 엄청 부지런 🐝","result":{"title":"노력 신봉러","body":"성실함을 택한 사람. 꾸준함이 재능을 이긴다 믿지. 그 근면함이 결국 큰 결과를 만들어."}}
+  ],
+  "resultMode": "per_option", "shareText": "똑똑한 게으름뱅이? 부지런한 평범? 🧠", "estSec": 4
+}

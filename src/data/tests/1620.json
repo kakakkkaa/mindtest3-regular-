@@ -1,0 +1,12 @@
+{
+  "id": "1620", "category": "money_work", "isAdult": false, "format": "multi_choice", "emoji": "🎖️",
+  "teaser": "하나만", "title": "일할 때 나를 움직이는 것",
+  "question": "일에서 가장 큰 동기부여가 되는 건?",
+  "options": [
+    {"key":"a","label":"두둑한 보상·월급 💰","result":{"title":"보상 동력러","body":"확실한 대가가 힘이 되는 사람. 노력의 결실을 중시하지. 그 현실 감각이 꾸준함을 만들어."}},
+    {"key":"b","label":"인정과 칭찬 👏","result":{"title":"인정 동력러","body":"알아봐 줄 때 폭발하는 사람. 칭찬이 곧 연료지. 그 에너지를 스스로의 인정으로도 채워봐."}},
+    {"key":"c","label":"성장하는 내 모습 📈","result":{"title":"성장 동력러","body":"어제보다 나아질 때 뿌듯한 사람. 발전이 곧 보람이지. 그 욕심이 너를 계속 키워."}},
+    {"key":"d","label":"일 자체의 재미·의미 ✨","result":{"title":"몰입 동력러","body":"일이 즐거우면 힘이 나는 사람. 의미가 곧 동기지. 그 열정이 지치지 않는 비결이야."}}
+  ],
+  "resultMode": "per_option", "shareText": "일할 때 날 움직이는 건 '성장' 🎖️", "estSec": 5
+}

@@ -1,0 +1,10 @@
+{
+  "id": "1522", "category": "friends", "isAdult": false, "format": "this_or_that", "emoji": "👥",
+  "teaser": "둘 중 하나", "title": "만남 규모 밸런스",
+  "question": "친구와의 만남, 너는 어느 쪽이 좋아?",
+  "options": [
+    {"key":"a","label":"여럿이 다 같이 왁자지껄 🎉","result":{"title":"그룹 즐김러","body":"북적이는 자리가 즐거운 사람. 여러 명의 에너지를 사랑하지. 그 활기가 모임을 풍성하게 해."}},
+    {"key":"b","label":"단둘이 깊게 1:1 ☕","result":{"title":"단짝 집중러","body":"한 명과 깊게 나누는 게 좋은 사람. 진솔한 대화를 사랑하지. 그 집중이 우정을 깊게 만들어."}}
+  ],
+  "resultMode": "per_option", "shareText": "친구 만남, 넌 그룹파? 1:1파? 👥", "estSec": 4
+}

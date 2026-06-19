@@ -1,0 +1,12 @@
+{
+  "id": "1429", "category": "food", "isAdult": false, "format": "image_choice", "emoji": "🍎",
+  "teaser": "끌리는 과일 하나", "title": "과일로 보는 나의 매력",
+  "question": "지금 가장 끌리는 과일은?",
+  "options": [
+    {"key":"a","image":"🍓","label":"딸기","result":{"title":"사랑스러움러","body":"달콤하고 상큼한 매력의 소유자. 보면 기분 좋아지는 사람이지. 그 발랄함이 주변을 환하게 해."}},
+    {"key":"b","image":"🍇","label":"포도","result":{"title":"다채로움러","body":"여러 면이 알알이 있는 사람. 알수록 새로운 매력이 나오지. 그 풍부함이 질리지 않는 매력이야."}},
+    {"key":"c","image":"🍊","label":"귤","result":{"title":"친근함러","body":"누구에게나 편안한 사람. 부담 없이 다가가게 만들지. 그 다정함이 사람을 모이게 해."}},
+    {"key":"d","image":"🍑","label":"복숭아","result":{"title":"부드러움러","body":"포근하고 달콤한 매력의 소유자. 곁에 있으면 마음이 녹지. 그 온화함이 깊은 인상을 남겨."}}
+  ],
+  "resultMode": "per_option", "shareText": "내 매력 과일은 '포도'래 🍎", "estSec": 5
+}

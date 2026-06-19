@@ -1,0 +1,10 @@
+{
+  "id": "1314", "category": "daily", "isAdult": false, "format": "this_or_that", "emoji": "📦",
+  "teaser": "둘 중 하나", "title": "할 일 처리 밸런스",
+  "question": "해야 할 일이 생겼을 때 너는?",
+  "options": [
+    {"key":"a","label":"미리미리 끝내두고 마음 편히 ✅","result":{"title":"미리 처리러","body":"여유를 위해 일찍 끝내는 사람. 마감이 멀어도 손이 먼저 가지. 그 부지런함이 스트레스를 줄여."}},
+    {"key":"b","label":"닥쳐야 집중력 폭발 ⚡","result":{"title":"마감 집중러","body":"압박 속에서 능력이 폭발하는 사람. 시간이 임박해야 엔진이 켜지지. 그 순간 집중력이 무서운 무기야."}}
+  ],
+  "resultMode": "per_option", "shareText": "할 일, 넌 미리파? 마감파? 📦", "estSec": 4
+}

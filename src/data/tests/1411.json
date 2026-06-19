@@ -1,0 +1,10 @@
+{
+  "id": "1411", "category": "food", "isAdult": false, "format": "this_or_that", "emoji": "🍰",
+  "teaser": "둘 중 하나", "title": "디저트 배 밸런스",
+  "question": "배부른데 디저트가 나왔어. 너는?",
+  "options": [
+    {"key":"a","label":"디저트 배는 따로지! 무조건 먹음 🍰","result":{"title":"디저트 신봉러","body":"달콤함 앞에 장사 없는 사람. 디저트 배는 별개라 믿지. 그 행복 추구가 삶을 즐겁게 해."}},
+    {"key":"b","label":"배부르면 패스, 다음에 🙅","result":{"title":"절제 우선러","body":"몸의 신호를 따르는 사람. 무리하지 않지. 그 자기 관리가 너를 가뿐하게 해."}}
+  ],
+  "resultMode": "per_option", "shareText": "디저트 배, 넌 따로파? 절제파? 🍰", "estSec": 4
+}

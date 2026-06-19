@@ -1,0 +1,10 @@
+{
+  "id": "1233", "category": "personality", "isAdult": false, "format": "this_or_that", "emoji": "🏖️",
+  "teaser": "둘 중 하나", "title": "완벽한 휴일 밸런스",
+  "question": "온전히 쉬는 하루, 너는 어느 쪽?",
+  "options": [
+    {"key":"a","label":"집에서 혼자 뒹굴뒹굴 🛋️","result":{"title":"집콕 충전러","body":"혼자만의 시간이 보약인 사람. 아무 약속 없는 하루가 천국이지. 그 고요한 휴식이 너를 다시 채워."}},
+    {"key":"b","label":"밖에서 사람들과 신나게 🎡","result":{"title":"아웃도어 발산러","body":"나가서 놀아야 쉬는 것 같은 사람. 활동과 만남이 곧 충전이지. 그 에너지가 일상에 활기를 더해."}}
+  ],
+  "resultMode": "per_option", "shareText": "완벽한 휴일, 넌 집콕? 아웃도어? 🏖️", "estSec": 4
+}

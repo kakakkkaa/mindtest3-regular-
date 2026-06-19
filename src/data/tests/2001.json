@@ -1,0 +1,10 @@
+{
+  "id": "2001", "category": "balance", "isAdult": false, "format": "this_or_that", "emoji": "🌡️",
+  "teaser": "평생 둘 중 하나", "title": "평생 여름 vs 평생 겨울",
+  "question": "평생 한 계절만 살아야 한다면?",
+  "options": [
+    {"key":"a","label":"평생 여름 ☀️","result":{"title":"열정 햇살러","body":"활기와 에너지를 사랑하는 사람. 추위에 움츠리느니 더위에 신나는 게 낫지. 그 뜨거운 기운이 너답게 화끈해."}},
+    {"key":"b","label":"평생 겨울 ❄️","result":{"title":"아늑 코지러","body":"포근함과 고요를 사랑하는 사람. 더위보단 껴입는 게 낫다 믿지. 그 차분한 취향이 너의 매력이야."}}
+  ],
+  "resultMode": "per_option", "shareText": "평생 여름? 겨울? 🌡️", "estSec": 4
+}

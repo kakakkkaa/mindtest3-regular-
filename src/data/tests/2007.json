@@ -1,0 +1,10 @@
+{
+  "id": "2007", "category": "balance", "isAdult": false, "format": "this_or_that", "emoji": "💰",
+  "teaser": "둘 중 하나", "title": "지금 1억 vs 10년 후 10억",
+  "question": "둘 중 하나를 받는다면?",
+  "options": [
+    {"key":"a","label":"지금 당장 1억 ⚡","result":{"title":"현재 가치러","body":"확실한 지금을 택하는 사람. 미래보다 손에 쥔 게 낫다 믿지. 그 현실 감각이 기회를 잡아."}},
+    {"key":"b","label":"10년 뒤 10억 ⏳","result":{"title":"미래 투자러","body":"기다림의 보상을 믿는 사람. 인내심이 대단하지. 그 장기적 시야가 큰 결실을 만들어."}}
+  ],
+  "resultMode": "per_option", "shareText": "지금 1억? 10년 후 10억? 💰", "estSec": 4
+}
