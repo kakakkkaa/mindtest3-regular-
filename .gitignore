@@ -11,3 +11,6 @@ dist-ssr
 scripts/*.js
 scripts/*.d.ts
 *.tsbuildinfo
+
+# bkit 도구 상태/로그 (배포 무관)
+.bkit/

@@ -1,6 +1,6 @@
 // ⚠️ 자동 생성 파일 — 직접 수정 금지.
 // scripts/build-index.ts 가 src/data/tests/*.json 에서 생성합니다.
-// 생성 시각: 2026-06-19T11:48:50.843Z
+// 생성 시각: 2026-06-19T12:12:36.983Z
 
 import type { Test } from "../engine/types";
 
